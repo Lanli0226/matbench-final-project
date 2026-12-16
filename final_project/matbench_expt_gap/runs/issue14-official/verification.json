@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "inner_zip_sha256": "054679c52c41f8207da12bad441362a230bea00bbc40a3f30dd8565fee1c27bb",
+  "outer_zip_sha256_local": "11463e729878509180208c5928bb396b5a1692475846b1456d608f6dc6938a4f",
+  "sealed_sha256": "a2fbf08ac6f46c9bbb7e0ad314e863213a6dddf9fea7b76c4a56c1faa7d60ab1",
+  "inner_receipts": 180,
+  "outer_receipts": 15,
+  "dispatches": 196,
+  "n_samples": 4604,
+  "rows_match_official": true,
+  "modnet_entry": "modnet_v0.1.12",
+  "tb_top_four_reference": true,
+  "leaderboard_compare.json_sha256": "e7d07040719c9ea4c90b7d770c74aebd115217eb06d397a2c44cd57dfd9b1008",
+  "outer_predictions.csv.gz_sha256": "ad3e92d3411994c7cae427c1ad6c8ee2f52a4b0c5f017d26e311a9596b779b06",
+  "leaderboard_official.png_sha256": "7352615f0da7e48563043fdd55d22d9de89859e23577d5f24876c6874899c97e",
+  "outer_zip_sha256_colab_drive": "11463e729878509180208c5928bb396b5a1692475846b1456d608f6dc6938a4f",
+  "outer_zip_matches_colab_drive": true
+}

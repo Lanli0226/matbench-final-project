@@ -1,0 +1,39 @@
+{
+  "config": {
+    "input_sha256": "589007a72e6d1c85751bd3420bd056226acb264af6e75a76f0111f0bfab72881",
+    "model": "cgcnn",
+    "seed": 5910,
+    "batch": 32,
+    "lr": 0.001,
+    "version": 1,
+    "torch": "2.14.1+cu130",
+    "device": "cuda"
+  },
+  "train": 1843,
+  "validation": 205,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_mae_eV": 1.0032787974287825,
+      "train_seconds": 0.73,
+      "validation_seconds": 0.017,
+      "peak_train_allocated_gpu_bytes": 133942784
+    },
+    {
+      "epoch": 2,
+      "validation_mae_eV": 0.8605851336223324,
+      "train_seconds": 0.491,
+      "validation_seconds": 0.018,
+      "peak_train_allocated_gpu_bytes": 118457344
+    },
+    {
+      "epoch": 3,
+      "validation_mae_eV": 0.7995774618009241,
+      "train_seconds": 0.499,
+      "validation_seconds": 0.016,
+      "peak_train_allocated_gpu_bytes": 121623552
+    }
+  ],
+  "hardware": "Tesla T4",
+  "python": "3.13.16"
+}

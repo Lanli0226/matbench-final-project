@@ -1,0 +1,292 @@
+{
+  "amendment": "01: forced fp16 produced constant predictions (runs/issue19/failed-fp16-v2); precision changed to TabPFN GPU autocast ('auto'), constant-prediction guard and inner sanity gate added. No other setting changed. | 02: multi-seed extension (P2). Only model_seed changes; pilot.py now reads the seed from ISSUE19_MODEL_SEED (default 5910, otherwise byte-identical behaviour). Capacity evidence reused from pilot v7 (seed does not change memory or time).",
+  "budget": {
+    "jobs": 20,
+    "retries": "a failed job may be re-dispatched unchanged; no setting changes after any outer score is seen; all 20 jobs scored together once"
+  },
+  "dataset_manifest_sha256": "3c0f371540b0440dd45ec776c2b258a385070743009d2a404534db13a5697e04",
+  "estimator_fixed": {
+    "SUBSAMPLE_SAMPLES": null,
+    "classification_score": "predict_proba[:, 1], positive class = metal (1)",
+    "context": "full outer train, no subsampling",
+    "enable_torch_compile": false,
+    "memory_saving_mode": true,
+    "n_preprocessing_jobs": 1,
+    "regression_point": "predict(output_type='mean')"
+  },
+  "estimator_module_sha256": "b8a2dbd8582e42cbbe8418ef346bf8a7020a00ae192487c12f386fd464484d6c",
+  "hardware": "Kaggle NvidiaTeslaT4 x2, one task per GPU (CUDA_VISIBLE_DEVICES)",
+  "issue": 19,
+  "kaggle_dataset": "lanli0226/matbench-issue19-mp-input",
+  "model_seed": 5912,
+  "packages": {
+    "numpy": "2.1.3",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.6.1",
+    "tabpfn": "10.2.0"
+  },
+  "pilot_capacity": {
+    "mp_gap": [
+      {
+        "context": 1000,
+        "elapsed_s": 6.949066380999994,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 1.523363441000015,
+        "peak_ram_kib": 3068100,
+        "peak_reserved_bytes": 12868124672,
+        "peak_vram_bytes": 7618077696,
+        "precision": "auto",
+        "predict_s": 5.425231308999997,
+        "prediction_sha256": "bc4cf9b500035b6290120b5cffb5a5d9daddeda79db2a60e80bb9b750f705626",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 5000,
+        "elapsed_s": 14.92027275800001,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 0.9783815230000243,
+        "peak_ram_kib": 3884412,
+        "peak_reserved_bytes": 14545846272,
+        "peak_vram_bytes": 7660977152,
+        "precision": "auto",
+        "predict_s": 13.94153713899999,
+        "prediction_sha256": "b03dcc788d57d5157d250452b6ab37f0828fcdbedb70a885344a8c92467ef99f",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 10000,
+        "elapsed_s": 31.944294095000004,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 0.876017298999983,
+        "peak_ram_kib": 3962452,
+        "peak_reserved_bytes": 14518583296,
+        "peak_vram_bytes": 7665768448,
+        "precision": "auto",
+        "predict_s": 31.067932748000004,
+        "prediction_sha256": "41f45640308cb853f20836272a8b58d9ba322a9a479836abac4603f8fc46fbe4",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 20000,
+        "elapsed_s": 77.92401784400002,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 1.2065770920000034,
+        "peak_ram_kib": 4079828,
+        "peak_reserved_bytes": 14722007040,
+        "peak_vram_bytes": 7475193344,
+        "precision": "auto",
+        "predict_s": 76.71701145999998,
+        "prediction_sha256": "503ab92ca763e73e90e6389465ef1e90d63d840d32e677988663977e185f7aaf",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 40000,
+        "elapsed_s": 205.405493375,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 1.7915529980000429,
+        "peak_ram_kib": 4347096,
+        "peak_reserved_bytes": 15227420672,
+        "peak_vram_bytes": 7619489792,
+        "precision": "auto",
+        "predict_s": 203.61344438699996,
+        "prediction_sha256": "b4b851e57cc327ac626e06ae2756645c58a0d33ed60f9fd0caa941ab24ee6261",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 84890,
+        "elapsed_s": 858.826282703,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 3.313260133999961,
+        "peak_ram_kib": 4845376,
+        "peak_reserved_bytes": 14914945024,
+        "peak_vram_bytes": 9509881344,
+        "precision": "auto",
+        "predict_s": 855.5121686350001,
+        "prediction_sha256": "cc4cc12a3da9d55dc8f6bb0f1c38c5bb8b96f6c521819155c80018b30be70b4e",
+        "query": 21223,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 40000,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "inner_check": {
+          "constant_mean_mae": 1.3538252505078123,
+          "metric": "inner_mae",
+          "value": 0.2468719791640698
+        },
+        "precision": "auto",
+        "query": 2048,
+        "seed": 5910,
+        "status": "ok"
+      }
+    ],
+    "mp_is_metal": [
+      {
+        "context": 1000,
+        "elapsed_s": 6.788885786999998,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 1.4009720699999946,
+        "peak_ram_kib": 3066756,
+        "peak_reserved_bytes": 12868124672,
+        "peak_vram_bytes": 7621455872,
+        "precision": "auto",
+        "predict_s": 5.387424707000008,
+        "prediction_sha256": "0d01a49be07631f01c14fe3816a9518875358b260fe1347274bab6322e890bdb",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 5000,
+        "elapsed_s": 15.084672008000013,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 0.950387099000011,
+        "peak_ram_kib": 3887612,
+        "peak_reserved_bytes": 14545846272,
+        "peak_vram_bytes": 7662443008,
+        "precision": "auto",
+        "predict_s": 14.133898695,
+        "prediction_sha256": "943d5b9cb8cc3b6b9315aac6b486654d6aa879b8075a064307bb075c03e0874f",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 10000,
+        "elapsed_s": 32.236404803,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 0.9143141620000108,
+        "peak_ram_kib": 3970712,
+        "peak_reserved_bytes": 14518583296,
+        "peak_vram_bytes": 7621028352,
+        "precision": "auto",
+        "predict_s": 31.321672436,
+        "prediction_sha256": "9167d6dc35548da2d88e00b46c9bdf8d3830df375980f6b446f8cc65c5ee074c",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 20000,
+        "elapsed_s": 78.848643288,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 1.1762035370000206,
+        "peak_ram_kib": 4079848,
+        "peak_reserved_bytes": 14724104192,
+        "peak_vram_bytes": 7439378944,
+        "precision": "auto",
+        "predict_s": 77.67202819899998,
+        "prediction_sha256": "a1ab75cc2f11b7ed979474f39e0059cfcc2b7b9d9b68dcc5ea0ee5db6ff27b74",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 40000,
+        "elapsed_s": 213.21532645399998,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 1.7829223549999824,
+        "peak_ram_kib": 4339672,
+        "peak_reserved_bytes": 15227420672,
+        "peak_vram_bytes": 7582526464,
+        "precision": "auto",
+        "predict_s": 211.432024758,
+        "prediction_sha256": "2393eb75d8fe5d554699421b0e3abb5f3556b1f225119ce49d2e6401b1cdcad6",
+        "query": 512,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 84890,
+        "elapsed_s": 892.6397456569999,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "fit_s": 2.9256212559999994,
+        "peak_ram_kib": 4838072,
+        "peak_reserved_bytes": 14912847872,
+        "peak_vram_bytes": 8038496256,
+        "precision": "auto",
+        "predict_s": 889.713389108,
+        "prediction_sha256": "a5cb7041278d1808a1020c6d4d1ac00b90f52a097651bc8ff2308df9fabde54c",
+        "query": 21223,
+        "requested_features": 146,
+        "seed": 5910,
+        "status": "ok"
+      },
+      {
+        "context": 40000,
+        "estimators": 8,
+        "fit_mode": "fit_preprocessors",
+        "inner_check": {
+          "floor": 0.8,
+          "metric": "inner_auc",
+          "value": 0.9704038725581976
+        },
+        "precision": "auto",
+        "query": 2048,
+        "seed": 5910,
+        "status": "ok"
+      }
+    ]
+  },
+  "runner_sha256": "189235314d39597564ab55f1e1c39f2542342365a44b47b31e47fb0ac99fa267",
+  "scoring": {
+    "aggregation": "five official folds equal weight, fold SD ddof=1; paired S146-C132 per fold; element-set cluster bootstrap seed 20261211, 4000 draws",
+    "gap": "MAE primary on clip(prediction, 0); RMSE secondary; raw prediction saved",
+    "gap_bins": "zero, (0,0.5], (0.5,3], >3 eV",
+    "metal": "ROC-AUC primary; BA at p > 0.5 (tie 0.5 -> nonmetal) and Brier secondary"
+  },
+  "settings": {
+    "mp_gap": {
+      "fit_mode": "fit_preprocessors",
+      "n_estimators": 8,
+      "precision": "auto"
+    },
+    "mp_is_metal": {
+      "fit_mode": "fit_preprocessors",
+      "n_estimators": 8,
+      "precision": "auto"
+    }
+  },
+  "status": "exploratory: official folds were used in earlier project experiments; not a blind test",
+  "torch_cuda": {
+    "cuda": "13.0",
+    "torch": "2.11.0+cu130"
+  },
+  "verifier_sha256": "53ae365483fe8f7959749f7d4bac52c15bbf2582203dfb0e90bb7f7c26a19aa6",
+  "weight_sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3"
+}

@@ -1,0 +1,9 @@
+protocol,modal_quadrant,materials,stable_all_3_seeds
+grouped,RF only correct,72,46
+grouped,TabPFN only correct,136,97
+grouped,both correct,4395,4349
+grouped,both wrong,318,296
+official,RF only correct,56,39
+official,TabPFN only correct,103,71
+official,both correct,4449,4415
+official,both wrong,313,293

@@ -1,0 +1,14 @@
+[project]
+name = "matbench-model-experiments"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy>=2.2,<3", "scikit-learn>=1.6,<2", "pandas>=2.2,<3", "scipy>=1.15,<2", "threadpoolctl>=3"]
+
+[project.optional-dependencies]
+classical = ["matminer==0.10.1", "pymatgen", "matplotlib", "catboost", "openpyxl", "psutil", "faiss-cpu", "ijson", "tabulate"]
+neural = ["torch>=2.6", "h5py", "schedulefree", "matminer==0.10.1"]
+foundation = ["torch>=2.6", "tabpfn==10.2.0", "tabicl==2.2.0", "catboost", "psutil", "matplotlib"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32' or sys_platform == 'linux' or sys_platform == 'darwin'"]

@@ -1,0 +1,153 @@
+{
+  "mp": {
+    "cgcnn": {
+      "materials": 42445,
+      "rows_without_true_gap": 0,
+      "folds": [
+        1,
+        3
+      ],
+      "bins": {
+        "0 < gap <= 0.5 eV": {
+          "nonmetals": 4187,
+          "predicted_metal": {
+            "5910": 1469,
+            "5911": 1203,
+            "5912": 1442,
+            "ensemble": 1320
+          },
+          "rate_seed_mean": 0.3275216941326327,
+          "rate_seed_sd": 0.034966489197743436,
+          "rate_ensemble": 0.31526152376403155
+        },
+        "0.5 < gap <= 3 eV": {
+          "nonmetals": 12923,
+          "predicted_metal": {
+            "5910": 672,
+            "5911": 484,
+            "5912": 632,
+            "ensemble": 428
+          },
+          "rate_seed_mean": 0.04611932213882225,
+          "rate_seed_sd": 0.007663495103700348,
+          "rate_ensemble": 0.03311924475740927
+        },
+        "gap > 3 eV": {
+          "nonmetals": 6875,
+          "predicted_metal": {
+            "5910": 47,
+            "5911": 28,
+            "5912": 42,
+            "ensemble": 23
+          },
+          "rate_seed_mean": 0.005672727272727274,
+          "rate_seed_sd": 0.0014325611348067061,
+          "rate_ensemble": 0.0033454545454545456
+        }
+      },
+      "metal_recall_seed_mean": 0.8697544239797761,
+      "metal_recall_ensemble": 0.8724268689057422
+    },
+    "transformer": {
+      "materials": 42445,
+      "rows_without_true_gap": 0,
+      "folds": [
+        1,
+        3
+      ],
+      "bins": {
+        "0 < gap <= 0.5 eV": {
+          "nonmetals": 4187,
+          "predicted_metal": {
+            "5910": 1205,
+            "5911": 1268,
+            "5912": 1276,
+            "ensemble": 1191
+          },
+          "rate_seed_mean": 0.29846349812912987,
+          "rate_seed_sd": 0.00928796994468743,
+          "rate_ensemble": 0.2844518748507284
+        },
+        "0.5 < gap <= 3 eV": {
+          "nonmetals": 12923,
+          "predicted_metal": {
+            "5910": 487,
+            "5911": 509,
+            "5912": 640,
+            "ensemble": 417
+          },
+          "rate_seed_mean": 0.042198663880935794,
+          "rate_seed_sd": 0.006400866500994294,
+          "rate_ensemble": 0.03226804921457866
+        },
+        "gap > 3 eV": {
+          "nonmetals": 6875,
+          "predicted_metal": {
+            "5910": 32,
+            "5911": 42,
+            "5912": 34,
+            "ensemble": 24
+          },
+          "rate_seed_mean": 0.005236363636363636,
+          "rate_seed_sd": 0.0007696731086733356,
+          "rate_ensemble": 0.003490909090909091
+        }
+      },
+      "metal_recall_seed_mean": 0.83136511375948,
+      "metal_recall_ensemble": 0.835157096424702
+    }
+  },
+  "expt": {
+    "transformer": {
+      "materials": 4604,
+      "rows_without_true_gap": 317,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "bins": {
+        "0 < gap <= 0.5 eV": {
+          "nonmetals": 272,
+          "predicted_metal": {
+            "5910": 28,
+            "5911": 37,
+            "5912": 29,
+            "ensemble": 33
+          },
+          "rate_seed_mean": 0.11519607843137254,
+          "rate_seed_sd": 0.01813559875851561,
+          "rate_ensemble": 0.1213235294117647
+        },
+        "0.5 < gap <= 3 eV": {
+          "nonmetals": 1449,
+          "predicted_metal": {
+            "5910": 104,
+            "5911": 112,
+            "5912": 119,
+            "ensemble": 108
+          },
+          "rate_seed_mean": 0.0770646422820336,
+          "rate_seed_sd": 0.005179816079686089,
+          "rate_ensemble": 0.07453416149068323
+        },
+        "gap > 3 eV": {
+          "nonmetals": 433,
+          "predicted_metal": {
+            "5910": 33,
+            "5911": 32,
+            "5912": 40,
+            "ensemble": 31
+          },
+          "rate_seed_mean": 0.08083140877598152,
+          "rate_seed_sd": 0.010066741209100866,
+          "rate_ensemble": 0.07159353348729793
+        }
+      },
+      "metal_recall_seed_mean": 0.8955102040816327,
+      "metal_recall_ensemble": 0.8991836734693878
+    }
+  }
+}

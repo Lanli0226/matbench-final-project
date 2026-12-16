@@ -1,0 +1,9 @@
+outer: 0 verified, 171 to run, workers=4
+outer 25/171 last=official-5911-4-outer-None-RF-R01-reg fit_s=35.6273
+outer 50/171 last=official-5910-4-outer-None-CAT-C04-reg fit_s=3.5203
+outer 75/171 last=grouped-5910-4-outer-None-HGB-H01-pos fit_s=0.2536
+outer 100/171 last=grouped-5912-0-outer-None-HGB-H04-pos fit_s=0.7201
+outer 125/171 last=official-5910-1-outer-None-HGB-H04-clf fit_s=1.0583
+outer 150/171 last=official-5911-3-outer-None-HGB-H02-reg fit_s=0.5187
+outer 171/171 last=official-5912-4-outer-None-HGB-H02-reg fit_s=0.5151
+OUTER DONE

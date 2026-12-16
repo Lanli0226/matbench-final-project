@@ -1,0 +1,53 @@
+{
+  "seed": 5912,
+  "fold": "fold_2",
+  "n_train": 3937,
+  "n_test": 984,
+  "representation_seconds": 0.115536900004372,
+  "representation_sha256": "68f8fe70a9ca8bb40c0081ec36a52615113d9534bcab2b8f93a6be33c683b619",
+  "A": {
+    "balanced_accuracy": 0.9085020242914981,
+    "roc_auc": 0.9697554325373874,
+    "accuracy": 0.9085365853658537,
+    "f1": 0.9074074074074074,
+    "confusion_matrix": [
+      [
+        453,
+        41
+      ],
+      [
+        49,
+        441
+      ]
+    ],
+    "features": 132,
+    "fit_predict_seconds": 4.11508909999975,
+    "effective_max_features": 11
+  },
+  "B": {
+    "balanced_accuracy": 0.9034165083037263,
+    "roc_auc": 0.9672663802363051,
+    "accuracy": 0.9034552845528455,
+    "f1": 0.90216271884655,
+    "confusion_matrix": [
+      [
+        451,
+        43
+      ],
+      [
+        52,
+        438
+      ]
+    ],
+    "features": 148,
+    "fit_predict_seconds": 5.59080430000904,
+    "effective_max_features": 11
+  },
+  "delta_B_minus_A": {
+    "balanced_accuracy": -0.005085515987771738,
+    "roc_auc": -0.0024890523010823173,
+    "accuracy": -0.005081300813008172,
+    "f1": -0.005244688560857469
+  },
+  "predictions_sha256": "814c0033c674834c651cde9244e2e7adf63159c038de51a88b900ea31f2e5bb4"
+}

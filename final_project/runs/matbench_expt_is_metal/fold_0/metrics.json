@@ -1,0 +1,11 @@
+{
+  "fold": "fold_0",
+  "training_rows": 3936,
+  "test_rows": 985,
+  "metrics": {
+    "rocauc": 0.9751684161052797,
+    "balanced_accuracy": 0.9187005780156171,
+    "f1": 0.9163179916317992,
+    "accuracy": 0.9187817258883249
+  }
+}

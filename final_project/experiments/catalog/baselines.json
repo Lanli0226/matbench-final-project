@@ -1,0 +1,225 @@
+[
+  {
+    "task": "matbench_expt_gap",
+    "id": "01_hgb_baseline",
+    "title": "實驗能隙的直方圖梯度提升樹基準",
+    "model": "HistGradientBoostingRegressor",
+    "data": "4,604 筆化學式，132 欄 Magpie，官方五折，種子 5910。",
+    "method": "平方誤差，150 輪，學習率 0.08，最多 31 葉，每葉至少 20 筆，關閉早停。採首輪選材實驗的 A 模型。",
+    "result": "MAE 0.436169 ± 0.023854 eV（五折平均 ± 折間母體標準差），RMSE 0.8157 eV。692 筆負預測依規格保留。",
+    "runtime": "單執行緒 CPU，A 五折擬合合計 3.090 秒。與選材 B 共用的首輪起訖時間差為 7.105 秒，勿重複累計。",
+    "ablation": "N/A",
+    "entry": "train_screening.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/03-training.md",
+      "reports/04-four-task-protocol.md",
+      "reports/06-four-task-results.md",
+      "runs/official-v1/events.jsonl",
+      "runs/official-v1/summary.json",
+      "reports/four-task-verification.json"
+    ],
+    "scores": [
+      [
+        "HGB Magpie 132",
+        "MAE_eV",
+        0.4361692281531095,
+        0.023853982407154223
+      ]
+    ],
+    "sd_scope": "fold_population"
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "02_wide_gap_screening",
+    "title": "固定名額下的寬能隙選材與元素集合外推",
+    "model": "HistGradientBoostingRegressor / HistGradientBoostingClassifier",
+    "data": "4,604 筆化學式，Magpie 132 欄，433 筆大於 3 eV。首輪官方五折種子 5910，第二輪另做元素集合互斥五折，種子 5910、5911、5912。",
+    "method": "A 依預測能隙排序，B 依超過 3 eV 的機率排序。每折取前約 10%，共 464 席。固定 31 葉，另以內三折命中數選 15 或 31 葉，平手取 15。",
+    "result": "首輪官方 A/B 命中 299/323 筆。第二輪內驗證選模後，官方為 293/326，元素集合互斥為 313/326。B 每折多命中 6.6 ± 2.5 與 2.6 ± 2.1 筆（折間樣本標準差）。三種子排名相同。",
+    "runtime": "單執行緒 CPU。首輪 A/B 五折擬合各 3.090/3.772 秒，合併起訖差 7.105 秒，含能隙基準。第二輪 30 組外折與種子起訖差 228.676 秒。",
+    "ablation": "將固定 31 葉改成內驗證選模，官方 B 命中由 323 增至 326，分組 B 由 329 降至 326。分組與官方測試名單不同。",
+    "entry": "screening_stability.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/03-training.md",
+      "reports/round2-screening.md",
+      "train_screening.py",
+      "runs/official-v1/events.jsonl",
+      "runs/official-v1/summary.json",
+      "runs/screening-round2/events.jsonl",
+      "runs/screening-round2/summary.json",
+      "runs/screening-round2/wide_misses.csv.gz",
+      "verify_screening_stability.py"
+    ],
+    "scores": [],
+    "sd_scope": "fold_population"
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "03_zhuo_reproduction",
+    "title": "重現 Zhuo 兩階段模型並移植到官方五折",
+    "model": "RBF SVC + SVR",
+    "data": "作者的分類與回歸表分別以種子 15 留出 10%。另用作者元素表為 Matbench 4,604 筆化學式建立 136 欄描述子，按官方五折重訓。",
+    "method": "訓練集標準化。SVC 先分金屬與非金屬，SVR 僅擬合正能隙。兩者 γ 均為 0.01，C 各為 10^1.5 和 10，SVR ε 為 0.1。官方資料的缺值以折內訓練中位數補齊。",
+    "result": "作者切分分類準確率 0.8963，低於論文 0.92，獨立 SVR 的 RMSE 為 0.4409 eV。官方五折端到端 MAE 0.396894 ± 0.018490 eV（折間母體標準差），RMSE 1.0029 eV，寬能隙命中 301/464。兩套評分母體不同。",
+    "runtime": "N/A",
+    "ablation": "N/A",
+    "entry": "round2_zhuo.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/round2-zhuo.md",
+      "requirements-zhuo.txt",
+      "runs/zhuo-round2/summary.json",
+      "runs/zhuo-round2/oof.csv.gz"
+    ],
+    "scores": [
+      [
+        "Zhuo SVC + SVR",
+        "MAE_eV",
+        0.3968944790633999,
+        0.01848950966523219
+      ]
+    ],
+    "sd_scope": "fold_population"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "01_hgb_baseline",
+    "title": "實驗金屬性的直方圖梯度提升樹基準",
+    "model": "HistGradientBoostingClassifier",
+    "data": "4,921 筆化學式，其中 2,451 筆為金屬，Magpie 132 欄，官方五折，種子 5910。",
+    "method": "對數損失，150 輪，學習率 0.08，最多 31 葉，每葉至少 20 筆，關閉早停。以金屬機率算 AUC，分類門檻為 p > 0.5。",
+    "result": "ROC-AUC 0.972633 ± 0.001819（五折平均 ± 折間母體標準差），平衡準確率 0.9138，F1 0.9127。",
+    "runtime": "CPU 限兩執行緒，五折擬合合計 3.165 秒，訓練程序起訖差 3.375 秒。",
+    "ablation": "N/A",
+    "entry": "train_property.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/04-four-task-protocol.md",
+      "reports/expt-metal-preparation.json",
+      "reports/06-four-task-results.md",
+      "runs/matbench_expt_is_metal/events.jsonl",
+      "runs/matbench_expt_is_metal/summary.json",
+      "reports/four-task-verification.json"
+    ],
+    "scores": [
+      [
+        "HGB Magpie 132",
+        "ROC_AUC",
+        0.9726334518734563,
+        0.0018189743690270482
+      ]
+    ],
+    "sd_scope": "fold_population"
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "01_hgb_baseline",
+    "title": "PBE 能隙的直方圖梯度提升樹基準",
+    "model": "HistGradientBoostingRegressor",
+    "data": "106,113 筆晶體，Magpie 132 欄加 6 欄晶胞特徵，官方五折，種子 5910。",
+    "method": "平方誤差，150 輪，學習率 0.08，最多 31 葉，每葉至少 20 筆，關閉早停。",
+    "result": "MAE 0.485420 ± 0.004388 eV（五折平均 ± 折間母體標準差），RMSE 0.750740 eV。",
+    "runtime": "CPU 限兩執行緒，五折擬合合計 33.825 秒，訓練程序起訖差 211.777 秒。",
+    "ablation": "N/A",
+    "entry": "train_property.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/04-four-task-protocol.md",
+      "reports/mp-preparation.json",
+      "reports/06-four-task-results.md",
+      "runs/matbench_mp_gap/events.jsonl",
+      "runs/matbench_mp_gap/summary.json",
+      "reports/four-task-verification.json"
+    ],
+    "scores": [
+      [
+        "HGB 138",
+        "MAE_eV",
+        0.4854200351284296,
+        0.0043877385405781035
+      ]
+    ],
+    "sd_scope": "fold_population"
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "02_local_structure_ablation",
+    "title": "局部配位與近鄰距離的增量效果",
+    "model": "HistGradientBoostingRegressor",
+    "data": "106,113 筆晶體，固定官方五折與種子 5910，依序比較 132、138、146 欄。",
+    "method": "沿用 150 輪、學習率 0.08、最多 31 葉的首輪模型及 138 欄基準預測。以最近鄰距離的 1.15 倍定義配位範圍，對最近鄰距離及配位數各取最小、平均、標準差與最大值。",
+    "result": "132、138、146 欄 MAE 依序為 0.487782、0.485420、0.478473 eV。146 欄的 RMSE 為 0.740952 eV。折間離散程度均用五折母體標準差。",
+    "runtime": "局部特徵前處理 21.659 秒。CPU 各限兩執行緒，132 與 146 欄並行，五折擬合各 25.432、25.858 秒，程序起訖差各 27.349、27.742 秒。138 欄沿用首輪。",
+    "ablation": "加入 6 欄晶胞特徵，配對 MAE 差為 −0.002362 ± 0.002288 eV，4/5 折改善。再加 8 欄局部特徵為 −0.006947 ± 0.002882 eV，5/5 折改善。無法分離距離與配位的個別貢獻。",
+    "entry": "round2_mp.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/round2-mp.md",
+      "runs/round2-mp/verification.json",
+      "runs/round2-mp/composition/events.jsonl",
+      "runs/round2-mp/local/events.jsonl",
+      "runs/matbench_mp_gap/summary.json"
+    ],
+    "scores": [
+      [
+        "HGB 132",
+        "MAE_eV",
+        0.48778174271661384,
+        0.0023801052719325364
+      ],
+      [
+        "HGB 146",
+        "MAE_eV",
+        0.4784731086968062,
+        0.001702663927955871
+      ]
+    ],
+    "sd_scope": "fold_population"
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "01_hgb_baseline",
+    "title": "PBE 金屬性的直方圖梯度提升樹基準",
+    "model": "HistGradientBoostingClassifier",
+    "data": "106,113 筆晶體，其中 46,151 筆為金屬。Magpie 132 欄加 6 欄晶胞特徵，官方五折，種子 5910。",
+    "method": "對數損失，150 輪，學習率 0.08，最多 31 葉，每葉至少 20 筆，關閉早停。以金屬機率算 AUC，分類門檻為 p > 0.5。",
+    "result": "ROC-AUC 0.953433 ± 0.001051（五折平均 ± 折間母體標準差），平衡準確率 0.8829，F1 0.8675。",
+    "runtime": "CPU 限兩執行緒，五折擬合合計 41.524 秒，訓練程序起訖差 172.846 秒。",
+    "ablation": "N/A",
+    "entry": "train_property.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/04-four-task-protocol.md",
+      "reports/mp-preparation.json",
+      "reports/06-four-task-results.md",
+      "runs/matbench_mp_is_metal/events.jsonl",
+      "runs/matbench_mp_is_metal/summary.json",
+      "reports/four-task-verification.json"
+    ],
+    "scores": [
+      [
+        "HGB 138",
+        "ROC_AUC",
+        0.9534331839523578,
+        0.0010505232412904744
+      ]
+    ],
+    "sd_scope": "fold_population"
+  }
+]

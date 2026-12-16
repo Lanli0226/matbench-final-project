@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.open-slide/
+export/*_image.pptx

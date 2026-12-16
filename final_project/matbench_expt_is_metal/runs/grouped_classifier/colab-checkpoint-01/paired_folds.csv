@@ -1,0 +1,16 @@
+protocol,model,baseline,seed,fold,ba_pp,auc
+official,rf,rf,5910,0,0.0,0.0
+official,rf,rf,5910,1,0.0,0.0
+official,rf,rf,5910,2,0.0,0.0
+official,rf,rf,5910,3,0.0,0.0
+official,rf,rf,5910,4,0.0,0.0
+official,rf,rf,5911,0,0.0,0.0
+official,rf,rf,5911,1,0.0,0.0
+official,rf,rf,5911,2,0.0,0.0
+official,rf,rf,5911,3,0.0,0.0
+official,rf,rf,5911,4,0.0,0.0
+official,rf,rf,5912,0,0.0,0.0
+official,rf,rf,5912,1,0.0,0.0
+official,rf,rf,5912,2,0.0,0.0
+official,rf,rf,5912,3,0.0,0.0
+official,rf,rf,5912,4,0.0,0.0

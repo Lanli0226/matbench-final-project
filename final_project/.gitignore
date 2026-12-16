@@ -1,0 +1,7 @@
+/work/
+/handoff/
+/.worktrees/
+!/.python-version
+/data/raw/
+/data/processed/
+/data/features/

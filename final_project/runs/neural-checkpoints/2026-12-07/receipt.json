@@ -1,0 +1,92 @@
+{
+  "captured_at": "2026-12-07T14:19:34+08:00",
+  "input_sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0",
+  "fold": 0,
+  "checkpoints": [
+    {
+      "file": "lr-0.0003/seed-5910/transformer/checkpoint-00001035.pt",
+      "sha256": "462519e038938d5c0711ceb452d4282963c5895e2c13fdb8d3348ce48a0bb731",
+      "completed_epochs": 80,
+      "batch_in_epoch": 0,
+      "step": 95520,
+      "best_epoch": 70,
+      "best_validation_mae_eV": 0.3537154080856814,
+      "config": {
+        "input_sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0",
+        "model": "transformer",
+        "seed": 5910,
+        "batch": 64,
+        "lr": 0.0003,
+        "version": 2,
+        "torch": "2.14.1",
+        "device": "cpu",
+        "patience": 10,
+        "max_epochs": 80
+      }
+    },
+    {
+      "file": "lr-0.0003/seed-5911/transformer/checkpoint-00000968.pt",
+      "sha256": "1411ee3e5ef3caa6f4ee1d7b9cdac55133449b65e673247eebc8bf98826850ee",
+      "completed_epochs": 74,
+      "batch_in_epoch": 1044,
+      "step": 89400,
+      "best_epoch": 72,
+      "best_validation_mae_eV": 0.3563305683138233,
+      "config": {
+        "input_sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0",
+        "model": "transformer",
+        "seed": 5911,
+        "batch": 64,
+        "lr": 0.0003,
+        "version": 2,
+        "torch": "2.14.1",
+        "device": "cpu",
+        "patience": 10,
+        "max_epochs": 80
+      }
+    },
+    {
+      "file": "lr-0.001/seed-5910/cgcnn/checkpoint-00000326.pt",
+      "sha256": "40469552580cf74bcb8c8a3471a5816709e2076b1b527df0c39dc24941e5aead",
+      "completed_epochs": 25,
+      "batch_in_epoch": 250,
+      "step": 30100,
+      "best_epoch": 24,
+      "best_validation_mae_eV": 0.32088191625240314,
+      "config": {
+        "input_sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0",
+        "model": "cgcnn",
+        "seed": 5910,
+        "batch": 64,
+        "lr": 0.001,
+        "version": 2,
+        "torch": "2.14.1",
+        "device": "cpu",
+        "patience": 10,
+        "max_epochs": 80
+      }
+    },
+    {
+      "file": "lr-0.001/seed-5910/transformer/checkpoint-00000698.pt",
+      "sha256": "5fb504dac93d377f17e137518eedff785c59a14ec0110439e366eaeabc77b3aa",
+      "completed_epochs": 54,
+      "batch_in_epoch": 0,
+      "step": 64476,
+      "best_epoch": 44,
+      "best_validation_mae_eV": 0.3849562421846564,
+      "config": {
+        "input_sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0",
+        "model": "transformer",
+        "seed": 5910,
+        "batch": 64,
+        "lr": 0.001,
+        "version": 2,
+        "torch": "2.14.1",
+        "device": "cpu",
+        "patience": 10,
+        "max_epochs": 80
+      }
+    }
+  ],
+  "checkpoints_zip_sha256": "670fd15ae289038ea42e9e307a11042fe4dd2db492ac71903fca5baef9e651dd"
+}

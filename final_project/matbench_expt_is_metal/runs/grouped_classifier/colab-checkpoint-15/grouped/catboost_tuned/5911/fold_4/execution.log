@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/content/metal-grouped/final_project/matbench_expt_is_metal/src/grouped_classifier/train.py", line 181, in <module>
+    worker(args)
+  File "/content/metal-grouped/final_project/matbench_expt_is_metal/src/grouped_classifier/train.py", line 59, in worker
+    p, cost = fit(config,tr,v)
+              ^^^^^^^^^^^^^^^^
+  File "/content/metal-grouped/final_project/matbench_expt_is_metal/src/grouped_classifier/train.py", line 39, in fit
+    model.fit(x[tr],y[tr])
+  File "/content/metal-grouped/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/catboost/core.py", line 5547, in fit
+    self._fit(X, y, cat_features, text_features, embedding_features, None, graph, sample_weight, None, None, None, None, baseline, use_best_model,
+  File "/content/metal-grouped/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/catboost/core.py", line 2716, in _fit
+    self._train(
+  File "/content/metal-grouped/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/catboost/core.py", line 1824, in _train
+    self._object._train(train_pool, test_pool, params, allow_clear_pool, init_model._object if init_model else None)
+  File "_catboost.pyx", line 5430, in _catboost._CatBoost._train
+  File "_catboost.pyx", line 5479, in _catboost._CatBoost._train
+KeyboardInterrupt

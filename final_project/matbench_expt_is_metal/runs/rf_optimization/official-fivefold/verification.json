@@ -1,0 +1,117 @@
+{
+  "verified": true,
+  "stages": {
+    "1": {
+      "verified": true,
+      "stage": 1,
+      "paired_folds": 15,
+      "official_samples_per_seed": 4921,
+      "new_fit_count": 45,
+      "baseline_files_unchanged": true,
+      "selection_excludes_outer_test": true,
+      "mean_A": {
+        "balanced_accuracy": 0.9144901958573612,
+        "roc_auc": 0.9725738763887852,
+        "accuracy": 0.9145155654602233,
+        "f1": 0.9136086406016765
+      },
+      "mean_B": {
+        "balanced_accuracy": 0.9161620794000624,
+        "roc_auc": 0.9725738763887852,
+        "accuracy": 0.9161409626786625,
+        "f1": 0.9162789724105213
+      },
+      "descriptive_tie": true
+    },
+    "2": {
+      "verified": true,
+      "stage": 2,
+      "paired_folds": 15,
+      "official_samples_per_seed": 4921,
+      "new_fit_count": 15,
+      "baseline_files_unchanged": true,
+      "selection_excludes_outer_test": true,
+      "mean_A": {
+        "balanced_accuracy": 0.9144901958573612,
+        "roc_auc": 0.9725738763887852,
+        "accuracy": 0.9145155654602233,
+        "f1": 0.9136086406016765
+      },
+      "mean_B": {
+        "balanced_accuracy": 0.9080581800734014,
+        "roc_auc": 0.9680342165478377,
+        "accuracy": 0.9080804203981127,
+        "f1": 0.9072326096074362
+      },
+      "descriptive_tie": true
+    },
+    "3": {
+      "verified": true,
+      "stage": 3,
+      "paired_folds": 15,
+      "official_samples_per_seed": 4921,
+      "new_fit_count": 15,
+      "baseline_files_unchanged": true,
+      "selection_excludes_outer_test": true,
+      "mean_A": {
+        "balanced_accuracy": 0.9144901958573612,
+        "roc_auc": 0.9725738763887852,
+        "accuracy": 0.9145155654602233,
+        "f1": 0.9136086406016765
+      },
+      "mean_B": {
+        "balanced_accuracy": 0.9147012929696728,
+        "roc_auc": 0.9723045281339693,
+        "accuracy": 0.9147184047982612,
+        "f1": 0.9140203485498852
+      },
+      "descriptive_tie": true
+    },
+    "4": {
+      "verified": true,
+      "stage": 4,
+      "paired_folds": 15,
+      "official_samples_per_seed": 4921,
+      "new_fit_count": 15,
+      "baseline_files_unchanged": true,
+      "selection_excludes_outer_test": true,
+      "mean_A": {
+        "balanced_accuracy": 0.9144901958573612,
+        "roc_auc": 0.9725738763887852,
+        "accuracy": 0.9145155654602233,
+        "f1": 0.9136086406016765
+      },
+      "mean_B": {
+        "balanced_accuracy": 0.9140805119263996,
+        "roc_auc": 0.9732964334921367,
+        "accuracy": 0.9141085799182865,
+        "f1": 0.9131633914459304
+      },
+      "descriptive_tie": true
+    },
+    "5": {
+      "verified": true,
+      "stage": 5,
+      "paired_folds": 15,
+      "official_samples_per_seed": 4921,
+      "new_fit_count": 15,
+      "baseline_files_unchanged": true,
+      "selection_excludes_outer_test": true,
+      "mean_A": {
+        "balanced_accuracy": 0.9144901958573612,
+        "roc_auc": 0.9725738763887852,
+        "accuracy": 0.9145155654602233,
+        "f1": 0.9136086406016765
+      },
+      "mean_B": {
+        "balanced_accuracy": 0.9088539975304748,
+        "roc_auc": 0.9710702847066414,
+        "accuracy": 0.9088935660930213,
+        "f1": 0.9075704552656094
+      },
+      "descriptive_tie": false
+    }
+  },
+  "new_fits": 105,
+  "all_stages_independent_against_original_baseline": true
+}

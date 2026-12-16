@@ -1,0 +1,48 @@
+site_name: MatBench
+site_description: A benchmark and leaderboard for predicting materials properties
+copyright: Materials Project (Maintained by Alex Dunn of HackingMaterials Group)
+
+docs_dir: docs_src
+site_dir: docs
+
+hooks:
+  - scripts/docs_publish.py
+
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: blue
+    accent: green
+  logo: static/matbench_logo.png
+  favicon: static/matbench_logo_favicon.png
+  hide:
+    - navigation
+    - toc
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+  font:
+    text: Helvetica
+    code: Monaco
+
+plugins:
+  - search
+  - mkdocstrings
+
+markdown_extensions:
+  - admonition
+  - meta
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+repo_url: https://github.com/hackingmaterials/matbench
+
+extra_javascript:
+  - https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/responsive-plots.js
+
+extra_css:
+  - stylesheets/aesthetic_fixes.css

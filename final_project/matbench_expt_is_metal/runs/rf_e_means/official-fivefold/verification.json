@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "paired_folds": 15,
+  "official_samples_per_seed": 4921,
+  "rf_fits": 30,
+  "cluster_fits": 15,
+  "scaler_means_and_variances_match_train_only": true,
+  "baseline_replay_matches": true,
+  "baseline_files_unchanged": true,
+  "effective_rf_max_features_both_arms": 11,
+  "original_feature_columns": 132,
+  "new_derived_columns": 16,
+  "external_material_data": false,
+  "mean_A": {
+    "balanced_accuracy": 0.9144901958573612,
+    "roc_auc": 0.9725738763887852,
+    "accuracy": 0.9145155654602233,
+    "f1": 0.9136086406016765
+  },
+  "mean_B": {
+    "balanced_accuracy": 0.9117097650013442,
+    "roc_auc": 0.9707957397690641,
+    "accuracy": 0.9117393696779607,
+    "f1": 0.9107081236950628
+  },
+  "descriptive_tie": true
+}

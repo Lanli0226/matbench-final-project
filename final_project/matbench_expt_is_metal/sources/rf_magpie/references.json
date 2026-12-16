@@ -1,0 +1,13 @@
+{
+  "official_matbench_commit": "2d69448adcdad77c074ffb87619e17ac14366f39",
+  "rf_runner": "https://github.com/materialsproject/matbench/blob/2d69448adcdad77c074ffb87619e17ac14366f39/benchmarks/matbench_v0.1_rf/run.py",
+  "rf_metadata": "https://github.com/materialsproject/matbench/blob/2d69448adcdad77c074ffb87619e17ac14366f39/benchmarks/matbench_v0.1_rf/info.json",
+  "automatminer_commit": "9f0cb61d59ac833e4c00e15d433139b48d6f45fd",
+  "core_url": "https://github.com/hackingmaterials/automatminer/blob/9f0cb61d59ac833e4c00e15d433139b48d6f45fd/automatminer/preprocessing/core.py",
+  "core_sha256": "a7be06f55303dbf561f006517e28b990c810b863dbce93720b125d88801a8e45",
+  "adaptor_url": "https://github.com/hackingmaterials/automatminer/blob/9f0cb61d59ac833e4c00e15d433139b48d6f45fd/automatminer/automl/adaptors.py",
+  "adaptor_sha256": "530835e11c031d87cda61c43b3d7ac9a0cd00932ebf436c64071fb522eb419b8",
+  "historical_probability_auc_available": false,
+  "historical_rf_seed": null,
+  "interpretation": "Current finite numeric Magpie input makes historical numeric cleaning an identity; no replacement of missing-value policy is silently applied."
+}

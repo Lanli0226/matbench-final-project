@@ -1,0 +1,26 @@
+{
+ "cand": "R01",
+ "end": 1796467228.8599124,
+ "family": "RF",
+ "fit_id": "official-5912-3-outer-None-RF-R01-reg",
+ "fit_s": 35.6122,
+ "fold": 3,
+ "inner": null,
+ "kind": "reg",
+ "n_pred": 921,
+ "n_train": 3683,
+ "pid": 80705,
+ "pred_sha256": "e4010ef5d2b6b341bce8e74af171b65e1a3a39f62576d278f2bc93806a3eaab4",
+ "predict_s": 0.0462,
+ "protocol": "official",
+ "rows_sha256": "aa031a1ad4928c74917133d8f488b263de2ce724719f6e1e0414fed3bb316a95",
+ "seed": 5912,
+ "stage": "outer",
+ "start": 1796467193.201567,
+ "threads": [
+  {
+   "api": "openblas",
+   "n": 1
+  }
+ ]
+}

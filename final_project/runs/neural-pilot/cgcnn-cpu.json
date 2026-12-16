@@ -1,0 +1,39 @@
+{
+  "config": {
+    "input_sha256": "589007a72e6d1c85751bd3420bd056226acb264af6e75a76f0111f0bfab72881",
+    "model": "cgcnn",
+    "seed": 5910,
+    "batch": 32,
+    "lr": 0.001,
+    "version": 1,
+    "torch": "2.14.1",
+    "device": "cpu"
+  },
+  "train": 1843,
+  "validation": 205,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_mae_eV": 1.0032789462950171,
+      "train_seconds": 1.569,
+      "validation_seconds": 0.082,
+      "peak_train_allocated_gpu_bytes": null
+    },
+    {
+      "epoch": 2,
+      "validation_mae_eV": 0.8605849521916087,
+      "train_seconds": 1.461,
+      "validation_seconds": 0.081,
+      "peak_train_allocated_gpu_bytes": null
+    },
+    {
+      "epoch": 3,
+      "validation_mae_eV": 0.7995795459282108,
+      "train_seconds": 1.6,
+      "validation_seconds": 0.088,
+      "peak_train_allocated_gpu_bytes": null
+    }
+  ],
+  "hardware": "arm64",
+  "python": "3.11.15"
+}

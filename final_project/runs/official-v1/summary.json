@@ -1,0 +1,87 @@
+{
+  "folds": [
+    {
+      "fold": "fold_0",
+      "test_rows": 921,
+      "wide": 76,
+      "slots": 93,
+      "hits_A": 55,
+      "hits_B": 59,
+      "difference_B_minus_A": 4,
+      "mae_A_eV": 0.40985050188156313,
+      "precision_A": 0.5913978494623656,
+      "recall_A": 0.7236842105263158,
+      "precision_B": 0.6344086021505376,
+      "recall_B": 0.7763157894736842
+    },
+    {
+      "fold": "fold_1",
+      "test_rows": 921,
+      "wide": 91,
+      "slots": 93,
+      "hits_A": 64,
+      "hits_B": 73,
+      "difference_B_minus_A": 9,
+      "mae_A_eV": 0.4217538094857787,
+      "precision_A": 0.6881720430107527,
+      "recall_A": 0.7032967032967034,
+      "precision_B": 0.7849462365591398,
+      "recall_B": 0.8021978021978022
+    },
+    {
+      "fold": "fold_2",
+      "test_rows": 921,
+      "wide": 92,
+      "slots": 93,
+      "hits_A": 58,
+      "hits_B": 67,
+      "difference_B_minus_A": 9,
+      "mae_A_eV": 0.4802018859492891,
+      "precision_A": 0.6236559139784946,
+      "recall_A": 0.6304347826086957,
+      "precision_B": 0.7204301075268817,
+      "recall_B": 0.7282608695652174
+    },
+    {
+      "fold": "fold_3",
+      "test_rows": 921,
+      "wide": 92,
+      "slots": 93,
+      "hits_A": 63,
+      "hits_B": 61,
+      "difference_B_minus_A": -2,
+      "mae_A_eV": 0.4348858196182278,
+      "precision_A": 0.6774193548387096,
+      "recall_A": 0.6847826086956522,
+      "precision_B": 0.6559139784946236,
+      "recall_B": 0.6630434782608695
+    },
+    {
+      "fold": "fold_4",
+      "test_rows": 920,
+      "wide": 82,
+      "slots": 92,
+      "hits_A": 59,
+      "hits_B": 63,
+      "difference_B_minus_A": 4,
+      "mae_A_eV": 0.4341541238306887,
+      "precision_A": 0.6413043478260869,
+      "recall_A": 0.7195121951219512,
+      "precision_B": 0.6847826086956522,
+      "recall_B": 0.7682926829268293
+    }
+  ],
+  "totals": {
+    "test_rows": 4604,
+    "wide": 433,
+    "slots": 464,
+    "hits_A": 299,
+    "hits_B": 323,
+    "difference_B_minus_A": 24,
+    "precision_A": 0.6443965517241379,
+    "recall_A": 0.6905311778290993,
+    "precision_B": 0.6961206896551724,
+    "recall_B": 0.745958429561201,
+    "mean_fold_mae_A_eV": 0.4361692281531095
+  }
+}

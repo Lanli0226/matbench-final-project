@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/src/classifier_comparison/run.py", line 252, in <module>
+    worker(args) if args.worker else supervise(args)
+    ^^^^^^^^^^^^
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/src/classifier_comparison/run.py", line 132, in worker
+    model = factory(args.model, args.seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/src/classifier_comparison/run.py", line 113, in factory
+    if not path.exists():
+           ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'exists'

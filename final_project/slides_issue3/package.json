@@ -1,0 +1,1 @@
+{"name":"matbench-issue3-slides","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"open-slide dev","build":"open-slide build"},"dependencies":{"@open-slide/core":"2.3.1","react":"19.2.8","react-dom":"19.2.8"},"devDependencies":{"@types/react":"19.2.18","@types/react-dom":"19.2.3"}}

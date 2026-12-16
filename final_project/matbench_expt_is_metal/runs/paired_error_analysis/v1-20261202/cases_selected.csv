@@ -1,0 +1,7 @@
+modal_quadrant,rank,rank_key,rank_value,selection,id,formula,label,chemsys,families,fold,p_rf_mean,p_tabpfn_mean,p_rf_seeds,p_tabpfn_seeds,gap_status,gap_ev,label_conflict,seen_chemsys_in_train,grouped_modal_quadrant,grouped_stable
+RF only correct,1,divergence,0.4101682278,selected,mb-expt-is-metal-2913,MnS,1,Mn-S,3d TM|nonmetal,1,0.5644444444,0.1542762167,0.5653;0.576;0.552,0.154;0.1795;0.1293,matched,0,False,False,RF only correct,False
+RF only correct,2,divergence,0.40799919,selected,mb-expt-is-metal-3523,RbTbSe2,0,Rb-Se-Tb,alkali|lanthanide|nonmetal,1,0.346,0.75399919,0.352;0.352;0.334,0.7836;0.7528;0.7255,matched,2.5,False,False,RF only correct,True
+TabPFN only correct,1,divergence,0.5321239467,selected,mb-expt-is-metal-1170,Cu(IrS2)2,1,Cu-Ir-S,3d TM|5d TM|nonmetal,0,0.16,0.6921239467,0.144;0.172;0.164,0.6581;0.6774;0.7408,matched,0,False,False,TabPFN only correct,True
+TabPFN only correct,2,divergence,0.5009682167,selected,mb-expt-is-metal-3370,PrSmO2,1,O-Pr-Sm,lanthanide|nonmetal,4,0.3613333333,0.86230155,0.358;0.352;0.374,0.8484;0.8592;0.8792,matched,0,False,False,TabPFN only correct,True
+both wrong,1,confidence,0.4992931017,selected,mb-expt-is-metal-1934,In11Cu9Se20,1,Cu-In-Se,3d TM|nonmetal|post-transition,1,0,0.001413796667,0;0;0,0.001706;0.001303;0.001232,matched,0,False,True,both wrong,True
+both wrong,2,confidence,0.4938324275,selected,mb-expt-is-metal-2316,La4In5S13,1,In-La-S,lanthanide|nonmetal|post-transition,4,0.006666666667,0.0056684783,0.006;0.008;0.006,0.00374;0.006208;0.007058,matched,0,False,False,both wrong,True

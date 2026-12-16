@@ -1,0 +1,25 @@
+{
+  "config": {
+    "input_sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0",
+    "model": "transformer",
+    "seed": 5910,
+    "batch": 32,
+    "lr": 0.001,
+    "version": 1,
+    "torch": "2.14.1",
+    "device": "cpu"
+  },
+  "train": 76401,
+  "validation": 8489,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_mae_eV": 0.5352128260070211,
+      "train_seconds": 7.422,
+      "validation_seconds": 0.171,
+      "peak_train_allocated_gpu_bytes": null
+    }
+  ],
+  "hardware": "arm64",
+  "python": "3.11.15"
+}

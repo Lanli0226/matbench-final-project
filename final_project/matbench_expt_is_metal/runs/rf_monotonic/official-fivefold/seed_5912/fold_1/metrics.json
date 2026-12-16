@@ -1,0 +1,60 @@
+{
+  "seed": 5912,
+  "fold": "fold_1",
+  "n_train": 3937,
+  "n_test": 984,
+  "baseline_max_probability_difference": 1.1102230246251565e-16,
+  "A": {
+    "balanced_accuracy": 0.9186400066099314,
+    "roc_auc": 0.9720441212922416,
+    "accuracy": 0.9186991869918699,
+    "f1": 0.917184265010352,
+    "confusion_matrix": [
+      [
+        461,
+        33
+      ],
+      [
+        47,
+        443
+      ]
+    ],
+    "fit_predict_seconds": 7.075595800008159,
+    "monotonic_diagnostic": {
+      "anchors": 16,
+      "grid_points": 17,
+      "max_increase": 0.016000000000000014,
+      "violations": 101
+    }
+  },
+  "B": {
+    "balanced_accuracy": 0.9166074526976783,
+    "roc_auc": 0.9719325786994961,
+    "accuracy": 0.9166666666666666,
+    "f1": 0.9151138716356108,
+    "confusion_matrix": [
+      [
+        460,
+        34
+      ],
+      [
+        48,
+        442
+      ]
+    ],
+    "fit_predict_seconds": 6.508876900014002,
+    "monotonic_diagnostic": {
+      "anchors": 16,
+      "grid_points": 17,
+      "max_increase": 0.0,
+      "violations": 0
+    }
+  },
+  "delta_B_minus_A": {
+    "balanced_accuracy": -0.002032553912253099,
+    "roc_auc": -0.00011154259274548384,
+    "accuracy": -0.002032520325203291,
+    "f1": -0.0020703933747412417
+  },
+  "predictions_sha256": "8c92a5fa30571f5e2ea15d25b3cab52b6a1f1c2eab3a2a65d3c85e5997ce1283"
+}

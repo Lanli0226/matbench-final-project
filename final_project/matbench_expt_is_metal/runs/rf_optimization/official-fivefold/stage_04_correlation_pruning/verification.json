@@ -1,0 +1,22 @@
+{
+  "verified": true,
+  "stage": 4,
+  "paired_folds": 15,
+  "official_samples_per_seed": 4921,
+  "new_fit_count": 15,
+  "baseline_files_unchanged": true,
+  "selection_excludes_outer_test": true,
+  "mean_A": {
+    "balanced_accuracy": 0.9144901958573612,
+    "roc_auc": 0.9725738763887852,
+    "accuracy": 0.9145155654602233,
+    "f1": 0.9136086406016765
+  },
+  "mean_B": {
+    "balanced_accuracy": 0.9140805119263996,
+    "roc_auc": 0.9732964334921367,
+    "accuracy": 0.9141085799182865,
+    "f1": 0.9131633914459304
+  },
+  "descriptive_tie": true
+}

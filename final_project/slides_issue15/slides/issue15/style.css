@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Noto+Sans+TC:wght@400;600;700&display=swap');
+
+.i15 { box-sizing: border-box; width: 1920px; height: 1080px; padding: 64px 108px 56px;
+  display: flex; flex-direction: column; background: #f4f1e8; color: #18373b;
+  font-family: 'Noto Sans TC', sans-serif; overflow: hidden; }
+.i15 header, .i15 footer { display: flex; justify-content: space-between; padding: 0 0 20px;
+  font: 700 27px 'Barlow Condensed', sans-serif; letter-spacing: .12em; border-bottom: 2px solid #18373b; }
+.i15 header span, .i15 footer span { font: 600 24px 'Noto Sans TC', sans-serif; letter-spacing: .04em; }
+.i15 footer { padding: 18px 0 0; border-bottom: 0; border-top: 1px solid #a3b3a8; color: #4f6d68; }
+.i15 article { flex: 1; padding-top: 56px; }
+.i15 .subject { font-size: 24px; font-weight: 700; letter-spacing: .1em; color: #ae4a32; margin: 0 0 24px; }
+.i15 h1 { font-size: 78px; line-height: 1.25; margin: 0 0 30px; }
+.i15 h2 { font-size: 53px; line-height: 1.3; margin: 0 0 30px; }
+.i15 .intro { font-size: 36px; max-width: 1390px; line-height: 1.55; margin: 20px 0; }
+.i15 table { width: 100%; border-collapse: collapse; font-size: 31px; margin: 24px 0;
+  background: transparent; font-variant-numeric: tabular-nums; }
+.i15 th, .i15 td { padding: 15px 18px; text-align: left; border-bottom: 1px solid #a8b8ad; }
+.i15 th { background: #dde7dc; font-weight: 700; }
+.i15 .point { font-size: 68px; line-height: 1.15; color: #a6432d; font-weight: 700; margin: 24px 0 10px; }
+.i15 .ci { font-size: 35px; line-height: 1.35; margin: 0 0 24px; }
+.i15 .caption { font-size: 27px; line-height: 1.5; margin: 20px 0 0; color: #465e5a; }
+.i15 .rule { width: 180px; height: 6px; background: #ae4a32; margin: 38px 0; }
+.i15 .leader-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+.i15 table.leader-compact { font-size: 25px; margin: 15px 0; }
+.i15 table.leader-compact th, .i15 table.leader-compact td { padding: 9px 12px; }
+.i15 table.leader-compact .new-entry { color: #9d3e29; font-weight: 700; }

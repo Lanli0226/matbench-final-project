@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "official_samples_per_seed": 4921,
+  "paired_folds": 15,
+  "fit_completions": 30,
+  "only_monotonic_cst_changed": true,
+  "original_baseline_files_unchanged": true,
+  "baseline_replay_matches": true,
+  "no_new_training_samples_or_feature_columns": true,
+  "constrained_model_runtime_grid_violations": 0,
+  "mean_A": {
+    "balanced_accuracy": 0.9144901958573612,
+    "roc_auc": 0.9725738763887852,
+    "accuracy": 0.9145155654602233,
+    "f1": 0.9136086406016765
+  },
+  "mean_B": {
+    "balanced_accuracy": 0.9134754311530263,
+    "roc_auc": 0.9725317638784859,
+    "accuracy": 0.9134992365152078,
+    "f1": 0.9126330475911648
+  },
+  "paired_ba_mean": -0.0010147647043349103,
+  "paired_ba_fold_sd_ddof1": 0.0010190292610908844,
+  "descriptive_tie": true
+}

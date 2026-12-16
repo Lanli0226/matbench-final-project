@@ -1,0 +1,26 @@
+task,id,model,comparison
+cross_task,02_transfer_expt_gap,Transformer,"從頭訓練 MAE 0.4500 eV。未出現在 MP 的 1,782 筆僅從 0.416 降到 0.381 eV。"
+cross_task,03_transfer_expt_is_metal,Transformer,"從頭訓練 AUC 0.9540。未出現在 MP 的 1,852 筆由 0.958 變為 0.957，沒有改善。"
+matbench_expt_gap,02_wide_gap_screening,HistGradientBoostingRegressor / HistGradientBoostingClassifier,將固定 31 葉改成內驗證選模，官方 B 命中由 323 增至 326，分組 B 由 329 降至 326。分組與官方測試名單不同。
+matbench_expt_gap,04_hurdle_regression,HGB、Random Forest、CatBoost,相對分組測試的 B，改用 p × r、用全部列訓練回歸器、移除分類器的 MAE 分別增加 0.038、0.010、0.686 eV，第二項區間含零。使用真實類別可減少 0.163 eV，僅作診斷。
+matbench_expt_gap,05_tabpfn_robustness,HGB、RF、CatBoost、TabPFN 3.5,相對 B，換用機率加權、回歸器納入零值、移除分類器的 MAE 變化依序為 +0.0229、+0.0013、+0.6910 eV。納入零值的差異無法分辨。
+matbench_expt_gap,06_tabpfn_official,TabPFN 3.5,TB 相對 T 的 MAE 下降 0.0434 eV（配對差 95% CI −0.0549 至 −0.0321）。相對 #10 的 HGB 兩階段模型下降 0.0479 eV。
+matbench_expt_gap,07_valence_ablation,TabPFN 3.5 hurdle,移除 p 分支 C 組的 Brier 差為 −0.0005（95% CI −0.0014 至 +0.0005）。移除 r 分支 C 組的正值 MAE 差為 −0.0012 eV（−0.0057 至 +0.0031）。兩者均落在預先設定的等效範圍。
+matbench_expt_gap,09_regularization,Transformer,最大正則化把訓練與驗證差距從 0.161 降到 0.054 eV，但驗證 MAE 增至 0.514 eV。
+matbench_expt_is_metal,03_rf_monotonic_ablation,Random Forest,只對第 44 號欄位（電負度範圍，從 0 起算）設定非遞增約束。相較原 RF，BA 變化 −0.1015 ± 0.1037 個百分點，依原規格判為平手。
+matbench_expt_is_metal,04_e_means,Random Forest + Faiss e-means,在原 132 欄後加 16 個群中心平方距離，BA 變化 −0.278 ± 0.110 個百分點，依折間波動規則判為平手。未比較一般 k-means。
+matbench_expt_is_metal,05_rf_optimization,Random Forest、Extra Trees,各階段相對原 RF 的 BA 差依序為 +0.167、−0.643、+0.021、−0.041、−0.564 個百分點。前四項依事前規則平手，Extra Trees 有退步趨勢。未串接設定。
+matbench_expt_is_metal,06_classifier_comparison,RF、CatBoost、TabICL v2、TabPFN 3.5,僅更換分類器。相對 RF，CatBoost、TabICL、TabPFN 的 BA 分別改變 −0.149、+0.705、+0.969 個百分點。兩種預訓練模型間差距小於折間波動。
+matbench_expt_is_metal,07_physical_ablation,RF、TabPFN 3.5,移除 30 欄未填滿軌域特徵，BA 下降 0.07 至 0.51 個百分點。分組 TabPFN 下降 0.51 個百分點，種子 SD 0.09、折間 SD 0.75 個百分點，無法推斷物理因果。
+matbench_expt_is_metal,08_grouped_classifier,RF、CatBoost、TabICL v2、TabPFN 3.5,"元素集合重疊從 1,450 筆降至 0。相較官方切分，分組 BA 平均下降 0.366 至 0.650 個百分點。兩種切分的折組成不同。"
+matbench_expt_is_metal,11_nano_tabpfn,nanoTabPFN,未預訓練 AUC 0.5253，同分組邏輯迴歸 0.8920，完整 132 欄邏輯迴歸 0.9341。
+matbench_mp_gap,02_local_structure_ablation,HistGradientBoostingRegressor,加入 6 欄晶胞特徵，配對 MAE 差為 −0.002362 ± 0.002288 eV，4/5 折改善。再加 8 欄局部特徵為 −0.006947 ± 0.002882 eV，5/5 折改善。無法分離距離與配位的個別貢獻。
+matbench_mp_gap,04_cgcnn,CGCNN,固定邊長的配對消融另見 05_cgcnn_distance_ablation。
+matbench_mp_gap,05_cgcnn_distance_ablation,CGCNN,相較真實距離的 0.2622 eV，固定邊長使 MAE 平均增加 0.086 eV。15/15 組皆變差，配對差 0.070–0.110 eV。
+matbench_mp_gap,06_training_schedule,Transformer、CGCNN,延長訓練使 CGCNN 降低 0.020 eV，餘弦重訓再降 0.007 eV，但訓練長度、起點與部分硬體也有變化，無法單獨歸因於排程。
+matbench_mp_gap,07_tabpfn_structure,TabPFN v3.5,加入 6 項晶胞統計與 8 項近鄰特徵，ΔMAE −0.0388 ± 0.0024 eV。
+matbench_mp_gap,11_tabpfn_polymorph,TabPFN v3.5,C132 只排對 0.033%，同組成輸入幾乎都打平。
+matbench_mp_is_metal,04_threshold_tuning,Transformer、CGCNN,從 0.5 改成調整後門檻，CGCNN 平衡準確率只提高 0.0003，窄能隙非金屬誤判率從 32.5% 升至 35.2%。Transformer 誤判率從 29.5% 升至 33.6%。
+matbench_mp_is_metal,05_tabpfn_structure,TabPFN v3.5,加入 6 項晶胞統計與 8 項近鄰特徵，ΔAUC +0.0071 ± 0.0003。
+matbench_mp_is_metal,07_matched_recall,HGB / CGCNN / Transformer,CGCNN 在固定門檻 0.5 的誤判率為 32.49%，召回率為 86.98%。
+matbench_mp_is_metal,08_hgb_structure,HGB,加入結構特徵後 AUC 增加 0.00546。

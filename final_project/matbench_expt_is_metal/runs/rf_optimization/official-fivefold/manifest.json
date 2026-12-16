@@ -1,0 +1,187 @@
+{
+  "task": "matbench_expt_is_metal",
+  "samples": 4921,
+  "original_features": 132,
+  "seeds": [
+    5910,
+    5911,
+    5912
+  ],
+  "stages": {
+    "1": "threshold",
+    "2": "leaf_size",
+    "3": "max_features",
+    "4": "correlation_pruning",
+    "5": "extra_trees"
+  },
+  "threshold_candidates_in_tie_priority": [
+    0.5,
+    0.45,
+    0.55,
+    0.4,
+    0.6
+  ],
+  "inner_splits": 3,
+  "correlation_cutoff": 0.95,
+  "parameters": {
+    "1": {
+      "class": "RandomForestClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 11,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 500,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 5910,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "2": {
+      "class": "RandomForestClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 11,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 500,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 5910,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "3": {
+      "class": "RandomForestClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 32,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 500,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 5910,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "4": {
+      "class": "RandomForestClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 11,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 500,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 5910,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "5": {
+      "class": "ExtraTreesClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 11,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 500,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 5910,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  },
+  "data_sha256": "8f2a4f9bacdcbc5c2c73615629ee7986f09d39bed40ba7db52b61b2889730887",
+  "split_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d",
+  "source_hashes": {
+    "optimize_five.py": "7071bdfd858a63c07b0a520b765feb43a11c5a55d9d8961ace848a274911c958",
+    "run.py": "37e79a630ad9e29ea9e2b2f93d2d000b565ac00826e0e09548b7e1049a21fb84",
+    "protocol.md": "c59038a35a264567e4b4f2eb54e58c4a4e6c669dece7b2609f831d9b0624e0ff",
+    "uv.lock": "6a2ec5987dac38db1f691ef0c1fb83534f1bc586a776c591cc8ac66b2b004da4"
+  },
+  "baseline_artifact_hashes": {
+    "features.npz": "0448471da2a9b78b591ae96c36126689cd0974e71ca457f6d75b31d65fb0d35d",
+    "environment.json": "4a4e71ace11e779f80a703e5d77ed0f5bcc85897309ffa650dae9898ba41d1a5",
+    "seed_5910/fold_0/predictions.csv.gz": "4021e19fbc78f75860c06271db7355344c89f2d674c5f1709c9fee9a7ef05e55",
+    "seed_5910/fold_1/predictions.csv.gz": "b887cdd2e624e2912630f3efd6272c30e0c5be6f878d38cbfbd8d5c32d2838bd",
+    "seed_5910/fold_2/predictions.csv.gz": "132d8246973b020298c53cb4eb525b1abe99f32f915d10f40f7f2c51e4eb54d6",
+    "seed_5910/fold_3/predictions.csv.gz": "193c658ddd3f6815e67dd1ae26f79e0c1ead89995c566223bcce4265a25db9b0",
+    "seed_5910/fold_4/predictions.csv.gz": "d13916cf9028c1a3c266d13784a171db7eb52ba2bf03c12dfc17a4abf5ab94b5",
+    "seed_5911/fold_0/predictions.csv.gz": "611e498b733c0074d1bf4020d62feb2bf22d3f8e30c0ace799afeb8e77522f5d",
+    "seed_5911/fold_1/predictions.csv.gz": "c250f67abc8bc22fef871a2b3a0cf865a058c0b9a23b1d29461fa1444deb3599",
+    "seed_5911/fold_2/predictions.csv.gz": "4086c291640be22f7115d3f934497cad79e69e13fbd3caa0661aae0f5cb6af76",
+    "seed_5911/fold_3/predictions.csv.gz": "10beab7c0015374b00e8b3fcd00300e8e088c00598e4dc64b18d04e19c0e51e7",
+    "seed_5911/fold_4/predictions.csv.gz": "83475c657ed203f18e0b687cde59cf3cc68e6f9e0dec151219b8ec13e45ce46b",
+    "seed_5912/fold_0/predictions.csv.gz": "40879f7d10a6fe4199b655a704b2b3069d557a41a35b08bef634d1a779c8c6b2",
+    "seed_5912/fold_1/predictions.csv.gz": "2116c9a2adec815dbe16fb07f769507f777f2c068cc4708e678da6bb8f5f5461",
+    "seed_5912/fold_2/predictions.csv.gz": "86711ddee2e1a51785920cc5b81cec482c7fe0fc23ff765f442e14ac14f8f6a6",
+    "seed_5912/fold_3/predictions.csv.gz": "7336cd6226ca63560e362447e88dd5debea6982728aa5d6ff2faa48d53b4a880",
+    "seed_5912/fold_4/predictions.csv.gz": "fdb6f9573b1f4822caceb837e04264641cb48274d0dbbb703551638576ccc2c3"
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "matplotlib": "3.11.2"
+  },
+  "baseline_reused": true,
+  "planned_new_fits": 105,
+  "external_material_data": false,
+  "stage_selection_policy": "All five independent interventions fixed before training; no outer-test winner propagation"
+}

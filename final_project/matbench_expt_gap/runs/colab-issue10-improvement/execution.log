@@ -1,0 +1,9 @@
+
+2026-12-05T09:05:22.211226+00:00 START from source
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: final_project/matbench_expt_gap/.venv
+Installed 44 packages in 393ms
+Passed audit, splits SHA256 7f93f9ca20dd9e44e121efd89cccfa4e8505553fb33b2fa2048f16ae1603f5d6
+Saved 4604 × 132 features and fold checks to /content/expt-gap-issue10-e609290487c0/tmpj4dl1bqd/result/magpie
+Passed features, splits SHA256 7f93f9ca20dd9e44e121efd89cccfa4e8505553fb33b2fa2048f16ae1603f5d6
+2026-12-05T09:06:04.320362+00:00 COMPLETE

@@ -1,0 +1,162 @@
+{
+  "groups": [
+    {
+      "protocol": "official",
+      "seed": 5910,
+      "quadrants": {
+        "both correct": 4447,
+        "RF only correct": 56,
+        "TabPFN only correct": 101,
+        "both wrong": 317
+      },
+      "rf": {
+        "tp": 2226,
+        "tn": 2277,
+        "fp": 193,
+        "fn": 225,
+        "pooled_ba": 0.9150315412861312,
+        "pooled_auc": 0.9722591952057906
+      },
+      "tabpfn": {
+        "tp": 2248,
+        "tn": 2300,
+        "fp": 170,
+        "fn": 203,
+        "pooled_ba": 0.9241753758277627,
+        "pooled_auc": 0.9777007484344983
+      }
+    },
+    {
+      "protocol": "official",
+      "seed": 5911,
+      "quadrants": {
+        "both correct": 4445,
+        "RF only correct": 51,
+        "TabPFN only correct": 101,
+        "both wrong": 324
+      },
+      "rf": {
+        "tp": 2222,
+        "tn": 2274,
+        "fp": 196,
+        "fn": 229,
+        "pooled_ba": 0.9136082603646862,
+        "pooled_auc": 0.9725665142047286
+      },
+      "tabpfn": {
+        "tp": 2252,
+        "tn": 2294,
+        "fp": 176,
+        "fn": 199,
+        "pooled_ba": 0.9237767944010293,
+        "pooled_auc": 0.9777265166494054
+      }
+    },
+    {
+      "protocol": "official",
+      "seed": 5912,
+      "quadrants": {
+        "both correct": 4440,
+        "RF only correct": 62,
+        "TabPFN only correct": 110,
+        "both wrong": 309
+      },
+      "rf": {
+        "tp": 2224,
+        "tn": 2278,
+        "fp": 192,
+        "fn": 227,
+        "pooled_ba": 0.9148259736999027,
+        "pooled_auc": 0.9723195688118705
+      },
+      "tabpfn": {
+        "tp": 2249,
+        "tn": 2301,
+        "fp": 169,
+        "fn": 202,
+        "pooled_ba": 0.9245818033455733,
+        "pooled_auc": 0.978235934436411
+      }
+    },
+    {
+      "protocol": "grouped",
+      "seed": 5910,
+      "quadrants": {
+        "both correct": 4390,
+        "RF only correct": 74,
+        "TabPFN only correct": 137,
+        "both wrong": 320
+      },
+      "rf": {
+        "tp": 2213,
+        "tn": 2251,
+        "fp": 219,
+        "fn": 238,
+        "pooled_ba": 0.9071164046072246,
+        "pooled_auc": 0.9682482734470109
+      },
+      "tabpfn": {
+        "tp": 2251,
+        "tn": 2276,
+        "fp": 194,
+        "fn": 200,
+        "pooled_ba": 0.9199290713366601,
+        "pooled_auc": 0.9726973374496406
+      }
+    },
+    {
+      "protocol": "grouped",
+      "seed": 5911,
+      "quadrants": {
+        "both correct": 4401,
+        "RF only correct": 71,
+        "TabPFN only correct": 131,
+        "both wrong": 318
+      },
+      "rf": {
+        "tp": 2219,
+        "tn": 2253,
+        "fp": 217,
+        "fn": 232,
+        "pooled_ba": 0.9087452531148982,
+        "pooled_auc": 0.9682140810079998
+      },
+      "tabpfn": {
+        "tp": 2259,
+        "tn": 2273,
+        "fp": 197,
+        "fn": 192,
+        "pooled_ba": 0.9209537708313718,
+        "pooled_auc": 0.973178178947038
+      }
+    },
+    {
+      "protocol": "grouped",
+      "seed": 5912,
+      "quadrants": {
+        "both correct": 4390,
+        "RF only correct": 79,
+        "TabPFN only correct": 136,
+        "both wrong": 316
+      },
+      "rf": {
+        "tp": 2215,
+        "tn": 2254,
+        "fp": 216,
+        "fn": 236,
+        "pooled_ba": 0.9081316887926435,
+        "pooled_auc": 0.9681997928631956
+      },
+      "tabpfn": {
+        "tp": 2255,
+        "tn": 2271,
+        "fp": 199,
+        "fn": 196,
+        "pooled_ba": 0.9197329190597244,
+        "pooled_auc": 0.9733124709901106
+      }
+    }
+  ],
+  "max_abs_prob_diff": 4.999078928591416e-11,
+  "max_abs_fold_delta_ba_pp_vs_issue3": 4.440892098500626e-16
+}

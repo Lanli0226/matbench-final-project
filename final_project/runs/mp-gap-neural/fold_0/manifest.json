@@ -1,0 +1,92 @@
+{
+  "task": "matbench_mp_gap",
+  "fold": 0,
+  "stage": "inner_validation_complete",
+  "training_code_commit": "ce59d3f37378ab50f836cb6474308767b5a7f456",
+  "objective": "MAE (eV)",
+  "training_samples": 76401,
+  "validation_samples": 8489,
+  "test_scored": false,
+  "raw_data_sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+  "official_splits_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d",
+  "training_input": {
+    "path": "final_project/runs/neural-checkpoints/2026-12-07/fold0.npz",
+    "sha256": "e95f67f265dd8898b6c7132a3ccc955ecf8a2732f5647e7ae1089a40452329e0"
+  },
+  "models": {
+    "transformer": {
+      "learning_rate": 0.0003,
+      "selection_file": "transformer/selection.json",
+      "selection_sha256": "73496dda40bf6d1bb863f04a8381dbb7b9ed2a0d60e29f41c73240f57bb688a2",
+      "seeds": {
+        "5910": {
+          "weights_file": "transformer/seed-5910/best-epoch-070.pt",
+          "weights_sha256": "2432b9b024e2019dcc4b6ed3d55727b6845ff21165698682d2f64531cb66c36b",
+          "metrics_file": "transformer/seed-5910/metrics.json",
+          "metrics_sha256": "bca0107792aff2fa21a111e5ed3c99620428057adea09c2b0377b74759bc992e",
+          "best_epoch": 70,
+          "validation_mae_eV": 0.3537154080856814,
+          "recomputed_validation_mae_eV": 0.3537154080856814
+        },
+        "5911": {
+          "weights_file": "transformer/seed-5911/best-epoch-072.pt",
+          "weights_sha256": "8df0722531a609d1b968e4e510bff41c1f5f2019289dc360030b6df99ea53517",
+          "metrics_file": "transformer/seed-5911/metrics.json",
+          "metrics_sha256": "d6fa5b815594781cca06ae420b48e83c6fe94a8b0fbcc8dd2e71e415e1c0b982",
+          "best_epoch": 72,
+          "validation_mae_eV": 0.3563305683138233,
+          "recomputed_validation_mae_eV": 0.3563305683138233
+        },
+        "5912": {
+          "weights_file": "transformer/seed-5912/best-epoch-076.pt",
+          "weights_sha256": "742d764bddc028ac3163c9ec2f7285e516078fa96c29e646d6348f52355eed8c",
+          "metrics_file": "transformer/seed-5912/metrics.json",
+          "metrics_sha256": "7fca31fb7fca9a7bfb3151b8fba29f58e998dae352cc8243b7b2a95a0edee399",
+          "best_epoch": 76,
+          "validation_mae_eV": 0.35270485707792043,
+          "recomputed_validation_mae_eV": 0.35270485707792043
+        }
+      },
+      "mean_validation_mae_eV": 0.35425027782580837,
+      "sample_sd_validation_mae_eV": 0.001871098533139216,
+      "completed_at": "2026-12-07T15:12:10+08:00"
+    },
+    "cgcnn": {
+      "learning_rate": 0.001,
+      "selection_file": "cgcnn/selection.json",
+      "selection_sha256": "acf9b537fddbd81d30ea01a13c96b25a9e6fb9b38a6278c6c4a6c45117e06a67",
+      "seeds": {
+        "5910": {
+          "weights_file": "cgcnn/seed-5910/best-epoch-080.pt",
+          "weights_sha256": "7befaeb21ce0846559900f569b4875955dc6643e41daf286a62424d65e1dcd66",
+          "metrics_file": "cgcnn/seed-5910/metrics.json",
+          "metrics_sha256": "794ae34cea6116d06c41926449acdf72af489456c6d32e35e09f3a8a18e699d6",
+          "best_epoch": 80,
+          "validation_mae_eV": 0.27969772968209106,
+          "recomputed_validation_mae_eV": 0.27969772968209106
+        },
+        "5911": {
+          "weights_file": "cgcnn/seed-5911/best-epoch-038.pt",
+          "weights_sha256": "3ff66e6e0ac3934931436e57a7c5cf4afb9e9c351c697bc34d0661386c23ef2c",
+          "metrics_file": "cgcnn/seed-5911/metrics.json",
+          "metrics_sha256": "1d62a0519b8db568c37596e8bfabd2f1114933cf5a22eb3849d95a68ec08caf9",
+          "best_epoch": 38,
+          "validation_mae_eV": 0.30065001125877183,
+          "recomputed_validation_mae_eV": 0.30065001125877183
+        },
+        "5912": {
+          "weights_file": "cgcnn/seed-5912/best-epoch-078.pt",
+          "weights_sha256": "275f4006ca37d74ec84b1b523f0b662e0876af1e862bad21843ae8372671cb3a",
+          "metrics_file": "cgcnn/seed-5912/metrics.json",
+          "metrics_sha256": "02141e7b8605bcd5f2e9e64e82f2e29bbb9feb45616134d5ea17e133b2dab189",
+          "best_epoch": 78,
+          "validation_mae_eV": 0.26568364085964635,
+          "recomputed_validation_mae_eV": 0.26568364085964635
+        }
+      },
+      "mean_validation_mae_eV": 0.28201046060016977,
+      "sample_sd_validation_mae_eV": 0.017597536985237094,
+      "completed_at": "2026-12-07T20:24:17+08:00"
+    }
+  }
+}

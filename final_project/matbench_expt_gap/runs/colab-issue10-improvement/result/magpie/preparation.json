@@ -1,0 +1,131 @@
+{
+  "task": "matbench_expt_gap",
+  "dataset_sha256": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2",
+  "validation_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d",
+  "packages": {
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "numpy": "2.5.4"
+  },
+  "featurizer": "ElementProperty.from_preset('magpie', impute_nan=True)",
+  "imputation": "Fixed Magpie elemental reference table. No sample-based imputation or scaling.",
+  "sample_count": 4604,
+  "unique_input_formulas": 4604,
+  "unique_pymatgen_reduced_formulas": 4604,
+  "duplicate_reduced_formula_ids": {},
+  "unique_stoichiometries": 4601,
+  "duplicate_stoichiometry_ids": {
+    "Cu:9 S:5": [
+      "mb-expt-gap-1087",
+      "mb-expt-gap-1121"
+    ],
+    "Cu:1 In:3 Se:5": [
+      "mb-expt-gap-1785",
+      "mb-expt-gap-1829"
+    ],
+    "Se:1 Te:1": [
+      "mb-expt-gap-3856",
+      "mb-expt-gap-3881"
+    ]
+  },
+  "unique_bit_identical_feature_rows": 4602,
+  "bit_identical_feature_id_groups": [
+    [
+      "mb-expt-gap-1785",
+      "mb-expt-gap-1829"
+    ],
+    [
+      "mb-expt-gap-3856",
+      "mb-expt-gap-3881"
+    ]
+  ],
+  "feature_count": 132,
+  "nonfinite_feature_values": 0,
+  "nonfinite_targets": 0,
+  "n_zero_eV": 2450,
+  "n_gt_3_eV": 433,
+  "folds": {
+    "fold_0": {
+      "n_train": 3683,
+      "n_test": 921,
+      "train_gt_3_eV": 357,
+      "test_gt_3_eV": 76,
+      "train_test_id_overlap": 0,
+      "train_test_shared_reduced_formulas": [],
+      "train_test_shared_stoichiometries": {
+        "Se:1 Te:1": {
+          "train": [
+            "mb-expt-gap-3856"
+          ],
+          "test": [
+            "mb-expt-gap-3881"
+          ]
+        }
+      }
+    },
+    "fold_1": {
+      "n_train": 3683,
+      "n_test": 921,
+      "train_gt_3_eV": 342,
+      "test_gt_3_eV": 91,
+      "train_test_id_overlap": 0,
+      "train_test_shared_reduced_formulas": [],
+      "train_test_shared_stoichiometries": {
+        "Se:1 Te:1": {
+          "train": [
+            "mb-expt-gap-3881"
+          ],
+          "test": [
+            "mb-expt-gap-3856"
+          ]
+        }
+      }
+    },
+    "fold_2": {
+      "n_train": 3683,
+      "n_test": 921,
+      "train_gt_3_eV": 341,
+      "test_gt_3_eV": 92,
+      "train_test_id_overlap": 0,
+      "train_test_shared_reduced_formulas": [],
+      "train_test_shared_stoichiometries": {
+        "Cu:9 S:5": {
+          "train": [
+            "mb-expt-gap-1121"
+          ],
+          "test": [
+            "mb-expt-gap-1087"
+          ]
+        }
+      }
+    },
+    "fold_3": {
+      "n_train": 3683,
+      "n_test": 921,
+      "train_gt_3_eV": 341,
+      "test_gt_3_eV": 92,
+      "train_test_id_overlap": 0,
+      "train_test_shared_reduced_formulas": [],
+      "train_test_shared_stoichiometries": {
+        "Cu:9 S:5": {
+          "train": [
+            "mb-expt-gap-1087"
+          ],
+          "test": [
+            "mb-expt-gap-1121"
+          ]
+        }
+      }
+    },
+    "fold_4": {
+      "n_train": 3684,
+      "n_test": 920,
+      "train_gt_3_eV": 351,
+      "test_gt_3_eV": 82,
+      "train_test_id_overlap": 0,
+      "train_test_shared_reduced_formulas": [],
+      "train_test_shared_stoichiometries": {}
+    }
+  },
+  "features_npz_sha256": "13bb6d1b0c0256e3c1412f89d191d6660522dfd2df03680bbe785b5236216d66"
+}

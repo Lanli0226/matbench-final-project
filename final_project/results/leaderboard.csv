@@ -1,0 +1,43 @@
+task,id,model,metric,mean,sd,sd_scope
+matbench_expt_gap,01_hgb_baseline,HGB Magpie 132,MAE_eV,0.4361692281531095,0.023853982407154223,fold_population
+matbench_expt_gap,03_zhuo_reproduction,Zhuo SVC + SVR,MAE_eV,0.3968944790633999,0.01848950966523219,fold_population
+matbench_expt_gap,04_hurdle_regression,HGB direct (A),MAE_eV,0.42826,0,seed
+matbench_expt_gap,04_hurdle_regression,HGB hurdle (B),MAE_eV,0.356645,0,seed
+matbench_expt_gap,04_hurdle_regression,RF R01,MAE_eV,0.446203,0.000338,seed
+matbench_expt_gap,04_hurdle_regression,CatBoost C04,MAE_eV,0.444673,0.001917,seed
+matbench_expt_gap,06_tabpfn_official,TabPFN 3.5 direct (T),MAE_eV,0.3521,,
+matbench_expt_gap,06_tabpfn_official,TabPFN 3.5 hurdle (TB),MAE_eV,0.3087,,
+matbench_expt_gap,08_transformer,Transformer,MAE_eV,0.45,0.0082,seed
+matbench_expt_is_metal,01_hgb_baseline,HGB Magpie 132,ROC_AUC,0.9726334518734563,0.0018189743690270482,fold_population
+matbench_expt_is_metal,02_rf_magpie,RF/Magpie,ROC_AUC,0.972574,0.000113,seed_population
+matbench_expt_is_metal,03_rf_monotonic_ablation,RF 單調限制,ROC_AUC,0.972532,6e-05,seed_population
+matbench_expt_is_metal,04_e_means,RF + e-means,ROC_AUC,0.970796,0.000126,seed_population
+matbench_expt_is_metal,05_rf_optimization,RF 內驗證門檻,ROC_AUC,0.972574,0.000113,seed_population
+matbench_expt_is_metal,05_rf_optimization,RF 葉節點,ROC_AUC,0.968034,0.000122,seed_population
+matbench_expt_is_metal,05_rf_optimization,RF 候選欄數,ROC_AUC,0.972305,0.000195,seed_population
+matbench_expt_is_metal,05_rf_optimization,RF 去冗餘,ROC_AUC,0.973296,0.000223,seed_population
+matbench_expt_is_metal,05_rf_optimization,Extra Trees,ROC_AUC,0.97107,0.000125,seed_population
+matbench_expt_is_metal,06_classifier_comparison,RF,ROC_AUC,0.972574,0.000138,seed_sample
+matbench_expt_is_metal,06_classifier_comparison,CatBoost,ROC_AUC,0.971826,0.000398,seed_sample
+matbench_expt_is_metal,06_classifier_comparison,TabICL v2,ROC_AUC,0.976502,0.000368,seed_sample
+matbench_expt_is_metal,06_classifier_comparison,TabPFN 3.5,ROC_AUC,0.978369,0.000334,seed_sample
+matbench_expt_is_metal,07_physical_ablation,RF 全特徵,ROC_AUC,0.972574,0.000138,seed_sample
+matbench_expt_is_metal,07_physical_ablation,TabPFN 全特徵,ROC_AUC,0.978369,0.000334,seed_sample
+matbench_expt_is_metal,08_grouped_classifier,RF 調參,ROC_AUC,0.972172,0.000288,seed_sample
+matbench_expt_is_metal,08_grouped_classifier,CatBoost 調參,ROC_AUC,0.972407,0.000516,seed_sample
+matbench_expt_is_metal,10_transformer,Transformer,ROC_AUC,0.954,0.0022,seed
+matbench_expt_is_metal,11_nano_tabpfn,nanoTabPFN (exploratory),ROC_AUC,0.9161901082241649,0.0024224146419270687,seed
+matbench_mp_gap,01_hgb_baseline,HGB 138,MAE_eV,0.4854200351284296,0.0043877385405781035,fold_population
+matbench_mp_gap,02_local_structure_ablation,HGB 132,MAE_eV,0.48778174271661384,0.0023801052719325364,fold_population
+matbench_mp_gap,02_local_structure_ablation,HGB 146,MAE_eV,0.4784731086968062,0.001702663927955871,fold_population
+matbench_mp_gap,03_transformer,Transformer,MAE_eV,0.3599,0.0032,seed
+matbench_mp_gap,04_cgcnn,CGCNN,MAE_eV,0.2622,0.0021,seed
+matbench_mp_gap,07_tabpfn_structure,TabPFN C132,MAE_eV,0.2371,0.002,seed
+matbench_mp_gap,07_tabpfn_structure,TabPFN S146,MAE_eV,0.1983,0.0015,seed
+matbench_mp_is_metal,01_hgb_baseline,HGB 138,ROC_AUC,0.9534331839523578,0.0010505232412904744,fold_population
+matbench_mp_is_metal,02_transformer,Transformer,ROC_AUC,0.9465,0.0007,seed
+matbench_mp_is_metal,03_cgcnn,CGCNN,ROC_AUC,0.9535,0.0006,seed
+matbench_mp_is_metal,05_tabpfn_structure,TabPFN C132,ROC_AUC,0.9692,0.0001,seed
+matbench_mp_is_metal,05_tabpfn_structure,TabPFN S146,ROC_AUC,0.9763,0.0003,seed
+matbench_mp_is_metal,08_hgb_structure,HGB C132,ROC_AUC,0.9493726069914047,,
+matbench_mp_is_metal,08_hgb_structure,HGB S146,ROC_AUC,0.9548331209090616,,

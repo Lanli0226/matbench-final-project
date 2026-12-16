@@ -1,0 +1,13 @@
+alertdialog [ref=357]
+    container
+      heading
+        text "Failed to assign a backend"
+      form
+        text "No backend with GPU available. Would you like to use a runtime with no accelerator?"
+        anchor [ref=359, loc=href:https://research.google.com/colaboratory/faq.html#gpu-availability, url=https://research.google.com/colaboratory/faq.html#gpu-availability]
+          text "More info"
+      container
+        button [ref=360]
+          text "Cancel"
+        button [ref=361]
+          text "Connect"

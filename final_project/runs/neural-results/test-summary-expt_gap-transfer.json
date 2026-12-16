@@ -1,0 +1,147 @@
+[
+  {
+    "fold": 0,
+    "run_dir": "work\\neural-training-expt_gap-transfer\\fold0-cuda",
+    "model": "transformer",
+    "learning_rate": 0.001,
+    "n_test": 921,
+    "task": "matbench_expt_gap",
+    "mae_by_seed": {
+      "5910": 0.3593809854798992,
+      "5911": 0.3404384121720906,
+      "5912": 0.3408960624618254
+    },
+    "rmse_by_seed": {
+      "5910": 0.8972340659382819,
+      "5911": 0.8131749448227061,
+      "5912": 0.8136658145965416
+    },
+    "mae_seed_mean": 0.3469051533712717,
+    "mae_seed_std": 0.010806810401266364,
+    "mae_ensemble": 0.33737332898789796,
+    "rmse_ensemble": 0.7982176779797743,
+    "best_validation_mae_by_seed": {
+      "5910": 0.3231516324308741,
+      "5911": 0.34811772791565293,
+      "5912": 0.3570183888690573
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 1,
+    "run_dir": "work\\neural-training-expt_gap-transfer\\fold1-cuda",
+    "model": "transformer",
+    "learning_rate": 0.001,
+    "n_test": 921,
+    "task": "matbench_expt_gap",
+    "mae_by_seed": {
+      "5910": 0.33439128937322765,
+      "5911": 0.3520303563204474,
+      "5912": 0.34636454906185177
+    },
+    "rmse_by_seed": {
+      "5910": 0.7965037799420772,
+      "5911": 0.8130693273751716,
+      "5912": 0.835083794017071
+    },
+    "mae_seed_mean": 0.3442620649185089,
+    "mae_seed_std": 0.009005526101893266,
+    "mae_ensemble": 0.3311403895390599,
+    "rmse_ensemble": 0.7847415275443692,
+    "best_validation_mae_by_seed": {
+      "5910": 0.32393009443257853,
+      "5911": 0.37307351242673903,
+      "5912": 0.3311534563256466
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 2,
+    "run_dir": "work\\neural-training-expt_gap-transfer\\fold2-cuda",
+    "model": "transformer",
+    "learning_rate": 0.0003,
+    "n_test": 921,
+    "task": "matbench_expt_gap",
+    "mae_by_seed": {
+      "5910": 0.35010138003359853,
+      "5911": 0.36898890344481844,
+      "5912": 0.35648816505011705
+    },
+    "rmse_by_seed": {
+      "5910": 0.8401741541064208,
+      "5911": 0.8790091787063671,
+      "5912": 0.8644407493404906
+    },
+    "mae_seed_mean": 0.35852614950951134,
+    "mae_seed_std": 0.00960727175866773,
+    "mae_ensemble": 0.3540740148831255,
+    "rmse_ensemble": 0.8457956259642094,
+    "best_validation_mae_by_seed": {
+      "5910": 0.2959489583315108,
+      "5911": 0.2923516482076933,
+      "5912": 0.3134196415190367
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 3,
+    "run_dir": "work\\neural-training-expt_gap-transfer\\fold3-cuda",
+    "model": "transformer",
+    "learning_rate": 0.0003,
+    "n_test": 921,
+    "task": "matbench_expt_gap",
+    "mae_by_seed": {
+      "5910": 0.35078611051887865,
+      "5911": 0.35686157870512586,
+      "5912": 0.37030868575948755
+    },
+    "rmse_by_seed": {
+      "5910": 0.9027469972973047,
+      "5911": 0.9157860618015728,
+      "5912": 0.9378835812658095
+    },
+    "mae_seed_mean": 0.359318791661164,
+    "mae_seed_std": 0.009990553420096424,
+    "mae_ensemble": 0.35520085534115836,
+    "rmse_ensemble": 0.8987930044218718,
+    "best_validation_mae_by_seed": {
+      "5910": 0.37176688428277904,
+      "5911": 0.37003037853914644,
+      "5912": 0.3596754081966939
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 4,
+    "run_dir": "work\\neural-training-expt_gap-transfer\\fold4-cuda",
+    "model": "transformer",
+    "learning_rate": 0.001,
+    "n_test": 920,
+    "task": "matbench_expt_gap",
+    "mae_by_seed": {
+      "5910": 0.36056706937966027,
+      "5911": 0.3475809848962577,
+      "5912": 0.3599586670388817
+    },
+    "rmse_by_seed": {
+      "5910": 0.8817983393533457,
+      "5911": 0.8493942762185654,
+      "5912": 0.9008340958910198
+    },
+    "mae_seed_mean": 0.3560355737715999,
+    "mae_seed_std": 0.0073282053151068945,
+    "mae_ensemble": 0.34035230933546645,
+    "rmse_ensemble": 0.8424674963332336,
+    "best_validation_mae_by_seed": {
+      "5910": 0.3343544837819445,
+      "5911": 0.32667237398108,
+      "5912": 0.32987263221992497
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  }
+]

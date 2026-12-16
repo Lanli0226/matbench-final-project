@@ -1,0 +1,52 @@
+{
+  "stage": 5,
+  "name": "extra_trees",
+  "seed": 5912,
+  "fold": "fold_4",
+  "n_train": 3937,
+  "n_test": 984,
+  "features_B": 132,
+  "threshold_A": 0.5,
+  "threshold_B": 0.5,
+  "seconds": 1.959547799982829,
+  "selection": {},
+  "A": {
+    "balanced_accuracy": 0.9044864909526564,
+    "roc_auc": 0.9696975956374452,
+    "accuracy": 0.9044715447154471,
+    "f1": 0.9044715447154471,
+    "confusion_matrix": [
+      [
+        445,
+        49
+      ],
+      [
+        45,
+        445
+      ]
+    ]
+  },
+  "B": {
+    "balanced_accuracy": 0.9034495579608361,
+    "roc_auc": 0.9664917788977939,
+    "accuracy": 0.9034552845528455,
+    "f1": 0.9029622063329928,
+    "confusion_matrix": [
+      [
+        447,
+        47
+      ],
+      [
+        48,
+        442
+      ]
+    ]
+  },
+  "delta_B_minus_A": {
+    "balanced_accuracy": -0.001036932991820283,
+    "roc_auc": -0.003205816739651257,
+    "accuracy": -0.00101626016260159,
+    "f1": -0.0015093383824542617
+  },
+  "predictions_sha256": "e3de5422f7a3fe48cda47c78e16a14c2b386f50398c123a3813e12cc53c14867"
+}

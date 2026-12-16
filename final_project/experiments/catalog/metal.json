@@ -1,0 +1,293 @@
+[
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "02_rf_magpie",
+    "title": "重現 RF/Magpie 金屬分類基準",
+    "model": "Random Forest",
+    "data": "4,921 筆實驗化學式與金屬標籤，Magpie 132 欄，官方五折，種子 5910、5911、5912。",
+    "method": "依化學式建立 Magpie，不填補、不縮放。每折 500 棵樹，金屬機率大於 0.5 判為金屬。",
+    "result": "平衡準確率（BA）0.914490 ± 0.000628，機率 AUC 0.972574 ± 0.000113，均為三種子平均 ± 母體 SD。原榜單僅有硬標籤，BA 0.916659，無法比較機率 AUC。",
+    "runtime": "本機 CPU 2 jobs，15 次擬合與預測累計 86.75 秒，不含特徵生成及驗算。",
+    "ablation": "N/A",
+    "entry": "matbench_expt_is_metal/src/rf_magpie/run.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/rf_magpie_protocol.md",
+      "matbench_expt_is_metal/reports/rf_magpie-official-fivefold.md",
+      "matbench_expt_is_metal/runs/rf_magpie/official-fivefold"
+    ],
+    "scores": [
+      [
+        "RF/Magpie",
+        "ROC_AUC",
+        0.972574,
+        0.000113
+      ]
+    ],
+    "sd_scope": "seed_population"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "03_rf_monotonic_ablation",
+    "title": "限制金屬機率隨電負度差單調下降",
+    "model": "Random Forest",
+    "data": "4,921 筆實驗化學式與金屬標籤，Magpie 132 欄，官方五折，種子 5910、5911、5912。",
+    "method": "每組 500 棵樹，採 bootstrap、Gini、每次分裂 11 欄。兩組各訓練 15 次。",
+    "result": "單調 RF 的 BA 0.913475 ± 0.000509，AUC 0.972532 ± 0.000060，誤差為跨種子母體 SD。",
+    "runtime": "CPU 2 jobs，兩組各 15 次擬合與預測累計為基準 125.14 秒、單調限制 135.05 秒。",
+    "ablation": "只對第 44 號欄位（電負度範圍，從 0 起算）設定非遞增約束。相較原 RF，BA 變化 −0.1015 ± 0.1037 個百分點，依原規格判為平手。",
+    "entry": "matbench_expt_is_metal/src/rf_magpie/ablate_monotonic.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/rf_monotonic_protocol.md",
+      "matbench_expt_is_metal/reports/rf_monotonic_ablation.md",
+      "matbench_expt_is_metal/runs/rf_monotonic/official-fivefold"
+    ],
+    "scores": [
+      [
+        "RF 單調限制",
+        "ROC_AUC",
+        0.972532,
+        6e-05
+      ]
+    ],
+    "sd_scope": "seed_population"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "04_e_means",
+    "title": "加入 e-means 群中心距離",
+    "model": "Random Forest + Faiss e-means",
+    "data": "4,921 筆實驗化學式與金屬標籤，Magpie 132 欄，官方五折，種子 5910、5911、5912。",
+    "method": "只在訓練折標準化並擬合 16 群、5 輪 e-means。兩組 RF 均為 500 棵樹，每次分裂抽 11 欄。",
+    "result": "加入距離後 BA 0.911710 ± 0.000690，AUC 0.970796 ± 0.000126，誤差為跨種子母體 SD。",
+    "runtime": "本機 CPU，15 次表示建構合計 2.00 秒。兩組各 15 次 RF 擬合與預測分別合計 73.68 和 89.95 秒。",
+    "ablation": "在原 132 欄後加 16 個群中心平方距離，BA 變化 −0.278 ± 0.110 個百分點，依折間波動規則判為平手。未比較一般 k-means。",
+    "entry": "matbench_expt_is_metal/src/rf_magpie/ablate_e_means.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/e_means_protocol.md",
+      "matbench_expt_is_metal/reports/e_means_classification.md",
+      "matbench_expt_is_metal/runs/rf_e_means/official-fivefold"
+    ],
+    "scores": [
+      [
+        "RF + e-means",
+        "ROC_AUC",
+        0.970796,
+        0.000126
+      ]
+    ],
+    "sd_scope": "seed_population"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "05_rf_optimization",
+    "title": "五階段獨立檢驗 RF 設定",
+    "model": "Random Forest、Extra Trees",
+    "data": "4,921 筆實驗化學式與金屬標籤，Magpie 132 欄，官方五折，種子 5910、5911、5912。",
+    "method": "以原 RF 為共同基準，各自測試內三折選門檻、葉節點最少 5 筆、每次分裂抽 32 欄、訓練折相關性去冗餘（絕對相關 ≥ 0.95）、Extra Trees。新增 105 次擬合。",
+    "result": "五階段 BA 依序為 0.916162 ± 0.000188、0.908058 ± 0.000189、0.914701 ± 0.000585、0.914081 ± 0.000834、0.908854 ± 0.001782，誤差為跨種子母體 SD。",
+    "runtime": "CPU，各階段 15 份 metrics.json 的 seconds 依序合計 159.00、67.04、193.08、73.34、35.93 秒，未重計原 RF。",
+    "ablation": "各階段相對原 RF 的 BA 差依序為 +0.167、−0.643、+0.021、−0.041、−0.564 個百分點。前四項依事前規則平手，Extra Trees 有退步趨勢。未串接設定。",
+    "entry": "matbench_expt_is_metal/src/rf_magpie/optimize_five.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/rf_optimization_plan.md",
+      "matbench_expt_is_metal/reports/rf_optimization_summary.md",
+      "matbench_expt_is_metal/reports/rf_optimization_stage_01.md",
+      "matbench_expt_is_metal/reports/rf_optimization_stage_02.md",
+      "matbench_expt_is_metal/reports/rf_optimization_stage_03.md",
+      "matbench_expt_is_metal/reports/rf_optimization_stage_04.md",
+      "matbench_expt_is_metal/reports/rf_optimization_stage_05.md",
+      "matbench_expt_is_metal/runs/rf_optimization/official-fivefold"
+    ],
+    "scores": [
+      [
+        "RF 內驗證門檻",
+        "ROC_AUC",
+        0.972574,
+        0.000113
+      ],
+      [
+        "RF 葉節點",
+        "ROC_AUC",
+        0.968034,
+        0.000122
+      ],
+      [
+        "RF 候選欄數",
+        "ROC_AUC",
+        0.972305,
+        0.000195
+      ],
+      [
+        "RF 去冗餘",
+        "ROC_AUC",
+        0.973296,
+        0.000223
+      ],
+      [
+        "Extra Trees",
+        "ROC_AUC",
+        0.97107,
+        0.000125
+      ]
+    ],
+    "sd_scope": "seed_population"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "06_classifier_comparison",
+    "title": "固定 Magpie 特徵比較四種分類器",
+    "model": "RF、CatBoost、TabICL v2、TabPFN 3.5",
+    "data": "4,921 筆實驗化學式與金屬標籤，Magpie 132 欄，官方五折，種子 5910、5911、5912。",
+    "method": "固定金屬判定門檻 p > 0.5。RF 500 棵，CatBoost 1,500 輪、深度 6、學習率 0.03，TabICL 與 TabPFN 各 8 個估計器。",
+    "result": "TabPFN 的 BA 0.924180 ± 0.000402，AUC 0.978369 ± 0.000334。TabICL 的 BA 0.921544 ± 0.001738。誤差為跨種子樣本 SD，計算預算不同。",
+    "runtime": "Colab，每模型 15 次擬合／預測累計秒數。CPU 的 RF 98.96／2.61、CatBoost 352.33／0.11，T4 的 TabICL 48.31／179.66、TabPFN 18.11／361.50。",
+    "ablation": "僅更換分類器。相對 RF，CatBoost、TabICL、TabPFN 的 BA 分別改變 −0.149、+0.705、+0.969 個百分點。兩種預訓練模型間差距小於折間波動。",
+    "entry": "matbench_expt_is_metal/src/classifier_comparison/run.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/classifier_comparison_protocol.md",
+      "matbench_expt_is_metal/reports/classifier_comparison_colab.md",
+      "matbench_expt_is_metal/runs/classifier_comparison/colab-t4-20261126/verified_summary.json",
+      "matbench_expt_is_metal/runs/classifier_comparison/colab-t4-20261126/verified_folds.csv"
+    ],
+    "scores": [
+      [
+        "RF",
+        "ROC_AUC",
+        0.972574,
+        0.000138
+      ],
+      [
+        "CatBoost",
+        "ROC_AUC",
+        0.971826,
+        0.000398
+      ],
+      [
+        "TabICL v2",
+        "ROC_AUC",
+        0.976502,
+        0.000368
+      ],
+      [
+        "TabPFN 3.5",
+        "ROC_AUC",
+        0.978369,
+        0.000334
+      ]
+    ],
+    "sd_scope": "seed_sample"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "07_physical_ablation",
+    "title": "移除五組物理描述子（#4）",
+    "model": "RF、TabPFN 3.5",
+    "data": "4,921 筆、Magpie 132 欄，官方及元素集合互斥各五折，種子 5910、5911、5912。",
+    "method": "RF 500 棵、TabPFN 8 個估計器。兩模型各重跑完整特徵，再逐組移除電負度、價電子、未填滿軌域、週期位置與質量、半徑與體積，合計 360 個外折。",
+    "result": "移除未填滿軌域後，四種模型與切分組合的 BA、AUC、Brier 均變差。其餘各組 BA 變化在 ±0.3 個百分點內，方向不一致。",
+    "runtime": "Colab CPU 的 RF 180 折共 46 分鐘，T4 的 TabPFN 180 折共 120 分鐘。每折擬合加預測平均 7.1 與 23.6 秒。",
+    "ablation": "移除 30 欄未填滿軌域特徵，BA 下降 0.07 至 0.51 個百分點。分組 TabPFN 下降 0.51 個百分點，種子 SD 0.09、折間 SD 0.75 個百分點，無法推斷物理因果。",
+    "entry": "matbench_expt_is_metal/src/physical_ablation/train.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/physical_feature_ablation_protocol.md",
+      "matbench_expt_is_metal/reports/physical_feature_ablation.md",
+      "matbench_expt_is_metal/runs/physical_ablation/colab-20261201/table2.csv",
+      "matbench_expt_is_metal/runs/physical_ablation/colab-20261201/verified_folds.csv",
+      "matbench_expt_is_metal/runs/physical_ablation/preregistered/feature_group_map.csv"
+    ],
+    "scores": [
+      [
+        "RF 全特徵",
+        "ROC_AUC",
+        0.972574,
+        0.000138
+      ],
+      [
+        "TabPFN 全特徵",
+        "ROC_AUC",
+        0.978369,
+        0.000334
+      ]
+    ],
+    "sd_scope": "seed_sample"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "08_grouped_classifier",
+    "title": "元素集合互斥切分與調參比較（#3）",
+    "model": "RF、CatBoost、TabICL v2、TabPFN 3.5",
+    "data": "4,921 筆、Magpie 132 欄，官方及元素集合互斥各五折，種子 5910、5911、5912。共 3,894 組元素集合。",
+    "method": "固定四模型，另為 RF 和 CatBoost 各搜尋 12 組參數。用內三折 BA 選設定，同分再比較 AUC。共驗算 180 個外折，其中 60 個沿用既有官方預測。",
+    "result": "分組 TabPFN 的 BA 0.920201 ± 0.000656、AUC 0.973787 ± 0.000425，誤差為跨種子樣本 SD。分組 BA 比 TabICL 高 0.231 個百分點，低於折間 SD 0.335 個百分點。",
+    "runtime": "跨 Colab CPU 與 T4 時段。costs.csv 內驗證累計 54,576.90 秒，新增外折擬合 2,234.27 秒、預測 552.60 秒，未加計沿用的外折。",
+    "ablation": "元素集合重疊從 1,450 筆降至 0。相較官方切分，分組 BA 平均下降 0.366 至 0.650 個百分點。兩種切分的折組成不同。",
+    "entry": "matbench_expt_is_metal/src/grouped_classifier/train.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/grouped_classifier_protocol.md",
+      "matbench_expt_is_metal/reports/grouped_classifier_comparison.md",
+      "matbench_expt_is_metal/runs/grouped_classifier/splits.json",
+      "matbench_expt_is_metal/runs/grouped_classifier/verified-180/report.md",
+      "matbench_expt_is_metal/runs/grouped_classifier/verified-180/costs.csv",
+      "matbench_expt_is_metal/runs/grouped_classifier/verified-180/verified_folds.csv"
+    ],
+    "scores": [
+      [
+        "RF 調參",
+        "ROC_AUC",
+        0.972172,
+        0.000288
+      ],
+      [
+        "CatBoost 調參",
+        "ROC_AUC",
+        0.972407,
+        0.000516
+      ]
+    ],
+    "sd_scope": "seed_sample"
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "09_paired_error_analysis",
+    "title": "配對比較錯分材料（#5）",
+    "model": "RF、TabPFN 3.5",
+    "data": "4,921 筆、Magpie 132 欄，官方及元素集合互斥各五折，種子 5910、5911、5912。",
+    "method": "重讀兩模型 60 份折外預測，依材料 ID、切分與種子配對，核對標籤與折別，分為兩者皆對、僅一方正確、兩者皆錯。",
+    "result": "TabPFN 相對 RF 每折淨修正官方 9.5 筆、分組 12.0 筆。BA 配對差分別為 +0.97 ± 0.05、+1.22 ± 0.06 個百分點，誤差為跨種子樣本 SD。沿用舊預測，無獨立重訓。",
+    "runtime": "N/A",
+    "ablation": "N/A",
+    "entry": "matbench_expt_is_metal/src/paired_error_analysis/analyze.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_is_metal/reports/paired_error_analysis_protocol.md",
+      "matbench_expt_is_metal/reports/paired_error_analysis.md",
+      "matbench_expt_is_metal/runs/paired_error_analysis/v1-20261202/manifest.json",
+      "matbench_expt_is_metal/runs/paired_error_analysis/v1-20261202"
+    ],
+    "scores": [],
+    "sd_scope": "seed_sample"
+  }
+]

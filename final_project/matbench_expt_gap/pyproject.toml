@@ -1,0 +1,16 @@
+[project]
+name = "matbench-expt-gap"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matminer==0.10.1",
+    "pymatgen==2026.10.24",
+    "pymatgen-core==2026.10.31",
+    "numpy==2.5.4",
+    "pandas==2.3.3",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+]
+
+[tool.uv]
+constraint-dependencies = ["idna==3.20", "narwhals==2.29.0"]

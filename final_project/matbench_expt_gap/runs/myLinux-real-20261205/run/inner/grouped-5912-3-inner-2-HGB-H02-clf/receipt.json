@@ -1,0 +1,34 @@
+{
+ "cand": "H02",
+ "end": 1796466801.0745554,
+ "family": "HGB",
+ "fit_id": "grouped-5912-3-inner-2-HGB-H02-clf",
+ "fit_s": 0.5328,
+ "fold": 3,
+ "inner": 2,
+ "kind": "clf",
+ "n_pred": 1227,
+ "n_train": 2457,
+ "pid": 71513,
+ "pred_sha256": "2e7b3f2340be139871f0998c1e6ec09db13ff003492047e2f20559ec18b8197e",
+ "predict_s": 0.0077,
+ "protocol": "grouped",
+ "rows_sha256": "a4a44adc07e33f059114c51758bbfc94d81c3ac98e9fb56b6227ffdf76e168fe",
+ "seed": 5912,
+ "stage": "inner",
+ "start": 1796466800.5340793,
+ "threads": [
+  {
+   "api": "openmp",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  }
+ ]
+}

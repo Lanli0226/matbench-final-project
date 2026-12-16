@@ -1,0 +1,4 @@
+protocol,model,result_count,reused_outer_count,inner_seconds,new_fit_seconds,new_predict_seconds,reused_fit_seconds,reused_predict_seconds,rss_peak_bytes,vram_peak_bytes
+grouped,catboost,15,0,1198.2700900629993,421.73190188500007,0.10117190099981599,0.0,0.0,245997568,0
+grouped,rf,15,0,216.38406092300045,96.93622233600013,2.8101775160001807,0.0,0.0,239177728,0
+grouped,rf_tuned,6,0,1907.902822361994,86.00100164200057,1.1090574509998987,0.0,0.0,241745920,0

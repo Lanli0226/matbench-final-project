@@ -1,0 +1,62 @@
+{
+  "matbench_mp_gap": {
+    "samples": 106113,
+    "means": {
+      "mae": 0.4854200351284296,
+      "rmse": 0.750739789087433
+    }
+  },
+  "matbench_mp_is_metal": {
+    "samples": 106113,
+    "means": {
+      "rocauc": 0.9534331839523578,
+      "balanced_accuracy": 0.882901411056725,
+      "accuracy": 0.8906731295696579,
+      "f1": 0.8675393975388754
+    },
+    "false_metals_by_gap_eV": {
+      "(0,0.5]": {
+        "false_metals": 2526,
+        "samples": 10486
+      },
+      "(0.5,3]": {
+        "false_metals": 899,
+        "samples": 32215
+      },
+      ">3": {
+        "false_metals": 16,
+        "samples": 17261
+      }
+    }
+  },
+  "matbench_expt_gap": {
+    "samples": 4604,
+    "means": {
+      "mae": 0.4361692281531095,
+      "rmse": 0.8156712605897096
+    }
+  },
+  "matbench_expt_is_metal": {
+    "samples": 4921,
+    "means": {
+      "rocauc": 0.9726334518734563,
+      "balanced_accuracy": 0.9138037361930598,
+      "accuracy": 0.9138376459906731,
+      "f1": 0.9126970651707687
+    },
+    "false_metals_by_gap_eV": {
+      "(0,0.5]": {
+        "false_metals": 30,
+        "samples": 272
+      },
+      "(0.5,3]": {
+        "false_metals": 98,
+        "samples": 1449
+      },
+      ">3": {
+        "false_metals": 41,
+        "samples": 433
+      }
+    }
+  }
+}

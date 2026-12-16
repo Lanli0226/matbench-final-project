@@ -1,0 +1,22 @@
+{
+  "seed": 5910,
+  "fold": "fold_0",
+  "n_train": 3936,
+  "n_test": 985,
+  "fit_predict_seconds": 5.824977000011131,
+  "balanced_accuracy": 0.9156826933383906,
+  "roc_auc": 0.9754095995118612,
+  "accuracy": 0.915736040609137,
+  "f1": 0.9139896373056995,
+  "confusion_matrix": [
+    [
+      461,
+      33
+    ],
+    [
+      50,
+      441
+    ]
+  ],
+  "predictions_sha256": "4021e19fbc78f75860c06271db7355344c89f2d674c5f1709c9fee9a7ef05e55"
+}

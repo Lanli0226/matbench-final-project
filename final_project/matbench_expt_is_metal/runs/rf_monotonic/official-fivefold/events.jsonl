@@ -1,0 +1,62 @@
+{"time_utc": "2026-11-25T16:04:02.074140+00:00", "event": "run_started", "samples": 4921, "features": 132, "sole_changed_parameter": "monotonic_cst"}
+{"time_utc": "2026-11-25T16:04:02.136197+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_0", "arm": "A"}
+{"time_utc": "2026-11-25T16:04:16.642052+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_0", "arm": "A", "balanced_accuracy": 0.9156826933383906, "roc_auc": 0.9754095995118612, "monotonic_violations": 105}
+{"time_utc": "2026-11-25T16:04:16.642052+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_0", "arm": "B"}
+{"time_utc": "2026-11-25T16:04:29.822647+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_0", "arm": "B", "balanced_accuracy": 0.9167010232772907, "roc_auc": 0.9751395565523553, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:04:29.860218+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_1", "arm": "A"}
+{"time_utc": "2026-11-25T16:04:38.247604+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_1", "arm": "A", "balanced_accuracy": 0.9196686771874742, "roc_auc": 0.9717156903247128, "monotonic_violations": 99}
+{"time_utc": "2026-11-25T16:04:38.247604+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_1", "arm": "B"}
+{"time_utc": "2026-11-25T16:04:48.279356+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_1", "arm": "B", "balanced_accuracy": 0.9186565314384864, "roc_auc": 0.9717879864496406, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:04:48.313788+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_2", "arm": "A"}
+{"time_utc": "2026-11-25T16:04:54.536234+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_2", "arm": "A", "balanced_accuracy": 0.9064612079649674, "roc_auc": 0.9695963810625465, "monotonic_violations": 127}
+{"time_utc": "2026-11-25T16:04:54.536234+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_2", "arm": "B"}
+{"time_utc": "2026-11-25T16:05:03.758302+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_2", "arm": "B", "balanced_accuracy": 0.9064777327935223, "roc_auc": 0.9699847145335868, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:05:03.792210+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_3", "arm": "A"}
+{"time_utc": "2026-11-25T16:05:12.920362+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_3", "arm": "A", "balanced_accuracy": 0.9258159134098984, "roc_auc": 0.9758097165991902, "monotonic_violations": 106}
+{"time_utc": "2026-11-25T16:05:12.920362+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_3", "arm": "B"}
+{"time_utc": "2026-11-25T16:05:22.661394+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_3", "arm": "B", "balanced_accuracy": 0.9207221350078494, "roc_auc": 0.9755763033958523, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:05:22.698093+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_4", "arm": "A"}
+{"time_utc": "2026-11-25T16:05:31.597866+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_4", "arm": "A", "balanced_accuracy": 0.9075394530281748, "roc_auc": 0.9698752375444104, "monotonic_violations": 115}
+{"time_utc": "2026-11-25T16:05:31.597866+00:00", "event": "fit_started", "seed": 5910, "fold": "fold_4", "arm": "B"}
+{"time_utc": "2026-11-25T16:05:39.310558+00:00", "event": "fit_completed", "seed": 5910, "fold": "fold_4", "arm": "B", "balanced_accuracy": 0.9055068991159216, "roc_auc": 0.9701685532512601, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:05:39.359827+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_0", "arm": "A"}
+{"time_utc": "2026-11-25T16:05:45.233938+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_0", "arm": "A", "balanced_accuracy": 0.9156765091484783, "roc_auc": 0.9755332833101082, "monotonic_violations": 106}
+{"time_utc": "2026-11-25T16:05:45.233938+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_0", "arm": "B"}
+{"time_utc": "2026-11-25T16:05:52.059750+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_0", "arm": "B", "balanced_accuracy": 0.917719353216191, "roc_auc": 0.9756074935890564, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:05:52.085102+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_1", "arm": "A"}
+{"time_utc": "2026-11-25T16:05:57.757447+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_1", "arm": "A", "balanced_accuracy": 0.9176195984466662, "roc_auc": 0.9718148392960424, "monotonic_violations": 92}
+{"time_utc": "2026-11-25T16:05:57.757447+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_1", "arm": "B"}
+{"time_utc": "2026-11-25T16:06:04.401721+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_1", "arm": "B", "balanced_accuracy": 0.918631744195654, "roc_auc": 0.9717879864496406, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:06:04.445649+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_2", "arm": "A"}
+{"time_utc": "2026-11-25T16:06:12.440731+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_2", "arm": "A", "balanced_accuracy": 0.9105428406180286, "roc_auc": 0.9702883582582831, "monotonic_violations": 113}
+{"time_utc": "2026-11-25T16:06:12.441731+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_2", "arm": "B"}
+{"time_utc": "2026-11-25T16:06:25.644649+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_2", "arm": "B", "balanced_accuracy": 0.9095224324547633, "roc_auc": 0.9700260266049738, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:06:25.692203+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_3", "arm": "A"}
+{"time_utc": "2026-11-25T16:06:36.970104+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_3", "arm": "A", "balanced_accuracy": 0.9197182516731389, "roc_auc": 0.9757663389242336, "monotonic_violations": 103}
+{"time_utc": "2026-11-25T16:06:36.970104+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_3", "arm": "B"}
+{"time_utc": "2026-11-25T16:06:44.992901+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_3", "arm": "B", "balanced_accuracy": 0.9217590679996694, "roc_auc": 0.9754420391638436, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:06:45.064598+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_4", "arm": "A"}
+{"time_utc": "2026-11-25T16:06:54.059895+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_4", "arm": "A", "balanced_accuracy": 0.9044947533669339, "roc_auc": 0.9702594398083121, "monotonic_violations": 98}
+{"time_utc": "2026-11-25T16:06:54.061401+00:00", "event": "fit_started", "seed": 5911, "fold": "fold_4", "arm": "B"}
+{"time_utc": "2026-11-25T16:07:06.939230+00:00", "event": "fit_completed", "seed": 5911, "fold": "fold_4", "arm": "B", "balanced_accuracy": 0.9024621994546806, "roc_auc": 0.9701644220441212, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:07:06.981365+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_0", "arm": "A"}
+{"time_utc": "2026-11-25T16:07:16.561130+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_0", "arm": "A", "balanced_accuracy": 0.9187376831550913, "roc_auc": 0.9751952142615666, "monotonic_violations": 116}
+{"time_utc": "2026-11-25T16:07:16.561130+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_0", "arm": "B"}
+{"time_utc": "2026-11-25T16:07:25.867052+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_0", "arm": "B", "balanced_accuracy": 0.9167072074672031, "roc_auc": 0.9752013984514788, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:07:25.905341+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_1", "arm": "A"}
+{"time_utc": "2026-11-25T16:07:32.980645+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_1", "arm": "A", "balanced_accuracy": 0.9186400066099314, "roc_auc": 0.9720441212922416, "monotonic_violations": 101}
+{"time_utc": "2026-11-25T16:07:32.981672+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_1", "arm": "B"}
+{"time_utc": "2026-11-25T16:07:39.490276+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_1", "arm": "B", "balanced_accuracy": 0.9166074526976783, "roc_auc": 0.9719325786994961, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:07:39.529065+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_2", "arm": "A"}
+{"time_utc": "2026-11-25T16:07:44.845008+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_2", "arm": "A", "balanced_accuracy": 0.9085020242914981, "roc_auc": 0.9697554325373874, "monotonic_violations": 112}
+{"time_utc": "2026-11-25T16:07:44.845008+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_2", "arm": "B"}
+{"time_utc": "2026-11-25T16:07:52.389518+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_2", "arm": "B", "balanced_accuracy": 0.9074898785425101, "roc_auc": 0.9698050070230522, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:07:52.420944+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_3", "arm": "A"}
+{"time_utc": "2026-11-25T16:08:00.968706+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_3", "arm": "A", "balanced_accuracy": 0.9237668346690904, "roc_auc": 0.9758468974634388, "monotonic_violations": 119}
+{"time_utc": "2026-11-25T16:08:00.968706+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_3", "arm": "B"}
+{"time_utc": "2026-11-25T16:08:09.757177+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_3", "arm": "B", "balanced_accuracy": 0.9207138725935718, "roc_auc": 0.9756919771957366, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:08:09.810772+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_4", "arm": "A"}
+{"time_utc": "2026-11-25T16:08:17.492116+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_4", "arm": "A", "balanced_accuracy": 0.9044864909526564, "roc_auc": 0.9696975956374452, "monotonic_violations": 102}
+{"time_utc": "2026-11-25T16:08:17.492116+00:00", "event": "fit_started", "seed": 5912, "fold": "fold_4", "arm": "B"}
+{"time_utc": "2026-11-25T16:08:22.949027+00:00", "event": "fit_completed", "seed": 5912, "fold": "fold_4", "arm": "B", "balanced_accuracy": 0.9024539370404032, "roc_auc": 0.9696604147731966, "monotonic_violations": 0}
+{"time_utc": "2026-11-25T16:08:22.962723+00:00", "event": "run_completed", "paired_ba_mean": -0.0010147647043349103, "descriptive_tie": true}

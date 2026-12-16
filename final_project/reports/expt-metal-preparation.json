@@ -1,0 +1,96 @@
+{
+  "task": "matbench_expt_is_metal",
+  "dataset_sha256": "8f2a4f9bacdcbc5c2c73615629ee7986f09d39bed40ba7db52b61b2889730887",
+  "validation_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d",
+  "samples": 4921,
+  "n_metal": 2451,
+  "n_nonmetal": 2470,
+  "metal_fraction": 0.4980694980694981,
+  "unique_formulas": 4921,
+  "unique_stoichiometries": 4917,
+  "duplicate_stoichiometry_ids": {
+    "Cu:9 S:5": [
+      "mb-expt-is-metal-1174",
+      "mb-expt-is-metal-1215"
+    ],
+    "Cu:1 Ga:3 Se:5": [
+      "mb-expt-is-metal-1528",
+      "mb-expt-is-metal-1577"
+    ],
+    "Cu:1 In:3 Se:5": [
+      "mb-expt-is-metal-1924",
+      "mb-expt-is-metal-1971"
+    ],
+    "Se:1 Te:1": [
+      "mb-expt-is-metal-4120",
+      "mb-expt-is-metal-4148"
+    ]
+  },
+  "conflicting_stoichiometries": [
+    "Cu:9 S:5"
+  ],
+  "features": 132,
+  "nonfinite_features": 0,
+  "featurizer": "ElementProperty.from_preset('magpie', impute_nan=True)",
+  "packages": {
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "numpy": "2.4.6"
+  },
+  "folds": {
+    "fold_0": {
+      "train_n": 3936,
+      "test_n": 985,
+      "train_metal": 1960,
+      "test_metal": 491,
+      "test_metal_fraction": 0.4984771573604061,
+      "shared_train_test_stoichiometries": [
+        "Cu:9 S:5"
+      ]
+    },
+    "fold_1": {
+      "train_n": 3937,
+      "test_n": 984,
+      "train_metal": 1961,
+      "test_metal": 490,
+      "test_metal_fraction": 0.49796747967479676,
+      "shared_train_test_stoichiometries": [
+        "Cu:1 Ga:3 Se:5",
+        "Cu:1 In:3 Se:5",
+        "Se:1 Te:1"
+      ]
+    },
+    "fold_2": {
+      "train_n": 3937,
+      "test_n": 984,
+      "train_metal": 1961,
+      "test_metal": 490,
+      "test_metal_fraction": 0.49796747967479676,
+      "shared_train_test_stoichiometries": [
+        "Cu:9 S:5",
+        "Se:1 Te:1"
+      ]
+    },
+    "fold_3": {
+      "train_n": 3937,
+      "test_n": 984,
+      "train_metal": 1961,
+      "test_metal": 490,
+      "test_metal_fraction": 0.49796747967479676,
+      "shared_train_test_stoichiometries": [
+        "Cu:1 Ga:3 Se:5"
+      ]
+    },
+    "fold_4": {
+      "train_n": 3937,
+      "test_n": 984,
+      "train_metal": 1961,
+      "test_metal": 490,
+      "test_metal_fraction": 0.49796747967479676,
+      "shared_train_test_stoichiometries": [
+        "Cu:1 In:3 Se:5"
+      ]
+    }
+  },
+  "features_npz_sha256": "8707b254ad55a6b732282789e5a75f60ce7be875dd0cfc2f9778e7875691ffe5"
+}

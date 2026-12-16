@@ -1,0 +1,2 @@
+protocol,model,result_count,reused_outer_count,inner_seconds,new_fit_seconds,new_predict_seconds,reused_fit_seconds,reused_predict_seconds,rss_peak_bytes,vram_peak_bytes
+grouped,tabpfn,15,0,879.1069396899966,12.57251209399874,368.4609026479993,0.0,0.0,3576238080,9381296640

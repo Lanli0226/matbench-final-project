@@ -1,0 +1,60 @@
+[
+  {
+    "fold": 1,
+    "run_dir": "final_project\\work\\neural-training-ablation\\mp-gap-fold1-cuda-constdist",
+    "model": "cgcnn",
+    "learning_rate": 0.001,
+    "n_test": 21223,
+    "task": "matbench_mp_gap",
+    "mae_by_seed": {
+      "5910": 0.3428442991846536,
+      "5911": 0.36097589458424395,
+      "5912": 0.3356746993032627
+    },
+    "rmse_by_seed": {
+      "5910": 0.7066234023674117,
+      "5911": 0.7316553941762328,
+      "5912": 0.6926280486963096
+    },
+    "mae_seed_mean": 0.34649829769072005,
+    "mae_seed_std": 0.013040375741263705,
+    "mae_ensemble": 0.3223572272587624,
+    "rmse_ensemble": 0.666841327451169,
+    "best_validation_mae_by_seed": {
+      "5910": 0.341204742784845,
+      "5911": 0.3553080711000757,
+      "5912": 0.3380474467372456
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 3,
+    "run_dir": "final_project\\work\\neural-training-ablation\\mp-gap-fold3-cuda-constdist",
+    "model": "cgcnn",
+    "learning_rate": 0.001,
+    "n_test": 21222,
+    "task": "matbench_mp_gap",
+    "mae_by_seed": {
+      "5910": 0.34457802555726996,
+      "5911": 0.3494725463905612,
+      "5912": 0.3424273995854106
+    },
+    "rmse_by_seed": {
+      "5910": 0.7086472024556367,
+      "5911": 0.7049464218968526,
+      "5912": 0.6963310833574572
+    },
+    "mae_seed_mean": 0.34549265717774724,
+    "mae_seed_std": 0.0036105313497342257,
+    "mae_ensemble": 0.32270247820531567,
+    "rmse_ensemble": 0.6589041086560989,
+    "best_validation_mae_by_seed": {
+      "5910": 0.3399744025388792,
+      "5911": 0.33959199323530614,
+      "5912": 0.3388407836954501
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  }
+]

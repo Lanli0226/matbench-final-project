@@ -1,0 +1,3 @@
+protocol,model,baseline,ba_pp_mean,ba_pp_seed_sd,ba_pp_fold_sd,auc_mean,auc_seed_sd,auc_fold_sd
+grouped,catboost,rf,0.00570351195101478,0.1827667060390068,0.6197851567904861,-0.0004332957467763595,0.00021748782598785907,0.0011710768091452261
+grouped,rf,rf,0.0,0.0,0.0,0.0,0.0,0.0

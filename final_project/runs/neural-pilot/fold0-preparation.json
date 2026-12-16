@@ -1,0 +1,1 @@
+{"train": 76401, "validation": 8489, "sites": 2544914, "truncated_sites": 2544874, "preparation_seconds": 72.88, "fold": 0, "seed": 5910, "raw_sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057", "splits_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d"}

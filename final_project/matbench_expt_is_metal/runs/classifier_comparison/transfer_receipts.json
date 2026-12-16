@@ -1,0 +1,7 @@
+{
+  "final_archive_sha256": "91c5f1285d860fed42720b32c4450e95536dd18bf770980da47e185b99f2ecd7",
+  "final_archive_bytes": 773143,
+  "transport": "Colab visible output; two chunks; SHA256 verified",
+  "credential_exclusion_scan": true,
+  "immutable_previous_predictions": 45
+}

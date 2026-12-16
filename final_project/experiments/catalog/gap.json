@@ -1,0 +1,178 @@
+[
+  {
+    "task": "matbench_expt_gap",
+    "id": "04_hurdle_regression",
+    "title": "直接回歸與兩階段能隙預測（#10）",
+    "model": "HGB、Random Forest、CatBoost",
+    "data": "4,604 筆，132 欄 Magpie。元素集合互斥切分（5910）及官方切分各外五折、內三折，模型種子 5910、5911、5912。",
+    "method": "內折以 MAE 選模，封存設定後才評外折。A 直接回歸，B 先估正能隙機率 p，再預測正值 r。30 組 B 都選 p ≥ 0.5 時輸出 r，否則輸出 0。",
+    "result": "元素集合互斥時 A、B 的 MAE 為 0.441、0.364 eV，配對差 −0.077 eV（95% CI −0.093 至 −0.060）。官方五折為 0.4283、0.3566 eV。HGB 三個種子的預測相同，分折仍有變異。",
+    "runtime": "WSL2，i7-14700K 四實體核心，內驗證 13.6 分鐘、外測 5.2 分鐘，合計 1,791 次擬合。",
+    "ablation": "相對分組測試的 B，改用 p × r、用全部列訓練回歸器、移除分類器的 MAE 分別增加 0.038、0.010、0.686 eV，第二項區間含零。使用真實類別可減少 0.163 eV，僅作診斷。",
+    "entry": "matbench_expt_gap/src/experiment.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_gap/reports/issue10_protocol.md",
+      "matbench_expt_gap/reports/issue10_results.md",
+      "matbench_expt_gap/runs/colab-issue10-improvement/result",
+      "matbench_expt_gap/runs/myLinux-real-20261205/run/summary.json",
+      "matbench_expt_gap/runs/myLinux-real-20261205/run/fold_metrics.csv",
+      "matbench_expt_gap/runs/myLinux-real-20261205/run/outer_predictions.csv.gz",
+      "matbench_expt_gap/runs/myLinux-real-20261205/run/verification.json",
+      "matbench_expt_gap/runs/leaderboard-compare/leaderboard_compare.json",
+      "matbench_expt_gap/src/verify_experiment.py",
+      "matbench_expt_gap/environments/experiment/uv.lock"
+    ],
+    "scores": [
+      [
+        "HGB direct (A)",
+        "MAE_eV",
+        0.42826,
+        0
+      ],
+      [
+        "HGB hurdle (B)",
+        "MAE_eV",
+        0.356645,
+        0
+      ],
+      [
+        "RF R01",
+        "MAE_eV",
+        0.446203,
+        0.000338
+      ],
+      [
+        "CatBoost C04",
+        "MAE_eV",
+        0.444673,
+        0.001917
+      ]
+    ]
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "05_tabpfn_robustness",
+    "title": "更換元素集合切分後，兩階段模型是否仍有優勢？（#12）",
+    "model": "HGB、RF、CatBoost、TabPFN 3.5",
+    "data": "重用 4,604 筆、3,705 組元素集合及 Magpie 132 欄。切分種子 5913、5914、5915，每組外五折、內三折。模型種子固定 5910。",
+    "method": "按正能隙分層並隔離元素集合。比較 HGB 直接回歸 A、兩階段 B、調整門檻 B′，以及 TabPFN 直接回歸 T 和兩階段 TB。先折內選模，再按折與切分等權平均。",
+    "result": "分組 MAE（平均 ± 切分 SD，eV）為 A 0.440 ± 0.001、B 0.370 ± 0.006、B′ 0.361 ± 0.007、T 0.371 ± 0.001、TB 0.319 ± 0.003。B 與 T 平手。TB − T 為 −0.0514 eV（95% CI −0.0626 至 −0.0408）。僅評估切分穩健性，不能與官方榜單排名。",
+    "runtime": "WSL2 四個 CPU worker 內／外折 1.1／2.6 分鐘。Colab Tesla T4 的 T 內／外折 108.7／17.2 分鐘，TB 內折兩批 92.5（含斷線）、85.5 分鐘，外折 21.9 分鐘。",
+    "ablation": "相對 B，換用機率加權、回歸器納入零值、移除分類器的 MAE 變化依序為 +0.0229、+0.0013、+0.6910 eV。納入零值的差異無法分辨。",
+    "entry": "matbench_expt_gap/src/robustness.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_gap/reports/robustness_tabpfn_protocol.md",
+      "matbench_expt_gap/reports/issue12_results.md",
+      "matbench_expt_gap/runs/robustness-splits/splits_robustness.json",
+      "matbench_expt_gap/runs/robustness-sealed",
+      "matbench_expt_gap/runs/robustness-summary/summary.json",
+      "matbench_expt_gap/runs/robustness-summary/unit_metrics.csv",
+      "matbench_expt_gap/runs/robustness-summary/outer_predictions.csv.gz",
+      "matbench_expt_gap/runs/robustness-summary/verification.json",
+      "matbench_expt_gap/runs/robustness-summary/gpu_repro.json",
+      "matbench_expt_gap/src/verify_robustness.py",
+      "matbench_expt_gap/environments/tabpfn/uv.lock"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "06_tabpfn_official",
+    "title": "TabPFN 在官方五折的直接與兩階段回歸（#14）",
+    "model": "TabPFN 3.5",
+    "data": "4,604 筆 Magpie 132 欄。官方五折（18012019），各外折內三折選模，模型種子 5910。",
+    "method": "T 直接回歸，TB 的分類及回歸分支共用權重。五個外折都選 0.5 硬門檻。按照元素集合配對重抽 10,000 次，逐折對齊既有榜單預測。",
+    "result": "官方 MAE（平均 ± 折 SD）為 T 0.3521 ± 0.0266、TB 0.3087 ± 0.0302 eV。只是單一模型種子。TB 在 17 項中列第 3，因 #10 已用過同一官方切分，僅供參考。",
+    "runtime": "Colab Tesla T4 內折約 95.0 分鐘，外折約 13.8 分鐘。180 次內折及 15 次外折擬合，另有 1 次中斷重派。",
+    "ablation": "TB 相對 T 的 MAE 下降 0.0434 eV（配對差 95% CI −0.0549 至 −0.0321）。相對 #10 的 HGB 兩階段模型下降 0.0479 eV。",
+    "entry": "matbench_expt_gap/src/official_tabpfn.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_gap/reports/issue14_protocol.md",
+      "matbench_expt_gap/reports/issue14_protocol_amendment_01.md",
+      "matbench_expt_gap/reports/issue12_results.md",
+      "matbench_expt_gap/runs/issue14-official/selection.json",
+      "matbench_expt_gap/runs/issue14-official/verification.json",
+      "matbench_expt_gap/runs/issue14-official/outer_predictions.csv.gz",
+      "matbench_expt_gap/runs/issue14-official/leaderboard_compare.json",
+      "matbench_expt_gap/src/verify_official_tabpfn.py",
+      "matbench_expt_gap/environments/tabpfn/uv.lock"
+    ],
+    "scores": [
+      [
+        "TabPFN 3.5 direct (T)",
+        "MAE_eV",
+        0.3521,
+        null
+      ],
+      [
+        "TabPFN 3.5 hurdle (TB)",
+        "MAE_eV",
+        0.3087,
+        null
+      ]
+    ]
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "07_valence_ablation",
+    "title": "分別移除分類與回歸分支的價電子特徵（#15）",
+    "model": "TabPFN 3.5 hurdle",
+    "data": "沿用 #12 的 4,604 筆、三組元素集合互斥五折（5913、5914、5915）及封存參數，模型種子 5910。",
+    "method": "固定門檻 0.5。分類器 p 用全部訓練列，回歸器 r 用正值列。一次只從一個分支刪去 C 組 30 欄，保留 102 欄。",
+    "result": "完整模型、移除 p 分支 C 組、移除 r 分支 C 組的端到端 MAE 依序為 0.3193、0.3214、0.3184 eV。相對完整模型的兩組差值區間都含零。",
+    "runtime": "Tesla T4 共 30 次工作，首筆開始至末筆完成 19.2 分鐘。p、r 分支擬合與預測分別累計 11.7、5.9 分鐘。",
+    "ablation": "移除 p 分支 C 組的 Brier 差為 −0.0005（95% CI −0.0014 至 +0.0005）。移除 r 分支 C 組的正值 MAE 差為 −0.0012 eV（−0.0057 至 +0.0031）。兩者均落在預先設定的等效範圍。",
+    "entry": "matbench_expt_gap/src/valence_ablation.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_gap/reports/issue15_valence_protocol.md",
+      "matbench_expt_gap/reports/issue15_valence_results.md",
+      "matbench_expt_gap/runs/tb-valence-preregistered/manifest.json",
+      "matbench_expt_gap/runs/tb-valence-preregistered/columns.csv",
+      "matbench_expt_gap/runs/tb-valence-ablation/fold_metrics.csv",
+      "matbench_expt_gap/runs/tb-valence-ablation/paired_fold_deltas.csv",
+      "matbench_expt_gap/runs/tb-valence-ablation/predictions.csv.gz",
+      "matbench_expt_gap/runs/tb-valence-ablation/verification.json",
+      "matbench_expt_gap/src/verify_valence.py",
+      "matbench_expt_gap/environments/tabpfn/uv.lock"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "12_oof_diagnostics",
+    "title": "舊預測的誤差分解與特徵準備（#10 前置分析）",
+    "model": "HGB、Zhuo SVC/SVR",
+    "data": "官方五折既有折外預測 4,604 筆，其中零能隙 2,450 筆、正值 2,154 筆。另按元素集合以種子 5910 產生外五折、內三折。",
+    "method": "按真實能隙分解舊預測誤差，核對重複組成及各折交集，建立 132 欄 Magpie 矩陣。這個步驟沒有訓練模型。",
+    "result": "按材料等權合併，HGB 與 Zhuo 的零能隙 MAE 分別為 0.3331、0.2387 eV，正值 MAE 為 0.5535、0.5768 eV。官方五折有 1,252 筆測試材料的元素集合也在同折訓練資料中。",
+    "runtime": "Colab CPU 成功執行約 42.6 秒，依 run_state.json 的開始與完成時間計算，不含首次解壓路徑錯誤。",
+    "ablation": "N/A",
+    "entry": "matbench_expt_gap/src/prepare.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "matbench_expt_gap/reports/issue10_improvement.md",
+      "matbench_expt_gap/runs/colab-issue10-improvement/run_state.json",
+      "matbench_expt_gap/runs/colab-issue10-improvement/result/checkpoint.json",
+      "matbench_expt_gap/runs/colab-issue10-improvement/result/splits.json",
+      "matbench_expt_gap/runs/colab-issue10-improvement/result/magpie",
+      "matbench_expt_gap/runs/colab-issue10-improvement/result/oof_errors.csv",
+      "matbench_expt_gap/src/verify.py",
+      "matbench_expt_gap/uv.lock"
+    ],
+    "scores": []
+  }
+]

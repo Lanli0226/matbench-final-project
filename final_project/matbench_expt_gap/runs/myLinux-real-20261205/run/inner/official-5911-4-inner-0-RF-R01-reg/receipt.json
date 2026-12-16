@@ -1,0 +1,34 @@
+{
+ "cand": "R01",
+ "end": 1796466495.7018385,
+ "family": "RF",
+ "fit_id": "official-5911-4-inner-0-RF-R01-reg",
+ "fit_s": 22.1142,
+ "fold": 4,
+ "inner": 0,
+ "kind": "reg",
+ "n_pred": 1228,
+ "n_train": 2456,
+ "pid": 71512,
+ "pred_sha256": "63531507c7eec8de7f417c633401c822eee2522d89670a68af5808d9189c89e6",
+ "predict_s": 0.0516,
+ "protocol": "official",
+ "rows_sha256": "d49d049d6679e866baf3ebcf27efa94f8aa005a9a1d67c3270621e8e548a1bc5",
+ "seed": 5911,
+ "stage": "inner",
+ "start": 1796466473.5359542,
+ "threads": [
+  {
+   "api": "openmp",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  }
+ ]
+}

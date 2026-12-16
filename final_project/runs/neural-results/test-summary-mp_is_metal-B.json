@@ -1,0 +1,272 @@
+[
+  {
+    "fold": 0,
+    "run_dir": "final_project\\work\\neural-training-mp_is_metal\\fold0-cuda",
+    "model": "transformer",
+    "learning_rate": 0.001,
+    "n_test": 21223,
+    "task": "matbench_mp_is_metal",
+    "scores_by_seed": {
+      "5910": {
+        "roc_auc": 0.9502001799713611,
+        "balanced_accuracy": 0.8810609095825942,
+        "accuracy": 0.885690053244122,
+        "bce": 0.28538467978424675
+      },
+      "5911": {
+        "roc_auc": 0.945465944878102,
+        "balanced_accuracy": 0.8728033705830026,
+        "accuracy": 0.881449370965462,
+        "bce": 0.29231840280331806
+      },
+      "5912": {
+        "roc_auc": 0.9473399163235253,
+        "balanced_accuracy": 0.8798331439096063,
+        "accuracy": 0.8875748009235264,
+        "bce": 0.2925792663735446
+      }
+    },
+    "scores_ensemble": {
+      "roc_auc": 0.9527250547651532,
+      "balanced_accuracy": 0.8826869438736338,
+      "accuracy": 0.8897422607548414,
+      "bce": 0.2713996679842113
+    },
+    "roc_auc_seed_mean": 0.9476686803909962,
+    "roc_auc_seed_std": 0.0023841790701636606,
+    "balanced_accuracy_seed_mean": 0.8778991413584011,
+    "balanced_accuracy_seed_std": 0.004455559671185583,
+    "best_validation_roc_auc_by_seed": {
+      "5910": 0.9528404537518682,
+      "5911": 0.9482643865160558,
+      "5912": 0.9516146503921662
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 0,
+    "run_dir": "final_project\\work\\neural-training-mp_is_metal\\fold0-cuda",
+    "model": "cgcnn",
+    "learning_rate": 0.001,
+    "n_test": 21223,
+    "task": "matbench_mp_is_metal",
+    "scores_by_seed": {
+      "5910": {
+        "roc_auc": 0.9546274058928741,
+        "balanced_accuracy": 0.8956816087824434,
+        "accuracy": 0.8998727795316402,
+        "bce": 0.2814505849479783
+      },
+      "5911": {
+        "roc_auc": 0.9547354230379422,
+        "balanced_accuracy": 0.8969524205118208,
+        "accuracy": 0.8987419309239976,
+        "bce": 0.2664630350488786
+      },
+      "5912": {
+        "roc_auc": 0.9563067847721571,
+        "balanced_accuracy": 0.8972288818893,
+        "accuracy": 0.8997314234556849,
+        "bce": 0.27379892940525946
+      }
+    },
+    "scores_ensemble": {
+      "roc_auc": 0.9617305201237377,
+      "balanced_accuracy": 0.9033441636548731,
+      "accuracy": 0.9062338029496301,
+      "bce": 0.24359027577651238
+    },
+    "roc_auc_seed_mean": 0.9552232045676577,
+    "roc_auc_seed_std": 0.0009399608878002601,
+    "balanced_accuracy_seed_mean": 0.8966209703945213,
+    "balanced_accuracy_seed_std": 0.0008251714379410579,
+    "best_validation_roc_auc_by_seed": {
+      "5910": 0.9575289095805828,
+      "5911": 0.9569703535149039,
+      "5912": 0.9551991183224962
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 2,
+    "run_dir": "final_project\\work\\neural-training-mp_is_metal\\fold2-cuda",
+    "model": "transformer",
+    "learning_rate": 0.001,
+    "n_test": 21223,
+    "task": "matbench_mp_is_metal",
+    "scores_by_seed": {
+      "5910": {
+        "roc_auc": 0.9466501211330068,
+        "balanced_accuracy": 0.8808402013793328,
+        "accuracy": 0.885265985016256,
+        "bce": 0.29702618572546713
+      },
+      "5911": {
+        "roc_auc": 0.9452537699093658,
+        "balanced_accuracy": 0.872052258830843,
+        "accuracy": 0.8805069971257597,
+        "bce": 0.29765965450405496
+      },
+      "5912": {
+        "roc_auc": 0.9450759168951619,
+        "balanced_accuracy": 0.8776031283702008,
+        "accuracy": 0.8825802195731046,
+        "bce": 0.2927504669773027
+      }
+    },
+    "scores_ensemble": {
+      "roc_auc": 0.9506790050117548,
+      "balanced_accuracy": 0.8828460343222351,
+      "accuracy": 0.8892239551430052,
+      "bce": 0.2765178992167895
+    },
+    "roc_auc_seed_mean": 0.9456599359791782,
+    "roc_auc_seed_std": 0.0008621240646289567,
+    "balanced_accuracy_seed_mean": 0.8768318628601256,
+    "balanced_accuracy_seed_std": 0.004444448382438826,
+    "best_validation_roc_auc_by_seed": {
+      "5910": 0.9456622796705507,
+      "5911": 0.9441089659458974,
+      "5912": 0.9456201860543483
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 2,
+    "run_dir": "final_project\\work\\neural-training-mp_is_metal\\fold2-cuda",
+    "model": "cgcnn",
+    "learning_rate": 0.001,
+    "n_test": 21223,
+    "task": "matbench_mp_is_metal",
+    "scores_by_seed": {
+      "5910": {
+        "roc_auc": 0.9532653354502251,
+        "balanced_accuracy": 0.894767592868217,
+        "accuracy": 0.8984121000801017,
+        "bce": 0.27756574123793026
+      },
+      "5911": {
+        "roc_auc": 0.9536831473031275,
+        "balanced_accuracy": 0.8941389599710752,
+        "accuracy": 0.8949253168732036,
+        "bce": 0.276570610302082
+      },
+      "5912": {
+        "roc_auc": 0.9536024639327312,
+        "balanced_accuracy": 0.8925358437781328,
+        "accuracy": 0.8970456580125336,
+        "bce": 0.2853245861935853
+      }
+    },
+    "scores_ensemble": {
+      "roc_auc": 0.9596235536072906,
+      "balanced_accuracy": 0.8999939041439464,
+      "accuracy": 0.9035009188144937,
+      "bce": 0.2521546092990905
+    },
+    "roc_auc_seed_mean": 0.9535169822286947,
+    "roc_auc_seed_std": 0.00022163489662098765,
+    "balanced_accuracy_seed_mean": 0.8938141322058083,
+    "balanced_accuracy_seed_std": 0.0011507870385476142,
+    "best_validation_roc_auc_by_seed": {
+      "5910": 0.9524688258800248,
+      "5911": 0.9506993130186323,
+      "5912": 0.951442261109835
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 4,
+    "run_dir": "final_project\\work\\neural-training-mp_is_metal\\fold4-cuda",
+    "model": "transformer",
+    "learning_rate": 0.001,
+    "n_test": 21222,
+    "task": "matbench_mp_is_metal",
+    "scores_by_seed": {
+      "5910": {
+        "roc_auc": 0.9459933337645827,
+        "balanced_accuracy": 0.8780505349539636,
+        "accuracy": 0.8819621147865423,
+        "bce": 0.29656930764320666
+      },
+      "5911": {
+        "roc_auc": 0.9468513723847679,
+        "balanced_accuracy": 0.8759806646106433,
+        "accuracy": 0.8825275657336726,
+        "bce": 0.2964290274946651
+      },
+      "5912": {
+        "roc_auc": 0.9475124577453947,
+        "balanced_accuracy": 0.879252726808844,
+        "accuracy": 0.8839411931014984,
+        "bce": 0.29181232974713256
+      }
+    },
+    "scores_ensemble": {
+      "roc_auc": 0.9512236534359851,
+      "balanced_accuracy": 0.8821628105989041,
+      "accuracy": 0.887145415135237,
+      "bce": 0.2757051552630534
+    },
+    "roc_auc_seed_mean": 0.9467857212982485,
+    "roc_auc_seed_std": 0.0007616869213400032,
+    "balanced_accuracy_seed_mean": 0.8777613087911503,
+    "balanced_accuracy_seed_std": 0.0016550941324182608,
+    "best_validation_roc_auc_by_seed": {
+      "5910": 0.9456564461914069,
+      "5911": 0.9452827583536307,
+      "5912": 0.946762296884149
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  },
+  {
+    "fold": 4,
+    "run_dir": "final_project\\work\\neural-training-mp_is_metal\\fold4-cuda",
+    "model": "cgcnn",
+    "learning_rate": 0.001,
+    "n_test": 21222,
+    "task": "matbench_mp_is_metal",
+    "scores_by_seed": {
+      "5910": {
+        "roc_auc": 0.9532778940022854,
+        "balanced_accuracy": 0.8913757058696408,
+        "accuracy": 0.8968523230609745,
+        "bce": 0.27884095094988914
+      },
+      "5911": {
+        "roc_auc": 0.9553923634174317,
+        "balanced_accuracy": 0.89704534875905,
+        "accuracy": 0.8973235321835831,
+        "bce": 0.275342365697816
+      },
+      "5912": {
+        "roc_auc": 0.951030146858469,
+        "balanced_accuracy": 0.8853683875201741,
+        "accuracy": 0.8904438789934973,
+        "bce": 0.2729025932419053
+      }
+    },
+    "scores_ensemble": {
+      "roc_auc": 0.9592920018184748,
+      "balanced_accuracy": 0.8976911476556779,
+      "accuracy": 0.9015644142870606,
+      "bce": 0.2495045161454901
+    },
+    "roc_auc_seed_mean": 0.9532334680927287,
+    "roc_auc_seed_std": 0.0021814475865585526,
+    "balanced_accuracy_seed_mean": 0.891263147382955,
+    "balanced_accuracy_seed_std": 0.005839294306955765,
+    "best_validation_roc_auc_by_seed": {
+      "5910": 0.9536717680701354,
+      "5911": 0.9554235003701034,
+      "5912": 0.9521303621876228
+    },
+    "device": "cuda",
+    "torch": "2.14.1+cu132"
+  }
+]

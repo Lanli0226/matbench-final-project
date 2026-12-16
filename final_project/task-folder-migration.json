@@ -1,0 +1,1338 @@
+{
+  "date": "2026-11-25",
+  "source_worktrees_preserved": true,
+  "destination_branch": "trent",
+  "entries": [
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/01_elements.png",
+      "target": "final_project/matbench_expt_gap/analyses/figures/01_elements.png",
+      "source_sha256": "5a44e34ea04cda29564b4dac661684cb38795ba71605cdbdda1a9e4c29c32f62",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/01_elements.png",
+      "destination_sha256": "5a44e34ea04cda29564b4dac661684cb38795ba71605cdbdda1a9e4c29c32f62"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/02_periodic_table.png",
+      "target": "final_project/matbench_expt_gap/analyses/figures/02_periodic_table.png",
+      "source_sha256": "39463c4fe9711df4602d433ea499a486edaa09214c1c1c627b98218caf75ba36",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/02_periodic_table.png",
+      "destination_sha256": "39463c4fe9711df4602d433ea499a486edaa09214c1c1c627b98218caf75ba36"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/03_groups.png",
+      "target": "final_project/matbench_expt_gap/analyses/figures/03_groups.png",
+      "source_sha256": "5ee5df2adbea93faaf09e4b02ab6cd48a0d05e9bcc96f0fbd26dc1cbd8ffb38c",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/03_groups.png",
+      "destination_sha256": "5ee5df2adbea93faaf09e4b02ab6cd48a0d05e9bcc96f0fbd26dc1cbd8ffb38c"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/04_periods_blocks.png",
+      "target": "final_project/matbench_expt_gap/analyses/figures/04_periods_blocks.png",
+      "source_sha256": "47872fd1edb83bcd9893ea55d16b5a73368abc8426d7b34494aef6043a0650f5",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/04_periods_blocks.png",
+      "destination_sha256": "47872fd1edb83bcd9893ea55d16b5a73368abc8426d7b34494aef6043a0650f5"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/05_target_distribution.png",
+      "target": "final_project/matbench_expt_gap/analyses/figures/05_target_distribution.png",
+      "source_sha256": "c3277630d1fd2cad5ba5a94ab20de1d1db67c1cd97bb716acdcbebbd2ac22b23",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/05_target_distribution.png",
+      "destination_sha256": "c3277630d1fd2cad5ba5a94ab20de1d1db67c1cd97bb716acdcbebbd2ac22b23"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/06_population_comparison.png",
+      "target": "final_project/matbench_expt_gap/analyses/figures/06_population_comparison.png",
+      "source_sha256": "ad82441aece743fa994bdcf61997b8c7d4798ff387843ba67ff098caea79331e",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/06_population_comparison.png",
+      "destination_sha256": "ad82441aece743fa994bdcf61997b8c7d4798ff387843ba67ff098caea79331e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/analysis.ipynb",
+      "target": "final_project/matbench_expt_gap/analyses/analysis.ipynb",
+      "source_sha256": "f41a861b0cbf492925ccd19b3320761c43b448b269b8a4f7cd58a7df92bf7f70",
+      "editable_for_relocation": true,
+      "kind": "notebook",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/analysis.ipynb",
+      "destination_sha256": "9ad95d9704f8fd41ef4c3c15cfdfeb291781b561252b07ae864c32bfe60640d3"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/analysis.ipynb",
+      "target": "final_project/matbench_expt_gap/runs/eda/provenance/analysis.ipynb",
+      "source_sha256": "f41a861b0cbf492925ccd19b3320761c43b448b269b8a4f7cd58a7df92bf7f70",
+      "editable_for_relocation": false,
+      "kind": "original_notebook",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/analysis.ipynb",
+      "destination_sha256": "f41a861b0cbf492925ccd19b3320761c43b448b269b8a4f7cd58a7df92bf7f70"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/block_statistics.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/block_statistics.csv",
+      "source_sha256": "2cf12506c72f659e696a25c0fcb490722bccec548491d824c641439c252b6915",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/block_statistics.csv",
+      "destination_sha256": "2cf12506c72f659e696a25c0fcb490722bccec548491d824c641439c252b6915"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/element_mapping.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/element_mapping.csv",
+      "source_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/element_mapping.csv",
+      "destination_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/element_statistics.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/element_statistics.csv",
+      "source_sha256": "5c621bbd51cdc959b1e229091d1330534b777d71b49d996234df36316b625190",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/element_statistics.csv",
+      "destination_sha256": "5c621bbd51cdc959b1e229091d1330534b777d71b49d996234df36316b625190"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/group_statistics.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/group_statistics.csv",
+      "source_sha256": "ec295e3b838e3ee999fa430325a23bd47f587f376550c4439126e8c44b6e6340",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/group_statistics.csv",
+      "destination_sha256": "ec295e3b838e3ee999fa430325a23bd47f587f376550c4439126e8c44b6e6340"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/leaderboard_methods.md",
+      "target": "final_project/matbench_expt_gap/reports/leaderboard_methods.md",
+      "source_sha256": "3797b299935f14d2a5f842fe35f4bfb3b97e2fa5c785bee4793c1401a5447f41",
+      "editable_for_relocation": true,
+      "kind": "report",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/leaderboard_methods.md",
+      "destination_sha256": "3797b299935f14d2a5f842fe35f4bfb3b97e2fa5c785bee4793c1401a5447f41"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/n_elements_counts.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/n_elements_counts.csv",
+      "source_sha256": "4d7ac7f9fe47e3d96213da6eaf5db864ce3418edbe78731a3ee146d614203241",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/n_elements_counts.csv",
+      "destination_sha256": "4d7ac7f9fe47e3d96213da6eaf5db864ce3418edbe78731a3ee146d614203241"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/n_elements_percentages.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/n_elements_percentages.csv",
+      "source_sha256": "d220757fb7449855ff0d60f30537a8f3c81a1b305d6bb2424c3c27e6899a6d4c",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/n_elements_percentages.csv",
+      "destination_sha256": "d220757fb7449855ff0d60f30537a8f3c81a1b305d6bb2424c3c27e6899a6d4c"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/period_statistics.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/period_statistics.csv",
+      "source_sha256": "b4d032fc121301e8b8cdccc674377280f7caae77258861266a850275f53f100b",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/period_statistics.csv",
+      "destination_sha256": "b4d032fc121301e8b8cdccc674377280f7caae77258861266a850275f53f100b"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/population_summary.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/population_summary.csv",
+      "source_sha256": "1d5b1bed72d6e65b13f5b983b77bbc11a34157ef2f968d8fa22190b3907c89df",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/population_summary.csv",
+      "destination_sha256": "1d5b1bed72d6e65b13f5b983b77bbc11a34157ef2f968d8fa22190b3907c89df"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/quality_checks.json",
+      "target": "final_project/matbench_expt_gap/runs/eda/quality_checks.json",
+      "source_sha256": "fe92d45054da31cf372c5a019d8f8388978d2c4d83cc2a6d324e287497effa6b",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/quality_checks.json",
+      "destination_sha256": "fe92d45054da31cf372c5a019d8f8388978d2c4d83cc2a6d324e287497effa6b"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/repeated_compositions.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/repeated_compositions.csv",
+      "source_sha256": "bcbc46bf78459b52e4bc061c6e520bbeeafe6b99f3db52d2208f854a839142b4",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/repeated_compositions.csv",
+      "destination_sha256": "bcbc46bf78459b52e4bc061c6e520bbeeafe6b99f3db52d2208f854a839142b4"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/samples.csv",
+      "target": "final_project/matbench_expt_gap/analyses/tables/samples.csv",
+      "source_sha256": "87c9c5dc2d7d90cb06cce26f7fac31c81329422c3643150b5526bdd575b22da9",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/samples.csv",
+      "destination_sha256": "87c9c5dc2d7d90cb06cce26f7fac31c81329422c3643150b5526bdd575b22da9"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/summary.md",
+      "target": "final_project/matbench_expt_gap/reports/eda_summary.md",
+      "source_sha256": "5e250a2033d832aa0be2ddf2e9d4d69583686c44a2147688a168e98ec74ba246",
+      "editable_for_relocation": true,
+      "kind": "report",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/summary.md",
+      "destination_sha256": "f5fdccfe2e6666e058aa6bdd8a9048f2b3388e3e7ff9cb09520efae9ac7c0f82"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_gap/analyses/matbench_expt_gap/summary.md",
+      "target": "final_project/matbench_expt_gap/runs/eda/provenance/summary.md",
+      "source_sha256": "5e250a2033d832aa0be2ddf2e9d4d69583686c44a2147688a168e98ec74ba246",
+      "editable_for_relocation": false,
+      "kind": "original_report",
+      "archived_source": "final_project/.worktrees/matbench_expt_gap/analyses/matbench_expt_gap/summary.md",
+      "destination_sha256": "5e250a2033d832aa0be2ddf2e9d4d69583686c44a2147688a168e98ec74ba246"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/01_elements.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/01_elements.png",
+      "source_sha256": "60412c42c381e4eeb10fc0bef096dc2d0d7511e940bb6437e26bb6c616a004fc",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/01_elements.png",
+      "destination_sha256": "60412c42c381e4eeb10fc0bef096dc2d0d7511e940bb6437e26bb6c616a004fc"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/02_periodic_table.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/02_periodic_table.png",
+      "source_sha256": "d4f86d16c776ee3ca179fda4ef7b6e3840dcae0e3d138398ff3821d28e5740bb",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/02_periodic_table.png",
+      "destination_sha256": "d4f86d16c776ee3ca179fda4ef7b6e3840dcae0e3d138398ff3821d28e5740bb"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/03_groups.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/03_groups.png",
+      "source_sha256": "65cc349c3f6d773e37533b7397bea0a0cbe748fd924c9e2b52674d05aec62b94",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/03_groups.png",
+      "destination_sha256": "65cc349c3f6d773e37533b7397bea0a0cbe748fd924c9e2b52674d05aec62b94"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/04_periods_blocks.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/04_periods_blocks.png",
+      "source_sha256": "4615e45ba0af2a1df3a373ff4993d7fbf124dc834e7751308987cdf9ccac02c0",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/04_periods_blocks.png",
+      "destination_sha256": "4615e45ba0af2a1df3a373ff4993d7fbf124dc834e7751308987cdf9ccac02c0"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/05_target_distribution.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/05_target_distribution.png",
+      "source_sha256": "5f57210a5ff0b426c3d1bdb31bce0377a24816af8715b13b0715dab2d41c09a1",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/05_target_distribution.png",
+      "destination_sha256": "5f57210a5ff0b426c3d1bdb31bce0377a24816af8715b13b0715dab2d41c09a1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/06_population_comparison.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/06_population_comparison.png",
+      "source_sha256": "a2f77841d404ffe2adcf20fa6fd29ed16f9162e2fe17dcadcfe54f5bc684a909",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/06_population_comparison.png",
+      "destination_sha256": "a2f77841d404ffe2adcf20fa6fd29ed16f9162e2fe17dcadcfe54f5bc684a909"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/analysis.ipynb",
+      "target": "final_project/matbench_expt_is_metal/analyses/analysis.ipynb",
+      "source_sha256": "0c87c099ca6a04a5bb91832274ea8744ce643f9e4d035b1deb724f348b56b8ce",
+      "editable_for_relocation": true,
+      "kind": "notebook",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/analysis.ipynb",
+      "destination_sha256": "f0eace20f5c872ebcc79f59576bd3c3305004e821d1a490d5f864585c7a6df54"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/analysis.ipynb",
+      "target": "final_project/matbench_expt_is_metal/runs/eda/provenance/analysis.ipynb",
+      "source_sha256": "0c87c099ca6a04a5bb91832274ea8744ce643f9e4d035b1deb724f348b56b8ce",
+      "editable_for_relocation": false,
+      "kind": "original_notebook",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/analysis.ipynb",
+      "destination_sha256": "0c87c099ca6a04a5bb91832274ea8744ce643f9e4d035b1deb724f348b56b8ce"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/block_statistics.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/block_statistics.csv",
+      "source_sha256": "d7bebe6cc59bf3c97ff5e43491684b3ca24d2f0286a400842e0d764931f72a58",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/block_statistics.csv",
+      "destination_sha256": "d7bebe6cc59bf3c97ff5e43491684b3ca24d2f0286a400842e0d764931f72a58"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/element_mapping.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/element_mapping.csv",
+      "source_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/element_mapping.csv",
+      "destination_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/element_statistics.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/element_statistics.csv",
+      "source_sha256": "5c2d21ea5256cccb5ba3641666a7cf70978987f178024d29cf98485ebfb919cd",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/element_statistics.csv",
+      "destination_sha256": "5c2d21ea5256cccb5ba3641666a7cf70978987f178024d29cf98485ebfb919cd"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/group_statistics.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/group_statistics.csv",
+      "source_sha256": "e3bd92eb580d5b4c957f568610896457b5e633d9a52418aad7c2deae71eca46f",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/group_statistics.csv",
+      "destination_sha256": "e3bd92eb580d5b4c957f568610896457b5e633d9a52418aad7c2deae71eca46f"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/n_elements_counts.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/n_elements_counts.csv",
+      "source_sha256": "39f688c66d3ac60b28c1357e15af828bdce12b4f135c334b658effe11bc234f4",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/n_elements_counts.csv",
+      "destination_sha256": "39f688c66d3ac60b28c1357e15af828bdce12b4f135c334b658effe11bc234f4"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/n_elements_percentages.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/n_elements_percentages.csv",
+      "source_sha256": "25bfd6bd133dbec1673f1b6c76d02cfb911f5a918a68b7542b67175642dcc3f4",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/n_elements_percentages.csv",
+      "destination_sha256": "25bfd6bd133dbec1673f1b6c76d02cfb911f5a918a68b7542b67175642dcc3f4"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/period_statistics.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/period_statistics.csv",
+      "source_sha256": "b4ecf220598c450771ed4e7ec962592a480dc595095dba9ae677f3a9fb0d0332",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/period_statistics.csv",
+      "destination_sha256": "b4ecf220598c450771ed4e7ec962592a480dc595095dba9ae677f3a9fb0d0332"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/population_summary.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/population_summary.csv",
+      "source_sha256": "3fba418fd3158defff0de2eea886007569d45dad4cf3954672f483cbc3c1bebd",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/population_summary.csv",
+      "destination_sha256": "3fba418fd3158defff0de2eea886007569d45dad4cf3954672f483cbc3c1bebd"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/quality_checks.json",
+      "target": "final_project/matbench_expt_is_metal/runs/eda/quality_checks.json",
+      "source_sha256": "543eee6186242de26380e595c62585b8becff7df27f63b908ec5de365e9db0c1",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/quality_checks.json",
+      "destination_sha256": "543eee6186242de26380e595c62585b8becff7df27f63b908ec5de365e9db0c1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/repeated_compositions.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/repeated_compositions.csv",
+      "source_sha256": "7a0ccb0f01e35e82ccb04a53667eb2e1af690f72cd9ee1c99013e84dd94229f1",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/repeated_compositions.csv",
+      "destination_sha256": "7a0ccb0f01e35e82ccb04a53667eb2e1af690f72cd9ee1c99013e84dd94229f1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/samples.csv",
+      "target": "final_project/matbench_expt_is_metal/analyses/tables/samples.csv",
+      "source_sha256": "a2fd90cad1838747c56236c2746df42c7e2c264993fd14c7515aff1914b97857",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/samples.csv",
+      "destination_sha256": "a2fd90cad1838747c56236c2746df42c7e2c264993fd14c7515aff1914b97857"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/summary.md",
+      "target": "final_project/matbench_expt_is_metal/reports/eda_summary.md",
+      "source_sha256": "2212bc32805331aaa3aa72a530fc2610ffdc56d98822a2468026a795bd3768d1",
+      "editable_for_relocation": true,
+      "kind": "report",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/summary.md",
+      "destination_sha256": "060643a38a34d280398e1876d98d0d1c34dd9324547fd1ab9c8aa493c1de1b8d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/summary.md",
+      "target": "final_project/matbench_expt_is_metal/runs/eda/provenance/summary.md",
+      "source_sha256": "2212bc32805331aaa3aa72a530fc2610ffdc56d98822a2468026a795bd3768d1",
+      "editable_for_relocation": false,
+      "kind": "original_report",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/summary.md",
+      "destination_sha256": "2212bc32805331aaa3aa72a530fc2610ffdc56d98822a2468026a795bd3768d1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/.gitattributes",
+      "target": "final_project/matbench_expt_is_metal/.gitattributes",
+      "source_sha256": "e42f6d1c51c300b7c5ba63672f3af3d15be054a3e67ca202aaf9968f6b410205",
+      "editable_for_relocation": true,
+      "kind": "relocated_git_line_ending_policy",
+      "change_reason": "Preserve byte-identical historical runs and CSV evidence across Git checkouts.",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/.gitattributes",
+      "destination_sha256": "f14445b40a2c09b92a36cb92c22193a324c0c45df4996b3f713d8cb7a7c23065"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/protocol.md",
+      "target": "final_project/matbench_expt_is_metal/reports/rf_magpie_protocol.md",
+      "source_sha256": "36f6d340f9a7a0abde3b12451dce35afbe7949563c5793eb8a026e406c169810",
+      "editable_for_relocation": false,
+      "kind": "historical_protocol",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/protocol.md",
+      "destination_sha256": "36f6d340f9a7a0abde3b12451dce35afbe7949563c5793eb8a026e406c169810"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/protocol.md",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/protocol.md",
+      "source_sha256": "36f6d340f9a7a0abde3b12451dce35afbe7949563c5793eb8a026e406c169810",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/protocol.md",
+      "destination_sha256": "36f6d340f9a7a0abde3b12451dce35afbe7949563c5793eb8a026e406c169810"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/pyproject.toml",
+      "target": "final_project/matbench_expt_is_metal/pyproject.toml",
+      "source_sha256": "4f2e8e0174e81745479032adb7668f66674b7fad6751058466035e122903ec9e",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/pyproject.toml",
+      "destination_sha256": "4f2e8e0174e81745479032adb7668f66674b7fad6751058466035e122903ec9e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/pyproject.toml",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/pyproject.toml",
+      "source_sha256": "4f2e8e0174e81745479032adb7668f66674b7fad6751058466035e122903ec9e",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/pyproject.toml",
+      "destination_sha256": "4f2e8e0174e81745479032adb7668f66674b7fad6751058466035e122903ec9e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/README.md",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/README.md",
+      "source_sha256": "18d7f5753e1faab0333d581ddef43ed64f807581eb89b336c2bc3246643fd321",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/README.md",
+      "destination_sha256": "18d7f5753e1faab0333d581ddef43ed64f807581eb89b336c2bc3246643fd321"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/report.py",
+      "target": "final_project/matbench_expt_is_metal/src/rf_magpie/report.py",
+      "source_sha256": "634ca3f8a51ae283c66a5f32eb9fad0c221f7c05502c12b4a8798ca55e3974ab",
+      "editable_for_relocation": true,
+      "kind": "source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/report.py",
+      "destination_sha256": "09ce471bb381ed7415140bfa45ff2d65cbc50c9d1d09ffbd0114dfa11fdb73c1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/report.py",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/report.py",
+      "source_sha256": "634ca3f8a51ae283c66a5f32eb9fad0c221f7c05502c12b4a8798ca55e3974ab",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/report.py",
+      "destination_sha256": "634ca3f8a51ae283c66a5f32eb9fad0c221f7c05502c12b4a8798ca55e3974ab"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/run.py",
+      "target": "final_project/matbench_expt_is_metal/src/rf_magpie/run.py",
+      "source_sha256": "2c74b6e069508367a657a7a4ed33245851706d68b8f8133c22e9b236612f6358",
+      "editable_for_relocation": true,
+      "kind": "source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/run.py",
+      "destination_sha256": "37e79a630ad9e29ea9e2b2f93d2d000b565ac00826e0e09548b7e1049a21fb84"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/run.py",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/run.py",
+      "source_sha256": "2c74b6e069508367a657a7a4ed33245851706d68b8f8133c22e9b236612f6358",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/run.py",
+      "destination_sha256": "2c74b6e069508367a657a7a4ed33245851706d68b8f8133c22e9b236612f6358"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/confusion_matrix.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/rf_magpie/official-fivefold/confusion_matrix.png",
+      "source_sha256": "bb9d58daf08eb367eb790b16c1ba666227bc1306a292b775718a47ac4b178079",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/confusion_matrix.png",
+      "destination_sha256": "bb9d58daf08eb367eb790b16c1ba666227bc1306a292b775718a47ac4b178079"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/environment.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/environment.json",
+      "source_sha256": "4a4e71ace11e779f80a703e5d77ed0f5bcc85897309ffa650dae9898ba41d1a5",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/environment.json",
+      "destination_sha256": "4a4e71ace11e779f80a703e5d77ed0f5bcc85897309ffa650dae9898ba41d1a5"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/environment_freeze.txt",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/environment_freeze.txt",
+      "source_sha256": "62e08ffe475ad42d62480d515cbd455c0d7e22cfd282a2573f4ff0e47c49a967",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/environment_freeze.txt",
+      "destination_sha256": "62e08ffe475ad42d62480d515cbd455c0d7e22cfd282a2573f4ff0e47c49a967"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/events.jsonl",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/events.jsonl",
+      "source_sha256": "c88343d319a94b03828e339831b135a47f4bbb9dd3c92b461ba623f3e001b48e",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/events.jsonl",
+      "destination_sha256": "c88343d319a94b03828e339831b135a47f4bbb9dd3c92b461ba623f3e001b48e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/features.npz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/features.npz",
+      "source_sha256": "0448471da2a9b78b591ae96c36126689cd0974e71ca457f6d75b31d65fb0d35d",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/features.npz",
+      "destination_sha256": "0448471da2a9b78b591ae96c36126689cd0974e71ca457f6d75b31d65fb0d35d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/fold_balanced_accuracy.png",
+      "target": "final_project/matbench_expt_is_metal/analyses/figures/rf_magpie/official-fivefold/fold_balanced_accuracy.png",
+      "source_sha256": "977e59e565d26a139066a7a9c17a36ba2285e7b90f2dbc69b717de4cb80c06b9",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/fold_balanced_accuracy.png",
+      "destination_sha256": "977e59e565d26a139066a7a9c17a36ba2285e7b90f2dbc69b717de4cb80c06b9"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/report.md",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/report.md",
+      "source_sha256": "95376a97c2f362f0d6ec9fad07b952a717cde9073c602a9fa083fb51b013f30f",
+      "editable_for_relocation": false,
+      "kind": "original_report",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/report.md",
+      "destination_sha256": "95376a97c2f362f0d6ec9fad07b952a717cde9073c602a9fa083fb51b013f30f"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/report.md",
+      "target": "final_project/matbench_expt_is_metal/reports/rf_magpie-official-fivefold.md",
+      "source_sha256": "95376a97c2f362f0d6ec9fad07b952a717cde9073c602a9fa083fb51b013f30f",
+      "editable_for_relocation": true,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/report.md",
+      "destination_sha256": "6b1827b4d1ae32afd31dc7d0f533ac5ac28aab580b7ae0d8fff9e19bd80115bc"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_0/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_0/metrics.json",
+      "source_sha256": "6dffd2b4dfa81e9a0b4d5a36e01be77f24575fdacd05b7850bf44c9efe3cb971",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_0/metrics.json",
+      "destination_sha256": "6dffd2b4dfa81e9a0b4d5a36e01be77f24575fdacd05b7850bf44c9efe3cb971"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_0/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_0/predictions.csv.gz",
+      "source_sha256": "4021e19fbc78f75860c06271db7355344c89f2d674c5f1709c9fee9a7ef05e55",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_0/predictions.csv.gz",
+      "destination_sha256": "4021e19fbc78f75860c06271db7355344c89f2d674c5f1709c9fee9a7ef05e55"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_1/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_1/metrics.json",
+      "source_sha256": "89bae633afdc0e5d719ed966865ecb253269d20c6a1e1ca7c9b7db319b55828b",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_1/metrics.json",
+      "destination_sha256": "89bae633afdc0e5d719ed966865ecb253269d20c6a1e1ca7c9b7db319b55828b"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_1/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_1/predictions.csv.gz",
+      "source_sha256": "b887cdd2e624e2912630f3efd6272c30e0c5be6f878d38cbfbd8d5c32d2838bd",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_1/predictions.csv.gz",
+      "destination_sha256": "b887cdd2e624e2912630f3efd6272c30e0c5be6f878d38cbfbd8d5c32d2838bd"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_2/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_2/metrics.json",
+      "source_sha256": "460614840ffd880d258e138b9b01501d810f17132d9cf2a6fd3c1f09bde2683e",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_2/metrics.json",
+      "destination_sha256": "460614840ffd880d258e138b9b01501d810f17132d9cf2a6fd3c1f09bde2683e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_2/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_2/predictions.csv.gz",
+      "source_sha256": "132d8246973b020298c53cb4eb525b1abe99f32f915d10f40f7f2c51e4eb54d6",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_2/predictions.csv.gz",
+      "destination_sha256": "132d8246973b020298c53cb4eb525b1abe99f32f915d10f40f7f2c51e4eb54d6"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_3/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_3/metrics.json",
+      "source_sha256": "d8aa0f3a278000e0699fceeddb1b450c65d940c5e81c24cf5d39848f395ea27f",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_3/metrics.json",
+      "destination_sha256": "d8aa0f3a278000e0699fceeddb1b450c65d940c5e81c24cf5d39848f395ea27f"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_3/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_3/predictions.csv.gz",
+      "source_sha256": "193c658ddd3f6815e67dd1ae26f79e0c1ead89995c566223bcce4265a25db9b0",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_3/predictions.csv.gz",
+      "destination_sha256": "193c658ddd3f6815e67dd1ae26f79e0c1ead89995c566223bcce4265a25db9b0"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_4/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_4/metrics.json",
+      "source_sha256": "5cfc848a6023c3d425c996365fc9c3745300ba79d1cbf439b6b6738e82a88e7a",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_4/metrics.json",
+      "destination_sha256": "5cfc848a6023c3d425c996365fc9c3745300ba79d1cbf439b6b6738e82a88e7a"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_4/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5910/fold_4/predictions.csv.gz",
+      "source_sha256": "d13916cf9028c1a3c266d13784a171db7eb52ba2bf03c12dfc17a4abf5ab94b5",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5910/fold_4/predictions.csv.gz",
+      "destination_sha256": "d13916cf9028c1a3c266d13784a171db7eb52ba2bf03c12dfc17a4abf5ab94b5"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_0/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_0/metrics.json",
+      "source_sha256": "4d4d06a2ccf9a4a2142ce4ae657d7c1160c2ca614f9e110bee8a9f4e246899e6",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_0/metrics.json",
+      "destination_sha256": "4d4d06a2ccf9a4a2142ce4ae657d7c1160c2ca614f9e110bee8a9f4e246899e6"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_0/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_0/predictions.csv.gz",
+      "source_sha256": "611e498b733c0074d1bf4020d62feb2bf22d3f8e30c0ace799afeb8e77522f5d",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_0/predictions.csv.gz",
+      "destination_sha256": "611e498b733c0074d1bf4020d62feb2bf22d3f8e30c0ace799afeb8e77522f5d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_1/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_1/metrics.json",
+      "source_sha256": "8f3e8e5f13771c77726cc2259514c5338d5c3623a8a3cbc69fc829d27d4142d8",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_1/metrics.json",
+      "destination_sha256": "8f3e8e5f13771c77726cc2259514c5338d5c3623a8a3cbc69fc829d27d4142d8"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_1/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_1/predictions.csv.gz",
+      "source_sha256": "c250f67abc8bc22fef871a2b3a0cf865a058c0b9a23b1d29461fa1444deb3599",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_1/predictions.csv.gz",
+      "destination_sha256": "c250f67abc8bc22fef871a2b3a0cf865a058c0b9a23b1d29461fa1444deb3599"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_2/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_2/metrics.json",
+      "source_sha256": "0557c42ab7cb42c32bc57a9ad984d717bd68dd04522a9daba121b237c75c604d",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_2/metrics.json",
+      "destination_sha256": "0557c42ab7cb42c32bc57a9ad984d717bd68dd04522a9daba121b237c75c604d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_2/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_2/predictions.csv.gz",
+      "source_sha256": "4086c291640be22f7115d3f934497cad79e69e13fbd3caa0661aae0f5cb6af76",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_2/predictions.csv.gz",
+      "destination_sha256": "4086c291640be22f7115d3f934497cad79e69e13fbd3caa0661aae0f5cb6af76"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_3/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_3/metrics.json",
+      "source_sha256": "6287684d1b3f766ab13f2e2cf2bd06c48bd70a268bc0e5618262f044dab61134",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_3/metrics.json",
+      "destination_sha256": "6287684d1b3f766ab13f2e2cf2bd06c48bd70a268bc0e5618262f044dab61134"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_3/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_3/predictions.csv.gz",
+      "source_sha256": "10beab7c0015374b00e8b3fcd00300e8e088c00598e4dc64b18d04e19c0e51e7",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_3/predictions.csv.gz",
+      "destination_sha256": "10beab7c0015374b00e8b3fcd00300e8e088c00598e4dc64b18d04e19c0e51e7"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_4/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_4/metrics.json",
+      "source_sha256": "da8919beec418303646f6a49539868739bec5a32ebbceb4a65c5ba135959dd42",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_4/metrics.json",
+      "destination_sha256": "da8919beec418303646f6a49539868739bec5a32ebbceb4a65c5ba135959dd42"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_4/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5911/fold_4/predictions.csv.gz",
+      "source_sha256": "83475c657ed203f18e0b687cde59cf3cc68e6f9e0dec151219b8ec13e45ce46b",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5911/fold_4/predictions.csv.gz",
+      "destination_sha256": "83475c657ed203f18e0b687cde59cf3cc68e6f9e0dec151219b8ec13e45ce46b"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_0/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_0/metrics.json",
+      "source_sha256": "d5851725597c8f036d3fe73421dbea6c810eb1dc2e0c77b9320c08a214d5b166",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_0/metrics.json",
+      "destination_sha256": "d5851725597c8f036d3fe73421dbea6c810eb1dc2e0c77b9320c08a214d5b166"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_0/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_0/predictions.csv.gz",
+      "source_sha256": "40879f7d10a6fe4199b655a704b2b3069d557a41a35b08bef634d1a779c8c6b2",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_0/predictions.csv.gz",
+      "destination_sha256": "40879f7d10a6fe4199b655a704b2b3069d557a41a35b08bef634d1a779c8c6b2"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_1/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_1/metrics.json",
+      "source_sha256": "c9c5e91d088d24e5acdf353ce6c4f012085eb0704a46e8bb626c319dcc20f903",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_1/metrics.json",
+      "destination_sha256": "c9c5e91d088d24e5acdf353ce6c4f012085eb0704a46e8bb626c319dcc20f903"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_1/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_1/predictions.csv.gz",
+      "source_sha256": "2116c9a2adec815dbe16fb07f769507f777f2c068cc4708e678da6bb8f5f5461",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_1/predictions.csv.gz",
+      "destination_sha256": "2116c9a2adec815dbe16fb07f769507f777f2c068cc4708e678da6bb8f5f5461"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_2/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_2/metrics.json",
+      "source_sha256": "52e6c6d0bfe24390ad10ae1ec798e0cdf93db5d20ac34722345b780e441feed6",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_2/metrics.json",
+      "destination_sha256": "52e6c6d0bfe24390ad10ae1ec798e0cdf93db5d20ac34722345b780e441feed6"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_2/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_2/predictions.csv.gz",
+      "source_sha256": "86711ddee2e1a51785920cc5b81cec482c7fe0fc23ff765f442e14ac14f8f6a6",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_2/predictions.csv.gz",
+      "destination_sha256": "86711ddee2e1a51785920cc5b81cec482c7fe0fc23ff765f442e14ac14f8f6a6"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_3/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_3/metrics.json",
+      "source_sha256": "6b1b0769c6d797c29d992f2127a8954461e814c2df22388119bf11d6ff930b69",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_3/metrics.json",
+      "destination_sha256": "6b1b0769c6d797c29d992f2127a8954461e814c2df22388119bf11d6ff930b69"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_3/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_3/predictions.csv.gz",
+      "source_sha256": "7336cd6226ca63560e362447e88dd5debea6982728aa5d6ff2faa48d53b4a880",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_3/predictions.csv.gz",
+      "destination_sha256": "7336cd6226ca63560e362447e88dd5debea6982728aa5d6ff2faa48d53b4a880"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_4/metrics.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_4/metrics.json",
+      "source_sha256": "2cc95a3bd0882fd9c1a15852253855550758454979fc60dc797e85097c2122f9",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_4/metrics.json",
+      "destination_sha256": "2cc95a3bd0882fd9c1a15852253855550758454979fc60dc797e85097c2122f9"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_4/predictions.csv.gz",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/seed_5912/fold_4/predictions.csv.gz",
+      "source_sha256": "fdb6f9573b1f4822caceb837e04264641cb48274d0dbbb703551638576ccc2c3",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/seed_5912/fold_4/predictions.csv.gz",
+      "destination_sha256": "fdb6f9573b1f4822caceb837e04264641cb48274d0dbbb703551638576ccc2c3"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/summary.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/summary.json",
+      "source_sha256": "da22580f60a8a417877f2fa136d6814fbdf81cb91d333be08a164adfe5b464b4",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/summary.json",
+      "destination_sha256": "da22580f60a8a417877f2fa136d6814fbdf81cb91d333be08a164adfe5b464b4"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/verification.json",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/verification.json",
+      "source_sha256": "f190207c89367c40ed3152b644356d43634ced26756b05782ebee7f4424e29de",
+      "editable_for_relocation": false,
+      "kind": "run_artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/runs/official-fivefold/verification.json",
+      "destination_sha256": "f190207c89367c40ed3152b644356d43634ced26756b05782ebee7f4424e29de"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/sources/leaderboard_snapshot.json",
+      "target": "final_project/matbench_expt_is_metal/sources/rf_magpie/leaderboard_snapshot.json",
+      "source_sha256": "49ab72e7c8b3541966dd566d72a402350d498f6a67e1acbb9e88a595f4b25a45",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/sources/leaderboard_snapshot.json",
+      "destination_sha256": "49ab72e7c8b3541966dd566d72a402350d498f6a67e1acbb9e88a595f4b25a45"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/sources/references.json",
+      "target": "final_project/matbench_expt_is_metal/sources/rf_magpie/references.json",
+      "source_sha256": "1fa86849e76cc215132728640c946e02f7a8235b3e845233f5fab3641788e8fb",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/sources/references.json",
+      "destination_sha256": "1fa86849e76cc215132728640c946e02f7a8235b3e845233f5fab3641788e8fb"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/test_run.py",
+      "target": "final_project/matbench_expt_is_metal/src/rf_magpie/test_run.py",
+      "source_sha256": "866ec2f10eae4c58a8302e600251cc8a60c44f024a0a0f3ca8452456ed83f505",
+      "editable_for_relocation": true,
+      "kind": "source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/test_run.py",
+      "destination_sha256": "866ec2f10eae4c58a8302e600251cc8a60c44f024a0a0f3ca8452456ed83f505"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/test_run.py",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/test_run.py",
+      "source_sha256": "866ec2f10eae4c58a8302e600251cc8a60c44f024a0a0f3ca8452456ed83f505",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/test_run.py",
+      "destination_sha256": "866ec2f10eae4c58a8302e600251cc8a60c44f024a0a0f3ca8452456ed83f505"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/uv.lock",
+      "target": "final_project/matbench_expt_is_metal/uv.lock",
+      "source_sha256": "a8156c14d47c2502f558c76c4b77d601a75cb9c0fe42eeca4d4972544ad06628",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/uv.lock",
+      "destination_sha256": "a8156c14d47c2502f558c76c4b77d601a75cb9c0fe42eeca4d4972544ad06628"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/uv.lock",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/uv.lock",
+      "source_sha256": "a8156c14d47c2502f558c76c4b77d601a75cb9c0fe42eeca4d4972544ad06628",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/uv.lock",
+      "destination_sha256": "a8156c14d47c2502f558c76c4b77d601a75cb9c0fe42eeca4d4972544ad06628"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/verify.py",
+      "target": "final_project/matbench_expt_is_metal/src/rf_magpie/verify.py",
+      "source_sha256": "ed4918601313b294b797507860668cf6f47e18ede8a2d713fedf5884f4574b01",
+      "editable_for_relocation": true,
+      "kind": "source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/verify.py",
+      "destination_sha256": "9a437a7d40f3d169bd2e2f2605b08b301a7e95b963dbeb9e2d5e4d177fc0abc4"
+    },
+    {
+      "source": "downloads/worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/verify.py",
+      "target": "final_project/matbench_expt_is_metal/runs/rf_magpie/official-fivefold/provenance/verify.py",
+      "source_sha256": "ed4918601313b294b797507860668cf6f47e18ede8a2d713fedf5884f4574b01",
+      "editable_for_relocation": false,
+      "kind": "original_source",
+      "archived_source": "final_project/.worktrees/matbench_expt_is_metal/analyses/matbench_expt_is_metal/reproduction/rf_magpie/verify.py",
+      "destination_sha256": "ed4918601313b294b797507860668cf6f47e18ede8a2d713fedf5884f4574b01"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/01_elements.png",
+      "target": "final_project/matbench_mp_gap/analyses/figures/01_elements.png",
+      "source_sha256": "5587d1eda1db11c252113c32f9e571def1ee5d447d967cf48d423521a6089478",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/01_elements.png",
+      "destination_sha256": "5587d1eda1db11c252113c32f9e571def1ee5d447d967cf48d423521a6089478"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/02_periodic_table.png",
+      "target": "final_project/matbench_mp_gap/analyses/figures/02_periodic_table.png",
+      "source_sha256": "e589892b081a934819155580743db04caedce757e4c6a079b5d89d547062af1b",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/02_periodic_table.png",
+      "destination_sha256": "e589892b081a934819155580743db04caedce757e4c6a079b5d89d547062af1b"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/03_groups.png",
+      "target": "final_project/matbench_mp_gap/analyses/figures/03_groups.png",
+      "source_sha256": "d24a8d61be50e5f74f4c29019223e4e1df7271b53db15f9c34ffd5a36f16aa93",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/03_groups.png",
+      "destination_sha256": "d24a8d61be50e5f74f4c29019223e4e1df7271b53db15f9c34ffd5a36f16aa93"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/04_periods_blocks.png",
+      "target": "final_project/matbench_mp_gap/analyses/figures/04_periods_blocks.png",
+      "source_sha256": "03ad1a36100be4cc2cd6a3aa24e1f6eda8512290663e484d94e869e75263da7e",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/04_periods_blocks.png",
+      "destination_sha256": "03ad1a36100be4cc2cd6a3aa24e1f6eda8512290663e484d94e869e75263da7e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/05_target_distribution.png",
+      "target": "final_project/matbench_mp_gap/analyses/figures/05_target_distribution.png",
+      "source_sha256": "27513eb79966490eb0925a2013c59c98e22ac8b47ec3ac0223e0ed882638d171",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/05_target_distribution.png",
+      "destination_sha256": "27513eb79966490eb0925a2013c59c98e22ac8b47ec3ac0223e0ed882638d171"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/06_population_comparison.png",
+      "target": "final_project/matbench_mp_gap/analyses/figures/06_population_comparison.png",
+      "source_sha256": "d85c09aef3c50e2fe15c8d3d7167e028b5ca1f6bfa35067eb951fe41528302d5",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/06_population_comparison.png",
+      "destination_sha256": "d85c09aef3c50e2fe15c8d3d7167e028b5ca1f6bfa35067eb951fe41528302d5"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/analysis.ipynb",
+      "target": "final_project/matbench_mp_gap/analyses/analysis.ipynb",
+      "source_sha256": "9e4463a6acc44f5b8f8b604c7f916587690d7b1ea019543578de212e3ffaf7f5",
+      "editable_for_relocation": true,
+      "kind": "notebook",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/analysis.ipynb",
+      "destination_sha256": "dc647f15c51666b802776e793612b7158282843ff50f98eb648d32afae9ecaac"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/analysis.ipynb",
+      "target": "final_project/matbench_mp_gap/runs/eda/provenance/analysis.ipynb",
+      "source_sha256": "9e4463a6acc44f5b8f8b604c7f916587690d7b1ea019543578de212e3ffaf7f5",
+      "editable_for_relocation": false,
+      "kind": "original_notebook",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/analysis.ipynb",
+      "destination_sha256": "9e4463a6acc44f5b8f8b604c7f916587690d7b1ea019543578de212e3ffaf7f5"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/block_statistics.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/block_statistics.csv",
+      "source_sha256": "5c6cd4d776d230dbd71d347368afa053f38309b0a86ef2ebd062f182e350269b",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/block_statistics.csv",
+      "destination_sha256": "5c6cd4d776d230dbd71d347368afa053f38309b0a86ef2ebd062f182e350269b"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/element_mapping.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/element_mapping.csv",
+      "source_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/element_mapping.csv",
+      "destination_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/element_statistics.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/element_statistics.csv",
+      "source_sha256": "61fc0558092dfaec683e10a97c80d2d2cad5424a480674bd98cb04efbb5edbcc",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/element_statistics.csv",
+      "destination_sha256": "61fc0558092dfaec683e10a97c80d2d2cad5424a480674bd98cb04efbb5edbcc"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/group_statistics.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/group_statistics.csv",
+      "source_sha256": "212dcac7344f08548ea9b564a8d0d8442b2935f11aa4da6217b47cfeceb03fb7",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/group_statistics.csv",
+      "destination_sha256": "212dcac7344f08548ea9b564a8d0d8442b2935f11aa4da6217b47cfeceb03fb7"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/n_elements_counts.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/n_elements_counts.csv",
+      "source_sha256": "8971087970ae959af5513a97d2a472fa8e11f11e812941a46a693ad89c514657",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/n_elements_counts.csv",
+      "destination_sha256": "8971087970ae959af5513a97d2a472fa8e11f11e812941a46a693ad89c514657"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/n_elements_percentages.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/n_elements_percentages.csv",
+      "source_sha256": "757ec3ee503b4a7a4b5af86559b71be68a8e4d761ead99e6d902d64196a6ef76",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/n_elements_percentages.csv",
+      "destination_sha256": "757ec3ee503b4a7a4b5af86559b71be68a8e4d761ead99e6d902d64196a6ef76"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/period_statistics.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/period_statistics.csv",
+      "source_sha256": "d4059b4449ed5f4895b85f680aa1e9ef9e4407f18395be07f53a06b0f5cad792",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/period_statistics.csv",
+      "destination_sha256": "d4059b4449ed5f4895b85f680aa1e9ef9e4407f18395be07f53a06b0f5cad792"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/population_summary.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/population_summary.csv",
+      "source_sha256": "de9ca497226a85329a2d85c1c86b74da1c185e3fdb404db88d5eb187220686c2",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/population_summary.csv",
+      "destination_sha256": "de9ca497226a85329a2d85c1c86b74da1c185e3fdb404db88d5eb187220686c2"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/quality_checks.json",
+      "target": "final_project/matbench_mp_gap/runs/eda/quality_checks.json",
+      "source_sha256": "d4e10e6609ba8cd9ce3bb4ba8589d2df651afde351d9fd93020f9d60ab7b6fef",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/quality_checks.json",
+      "destination_sha256": "d4e10e6609ba8cd9ce3bb4ba8589d2df651afde351d9fd93020f9d60ab7b6fef"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/repeated_compositions.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/repeated_compositions.csv",
+      "source_sha256": "1ef31559577090c846661e7363cb801b319cfa5a7ee2279b01e3d9829f8169c3",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/repeated_compositions.csv",
+      "destination_sha256": "1ef31559577090c846661e7363cb801b319cfa5a7ee2279b01e3d9829f8169c3"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/samples.csv",
+      "target": "final_project/matbench_mp_gap/analyses/tables/samples.csv",
+      "source_sha256": "f458389442885b2147c8de70d8966505ac18f36c1ac87e16efb3b34d0a7f4273",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/samples.csv",
+      "destination_sha256": "f458389442885b2147c8de70d8966505ac18f36c1ac87e16efb3b34d0a7f4273"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/summary.md",
+      "target": "final_project/matbench_mp_gap/reports/eda_summary.md",
+      "source_sha256": "bd2be3f88f1d6712eff67176f354699a8b5bf21c3debf1cca504105b6a31edd3",
+      "editable_for_relocation": true,
+      "kind": "report",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/summary.md",
+      "destination_sha256": "4516a9d00135152198b11a55c627f4fd5f05ae683984419ff819a1ebab000bc8"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_gap/analyses/matbench_mp_gap/summary.md",
+      "target": "final_project/matbench_mp_gap/runs/eda/provenance/summary.md",
+      "source_sha256": "bd2be3f88f1d6712eff67176f354699a8b5bf21c3debf1cca504105b6a31edd3",
+      "editable_for_relocation": false,
+      "kind": "original_report",
+      "archived_source": "final_project/.worktrees/matbench_mp_gap/analyses/matbench_mp_gap/summary.md",
+      "destination_sha256": "bd2be3f88f1d6712eff67176f354699a8b5bf21c3debf1cca504105b6a31edd3"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/01_elements.png",
+      "target": "final_project/matbench_mp_is_metal/analyses/figures/01_elements.png",
+      "source_sha256": "ce529f2e8ae865d334c5cb5b587119d38379a8cc962d1aa0950c62145eba6b02",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/01_elements.png",
+      "destination_sha256": "ce529f2e8ae865d334c5cb5b587119d38379a8cc962d1aa0950c62145eba6b02"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/02_periodic_table.png",
+      "target": "final_project/matbench_mp_is_metal/analyses/figures/02_periodic_table.png",
+      "source_sha256": "070e8c5c4cf0108d3283bb84cda79d31664879a0d05c380ae391c38b192c02c6",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/02_periodic_table.png",
+      "destination_sha256": "070e8c5c4cf0108d3283bb84cda79d31664879a0d05c380ae391c38b192c02c6"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/03_groups.png",
+      "target": "final_project/matbench_mp_is_metal/analyses/figures/03_groups.png",
+      "source_sha256": "d24a8d61be50e5f74f4c29019223e4e1df7271b53db15f9c34ffd5a36f16aa93",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/03_groups.png",
+      "destination_sha256": "d24a8d61be50e5f74f4c29019223e4e1df7271b53db15f9c34ffd5a36f16aa93"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/04_periods_blocks.png",
+      "target": "final_project/matbench_mp_is_metal/analyses/figures/04_periods_blocks.png",
+      "source_sha256": "03ad1a36100be4cc2cd6a3aa24e1f6eda8512290663e484d94e869e75263da7e",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/04_periods_blocks.png",
+      "destination_sha256": "03ad1a36100be4cc2cd6a3aa24e1f6eda8512290663e484d94e869e75263da7e"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/05_target_distribution.png",
+      "target": "final_project/matbench_mp_is_metal/analyses/figures/05_target_distribution.png",
+      "source_sha256": "9b7fd7d93167336dc1ba47a200899f78e56f2fa0730823b24c8de357939f7fb0",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/05_target_distribution.png",
+      "destination_sha256": "9b7fd7d93167336dc1ba47a200899f78e56f2fa0730823b24c8de357939f7fb0"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/06_population_comparison.png",
+      "target": "final_project/matbench_mp_is_metal/analyses/figures/06_population_comparison.png",
+      "source_sha256": "f35e98a6e0eb8f3de9ea8961e4c6a65fc015e27000da7e8aad9e777a736abf62",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/06_population_comparison.png",
+      "destination_sha256": "f35e98a6e0eb8f3de9ea8961e4c6a65fc015e27000da7e8aad9e777a736abf62"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/analysis.ipynb",
+      "target": "final_project/matbench_mp_is_metal/analyses/analysis.ipynb",
+      "source_sha256": "5e21c21be41e15eec4e4abdf1706183fa54d233d501b3abbf2304e4fd23e45eb",
+      "editable_for_relocation": true,
+      "kind": "notebook",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/analysis.ipynb",
+      "destination_sha256": "fca3996c441b950a55eb0b274fe74b61d76cdcddc816e02e44b175a87d8cc1c7"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/analysis.ipynb",
+      "target": "final_project/matbench_mp_is_metal/runs/eda/provenance/analysis.ipynb",
+      "source_sha256": "5e21c21be41e15eec4e4abdf1706183fa54d233d501b3abbf2304e4fd23e45eb",
+      "editable_for_relocation": false,
+      "kind": "original_notebook",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/analysis.ipynb",
+      "destination_sha256": "5e21c21be41e15eec4e4abdf1706183fa54d233d501b3abbf2304e4fd23e45eb"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/block_statistics.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/block_statistics.csv",
+      "source_sha256": "cf2a753fca4f3a08117cba76e1fe9e9263caad3c4a1c682f217f917bf42c89cd",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/block_statistics.csv",
+      "destination_sha256": "cf2a753fca4f3a08117cba76e1fe9e9263caad3c4a1c682f217f917bf42c89cd"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/element_mapping.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/element_mapping.csv",
+      "source_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/element_mapping.csv",
+      "destination_sha256": "11b536db50668d3792cb804d519805af3b9c0a56269a84d3977b971571ff441d"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/element_statistics.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/element_statistics.csv",
+      "source_sha256": "614c7ac0b81aed15643b1d875a3eee9a2853af1de543b08b2a44e31955b854d8",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/element_statistics.csv",
+      "destination_sha256": "614c7ac0b81aed15643b1d875a3eee9a2853af1de543b08b2a44e31955b854d8"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/group_statistics.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/group_statistics.csv",
+      "source_sha256": "0e4190f0bf4a6acc22a4c57631748e724f57eda0297aee51fd2a845eefe6280c",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/group_statistics.csv",
+      "destination_sha256": "0e4190f0bf4a6acc22a4c57631748e724f57eda0297aee51fd2a845eefe6280c"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/n_elements_counts.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/n_elements_counts.csv",
+      "source_sha256": "5e0549c25db13d600caebf032066e0caa6658918335f6f45616c6ab5e56ae4f1",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/n_elements_counts.csv",
+      "destination_sha256": "5e0549c25db13d600caebf032066e0caa6658918335f6f45616c6ab5e56ae4f1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/n_elements_percentages.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/n_elements_percentages.csv",
+      "source_sha256": "730506b7b4daf774914c0d7f47e7bf61d4534869d8742c3bff7da2b1b5399de6",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/n_elements_percentages.csv",
+      "destination_sha256": "730506b7b4daf774914c0d7f47e7bf61d4534869d8742c3bff7da2b1b5399de6"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/period_statistics.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/period_statistics.csv",
+      "source_sha256": "7ee254a01a3872d985e4fc0f8bf7cc046f89c88383826fc1809bde4d592a52d0",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/period_statistics.csv",
+      "destination_sha256": "7ee254a01a3872d985e4fc0f8bf7cc046f89c88383826fc1809bde4d592a52d0"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/population_summary.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/population_summary.csv",
+      "source_sha256": "93116ad80ca1353e520279539b820895c5c08acc60004aca6b628a06ab57cc02",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/population_summary.csv",
+      "destination_sha256": "93116ad80ca1353e520279539b820895c5c08acc60004aca6b628a06ab57cc02"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/quality_checks.json",
+      "target": "final_project/matbench_mp_is_metal/runs/eda/quality_checks.json",
+      "source_sha256": "8e521fd7348c0ad21355a4b9d740d6e8f199b9e7510704c6576f2b13d1033f39",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/quality_checks.json",
+      "destination_sha256": "8e521fd7348c0ad21355a4b9d740d6e8f199b9e7510704c6576f2b13d1033f39"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/repeated_compositions.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/repeated_compositions.csv",
+      "source_sha256": "a62fe5dc4e43d9b85b6d604b7d9593fc99f9178c5d964bfec36cb17543d3b6c1",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/repeated_compositions.csv",
+      "destination_sha256": "a62fe5dc4e43d9b85b6d604b7d9593fc99f9178c5d964bfec36cb17543d3b6c1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/samples.csv",
+      "target": "final_project/matbench_mp_is_metal/analyses/tables/samples.csv",
+      "source_sha256": "b949c023332ee984453f623a8cb1845bef2af800a31c56f7a05fceac17247449",
+      "editable_for_relocation": false,
+      "kind": "artifact",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/samples.csv",
+      "destination_sha256": "b949c023332ee984453f623a8cb1845bef2af800a31c56f7a05fceac17247449"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/summary.md",
+      "target": "final_project/matbench_mp_is_metal/reports/eda_summary.md",
+      "source_sha256": "a9d7fb6e65a776952c3a9ec874d551c2230e58bf39958e83697672ce0d42761f",
+      "editable_for_relocation": true,
+      "kind": "report",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/summary.md",
+      "destination_sha256": "80cb1f29542451b596264777c60fd9d167b32864b0a0868681ead7a957d21ce1"
+    },
+    {
+      "source": "downloads/worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/summary.md",
+      "target": "final_project/matbench_mp_is_metal/runs/eda/provenance/summary.md",
+      "source_sha256": "a9d7fb6e65a776952c3a9ec874d551c2230e58bf39958e83697672ce0d42761f",
+      "editable_for_relocation": false,
+      "kind": "original_report",
+      "archived_source": "final_project/.worktrees/matbench_mp_is_metal/analyses/matbench_mp_is_metal/summary.md",
+      "destination_sha256": "a9d7fb6e65a776952c3a9ec874d551c2230e58bf39958e83697672ce0d42761f"
+    }
+  ],
+  "archive_root": "final_project/.worktrees",
+  "worktree_moves": [
+    {
+      "from": "downloads/worktrees/matbench_expt_gap",
+      "to": "final_project/.worktrees/matbench_expt_gap",
+      "branch": "analysis/matbench_expt_gap",
+      "head": "892c9a99fdb3aca35d47a445306bc178f4f03c72"
+    },
+    {
+      "from": "downloads/worktrees/matbench_expt_is_metal",
+      "to": "final_project/.worktrees/matbench_expt_is_metal",
+      "branch": "analysis/matbench_expt_is_metal",
+      "head": "8c0d235b221b4c52f5ac66a1d4a717f2594bd4d3"
+    },
+    {
+      "from": "downloads/worktrees/matbench_mp_gap",
+      "to": "final_project/.worktrees/matbench_mp_gap",
+      "branch": "analysis/matbench_mp_gap",
+      "head": "f251d2d64d0d03c6a875ca4c820b26e4e9cff7a7"
+    },
+    {
+      "from": "downloads/worktrees/matbench_mp_is_metal",
+      "to": "final_project/.worktrees/matbench_mp_is_metal",
+      "branch": "analysis/matbench_mp_is_metal",
+      "head": "36e90387612ac3d6fbdf6d6dee78011f5fb77a77"
+    }
+  ],
+  "validation": {
+    "copied_files": 143,
+    "immutable_files_sha256_verified": 128,
+    "original_source_files_sha256_verified": 143,
+    "notebook_code_cells_compile": 20,
+    "notebook_outputs_preserved": true,
+    "notebook_output_paths_verified": true,
+    "active_markdown_links_verified": true,
+    "original_course_rules_unchanged": true,
+    "rf_unit_checks_passed": 3,
+    "rf_official_prediction_sets_independently_verified": 15,
+    "official_training_rerun": false,
+    "worktree_branches_preserved": true,
+    "original_worktree_heads_unchanged": true,
+    "old_empty_worktree_root_removed": true
+  }
+}

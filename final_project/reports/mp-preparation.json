@@ -1,0 +1,262 @@
+{
+  "started_utc": "2026-11-23T02:07:34.876200+00:00",
+  "rows_per_task": 106113,
+  "feature_count": 138,
+  "feature_names": [
+    "MagpieData minimum Number",
+    "MagpieData maximum Number",
+    "MagpieData range Number",
+    "MagpieData mean Number",
+    "MagpieData avg_dev Number",
+    "MagpieData mode Number",
+    "MagpieData minimum MendeleevNumber",
+    "MagpieData maximum MendeleevNumber",
+    "MagpieData range MendeleevNumber",
+    "MagpieData mean MendeleevNumber",
+    "MagpieData avg_dev MendeleevNumber",
+    "MagpieData mode MendeleevNumber",
+    "MagpieData minimum AtomicWeight",
+    "MagpieData maximum AtomicWeight",
+    "MagpieData range AtomicWeight",
+    "MagpieData mean AtomicWeight",
+    "MagpieData avg_dev AtomicWeight",
+    "MagpieData mode AtomicWeight",
+    "MagpieData minimum MeltingT",
+    "MagpieData maximum MeltingT",
+    "MagpieData range MeltingT",
+    "MagpieData mean MeltingT",
+    "MagpieData avg_dev MeltingT",
+    "MagpieData mode MeltingT",
+    "MagpieData minimum Column",
+    "MagpieData maximum Column",
+    "MagpieData range Column",
+    "MagpieData mean Column",
+    "MagpieData avg_dev Column",
+    "MagpieData mode Column",
+    "MagpieData minimum Row",
+    "MagpieData maximum Row",
+    "MagpieData range Row",
+    "MagpieData mean Row",
+    "MagpieData avg_dev Row",
+    "MagpieData mode Row",
+    "MagpieData minimum CovalentRadius",
+    "MagpieData maximum CovalentRadius",
+    "MagpieData range CovalentRadius",
+    "MagpieData mean CovalentRadius",
+    "MagpieData avg_dev CovalentRadius",
+    "MagpieData mode CovalentRadius",
+    "MagpieData minimum Electronegativity",
+    "MagpieData maximum Electronegativity",
+    "MagpieData range Electronegativity",
+    "MagpieData mean Electronegativity",
+    "MagpieData avg_dev Electronegativity",
+    "MagpieData mode Electronegativity",
+    "MagpieData minimum NsValence",
+    "MagpieData maximum NsValence",
+    "MagpieData range NsValence",
+    "MagpieData mean NsValence",
+    "MagpieData avg_dev NsValence",
+    "MagpieData mode NsValence",
+    "MagpieData minimum NpValence",
+    "MagpieData maximum NpValence",
+    "MagpieData range NpValence",
+    "MagpieData mean NpValence",
+    "MagpieData avg_dev NpValence",
+    "MagpieData mode NpValence",
+    "MagpieData minimum NdValence",
+    "MagpieData maximum NdValence",
+    "MagpieData range NdValence",
+    "MagpieData mean NdValence",
+    "MagpieData avg_dev NdValence",
+    "MagpieData mode NdValence",
+    "MagpieData minimum NfValence",
+    "MagpieData maximum NfValence",
+    "MagpieData range NfValence",
+    "MagpieData mean NfValence",
+    "MagpieData avg_dev NfValence",
+    "MagpieData mode NfValence",
+    "MagpieData minimum NValence",
+    "MagpieData maximum NValence",
+    "MagpieData range NValence",
+    "MagpieData mean NValence",
+    "MagpieData avg_dev NValence",
+    "MagpieData mode NValence",
+    "MagpieData minimum NsUnfilled",
+    "MagpieData maximum NsUnfilled",
+    "MagpieData range NsUnfilled",
+    "MagpieData mean NsUnfilled",
+    "MagpieData avg_dev NsUnfilled",
+    "MagpieData mode NsUnfilled",
+    "MagpieData minimum NpUnfilled",
+    "MagpieData maximum NpUnfilled",
+    "MagpieData range NpUnfilled",
+    "MagpieData mean NpUnfilled",
+    "MagpieData avg_dev NpUnfilled",
+    "MagpieData mode NpUnfilled",
+    "MagpieData minimum NdUnfilled",
+    "MagpieData maximum NdUnfilled",
+    "MagpieData range NdUnfilled",
+    "MagpieData mean NdUnfilled",
+    "MagpieData avg_dev NdUnfilled",
+    "MagpieData mode NdUnfilled",
+    "MagpieData minimum NfUnfilled",
+    "MagpieData maximum NfUnfilled",
+    "MagpieData range NfUnfilled",
+    "MagpieData mean NfUnfilled",
+    "MagpieData avg_dev NfUnfilled",
+    "MagpieData mode NfUnfilled",
+    "MagpieData minimum NUnfilled",
+    "MagpieData maximum NUnfilled",
+    "MagpieData range NUnfilled",
+    "MagpieData mean NUnfilled",
+    "MagpieData avg_dev NUnfilled",
+    "MagpieData mode NUnfilled",
+    "MagpieData minimum GSvolume_pa",
+    "MagpieData maximum GSvolume_pa",
+    "MagpieData range GSvolume_pa",
+    "MagpieData mean GSvolume_pa",
+    "MagpieData avg_dev GSvolume_pa",
+    "MagpieData mode GSvolume_pa",
+    "MagpieData minimum GSbandgap",
+    "MagpieData maximum GSbandgap",
+    "MagpieData range GSbandgap",
+    "MagpieData mean GSbandgap",
+    "MagpieData avg_dev GSbandgap",
+    "MagpieData mode GSbandgap",
+    "MagpieData minimum GSmagmom",
+    "MagpieData maximum GSmagmom",
+    "MagpieData range GSmagmom",
+    "MagpieData mean GSmagmom",
+    "MagpieData avg_dev GSmagmom",
+    "MagpieData mode GSmagmom",
+    "MagpieData minimum SpaceGroupNumber",
+    "MagpieData maximum SpaceGroupNumber",
+    "MagpieData range SpaceGroupNumber",
+    "MagpieData mean SpaceGroupNumber",
+    "MagpieData avg_dev SpaceGroupNumber",
+    "MagpieData mode SpaceGroupNumber",
+    "volume_per_atom_A3",
+    "density_g_cm3",
+    "site_count",
+    "middle_to_shortest_edge",
+    "longest_to_shortest_edge",
+    "max_abs_interedge_cosine"
+  ],
+  "matminer_preset": "ElementProperty.from_preset('magpie', impute_nan=True), fixed elemental tables",
+  "geometry": "Reported lattice volume, lengths, angles, occupancies and number of sites; density uses pymatgen elemental masses. Shape ratios and site count depend on the supplied unit cell.",
+  "element_property_cache": {
+    "hits": 15279,
+    "misses": 90834,
+    "maxsize": 16384,
+    "currsize": 16384
+  },
+  "structure_pairs_exactly_equal": 106113,
+  "finite_feature_matrix": true,
+  "structure_comparison": "Decoded complete structure dictionaries including sites, species, coordinates, lattice and site properties compared by equality before sharing feature rows.",
+  "target_agreement": {
+    "metal_vs_zero_gap_mismatches": 0,
+    "mismatched_zero_based_rows": [],
+    "official_gap_zero_rows": 46151,
+    "official_metal_true_rows": 46151
+  },
+  "sources": {
+    "matbench_mp_gap": {
+      "filename": "matbench_mp_gap.json.gz",
+      "sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+      "columns": [
+        "structure",
+        "gap pbe"
+      ],
+      "url": "https://ml.materialsproject.org/projects/matbench_mp_gap.json.gz",
+      "verified_zero_based_index": [
+        0,
+        106112
+      ]
+    },
+    "matbench_mp_is_metal": {
+      "filename": "matbench_mp_is_metal.json.gz",
+      "sha256": "9a028ed5750a4c76ca36e9f3c8d48fe0bf3fb21b76ec2289e58ae7048d527919",
+      "columns": [
+        "structure",
+        "is_metal"
+      ],
+      "url": "https://ml.materialsproject.org/projects/matbench_mp_is_metal.json.gz",
+      "verified_zero_based_index": [
+        0,
+        106112
+      ]
+    }
+  },
+  "validation_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d",
+  "package_versions": {
+    "ijson": "3.6.0",
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "numpy": "2.4.6"
+  },
+  "outputs": {
+    "matbench_mp_gap": {
+      "filename": "matbench_mp_gap.npz",
+      "sha256": "06716353c48a4f30a8ebd415ea2dcca005f8cdb61cb2d19cafff08ded1dfbb6e",
+      "folds": {
+        "fold_0": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_1": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_2": {
+          "train": 84890,
+          "test": 21223
+        },
+        "fold_3": {
+          "train": 84891,
+          "test": 21222
+        },
+        "fold_4": {
+          "train": 84891,
+          "test": 21222
+        }
+      },
+      "target_source": "matbench_mp_gap.json.gz",
+      "target_dtype": "float64"
+    },
+    "matbench_mp_is_metal": {
+      "filename": "matbench_mp_is_metal.npz",
+      "sha256": "517cc515a16402fb837fbbcb60a57a532d1ae5c05e1757fbacab77750933e3e2",
+      "folds": {
+        "fold_0": {
+          "train": 84890,
+          "test": 21223,
+          "test_metals": 9230
+        },
+        "fold_1": {
+          "train": 84890,
+          "test": 21223,
+          "test_metals": 9230
+        },
+        "fold_2": {
+          "train": 84890,
+          "test": 21223,
+          "test_metals": 9231
+        },
+        "fold_3": {
+          "train": 84891,
+          "test": 21222,
+          "test_metals": 9230
+        },
+        "fold_4": {
+          "train": 84891,
+          "test": 21222,
+          "test_metals": 9230
+        }
+      },
+      "target_source": "matbench_mp_is_metal.json.gz",
+      "target_dtype": "bool"
+    }
+  },
+  "finished_utc": "2026-11-23T02:28:06.405287+00:00",
+  "elapsed_seconds": 111.06
+}

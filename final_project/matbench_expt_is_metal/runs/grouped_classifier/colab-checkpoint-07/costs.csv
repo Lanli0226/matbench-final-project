@@ -1,0 +1,3 @@
+protocol,model,result_count,reused_outer_count,inner_seconds,new_fit_seconds,new_predict_seconds,reused_fit_seconds,reused_predict_seconds,rss_peak_bytes,vram_peak_bytes
+official,rf_tuned,3,0,893.4404974820025,33.92248141500022,0.5277508650001437,0.0,0.0,241602560,0
+official,tabpfn,15,15,893.6592765430007,0.0,0.0,18.10668310500023,361.4974037930001,3576029184,9381283840

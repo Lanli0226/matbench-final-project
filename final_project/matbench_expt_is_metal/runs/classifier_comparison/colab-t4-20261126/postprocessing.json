@@ -1,0 +1,9 @@
+{
+  "verifier_source_sha256": "9b5b9d1cf0be97c3e0a0f0f76c1aa74646daff3abaccb21424e792e7c92ad8f9",
+  "verifier_snapshot": "provenance/postprocess_verify.py",
+  "local_verification_cell_sha256": "60a34d2bf51641ae504ea543c9c5181cab7a9f445d2c1e30af032e2d8bca206a",
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "runtime_shutdown_utc": "2026-11-26T12:54:52Z",
+  "note": "Training stayed on Colab; local process only rechecks saved predictions and generates reports/figures."
+}

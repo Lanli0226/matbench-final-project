@@ -1,0 +1,7 @@
+{
+  "name": "matbench-issue15-slides",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "open-slide dev", "build": "open-slide build" },
+  "dependencies": { "@open-slide/core": "2.3.1", "react": "19.2.8", "react-dom": "19.2.8" }
+}

@@ -1,0 +1,423 @@
+[
+  {
+    "task": "matbench_expt_gap",
+    "id": "08_transformer",
+    "title": "用實驗化學式預測能隙",
+    "model": "Transformer",
+    "data": "4,604 筆化學式，官方五折，種子 5910、5911、5912。每折保留 10% 內驗證，以 MAE 選模。",
+    "method": "元素、原子分率及其對數，兩層四頭自注意力。AdamW，batch 64，最多 80 epochs，耐心值 10。用 5910 比較學習率 0.001 與 0.0003，選定後再跑另外兩個種子。",
+    "result": "三種子五折平均 MAE 0.4500 ± 0.0082 eV，集成 0.4263 eV。每折選前 10%，共 464 名，命中能隙 > 3 eV 者 265 ± 5.6 筆，低於前輪機率排序的 323 筆。",
+    "runtime": "N/A（RTX 5070 Ti 筆電版，無獨立耗時紀錄）",
+    "ablation": "N/A",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary-expt_gap.json",
+      "runs/neural-predictions/expt_gap-transformer.csv.gz",
+      "runs/neural-results/expt-top10.json",
+      "analyze_round3.py"
+    ],
+    "scores": [
+      [
+        "Transformer",
+        "MAE_eV",
+        0.45,
+        0.0082
+      ]
+    ]
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "10_transformer",
+    "title": "用實驗化學式判斷金屬性",
+    "model": "Transformer",
+    "data": "4,921 筆化學式，官方五折，種子 5910、5911、5912。每折保留分層 10% 內驗證，以 ROC-AUC 選模。",
+    "method": "元素、原子分率及其對數，兩層四頭自注意力。AdamW，batch 64，最多 80 epochs，耐心值 10。用 5910 比較學習率 0.001 與 0.0003，選定後再跑另外兩個種子。",
+    "result": "三種子五折平均 ROC-AUC 0.9540 ± 0.0022，低於前輪樹模型的 0.9726。集成 AUC 0.9624，門檻 0.5 的集成平衡準確率 0.8972。",
+    "runtime": "N/A（RTX 5070 Ti 筆電版，無獨立耗時紀錄）",
+    "ablation": "N/A",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary-expt_is_metal.json",
+      "runs/neural-predictions/expt_is_metal-transformer.csv.gz"
+    ],
+    "scores": [
+      [
+        "Transformer",
+        "ROC_AUC",
+        0.954,
+        0.0022
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "03_transformer",
+    "title": "只用 MP 化學組成預測能隙",
+    "model": "Transformer",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。每折保留 10% 內驗證，以 MAE 選模。",
+    "method": "元素、原子分率及其對數，兩層四頭自注意力。AdamW，batch 64，最多 80 epochs，耐心值 10。用 5910 比較學習率 0.001 與 0.0003，選定後再跑另外兩個種子。",
+    "result": "三種子五折平均 MAE 0.3599 ± 0.0032 eV，集成 0.3428 eV。只看組成無法區分同化學式的晶型。",
+    "runtime": "單折單模型訓練與驗證累計為 RTX 5070 Ti 筆電版 1.2–1.6 小時、RTX 3090 1.2–1.4 小時。",
+    "ablation": "N/A",
+    "entry": "train_mp_gap_fold0.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary.json",
+      "runs/neural-predictions/mp_gap-transformer.csv.gz",
+      "prepare_neural_pilot.py"
+    ],
+    "scores": [
+      [
+        "Transformer",
+        "MAE_eV",
+        0.3599,
+        0.0032
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "04_cgcnn",
+    "title": "以晶體近鄰與距離預測 MP 能隙",
+    "model": "CGCNN",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。每折保留 10% 內驗證，以 MAE 選模。",
+    "method": "8 Å 內每原子最多 12 個鄰居，保留週期影像，三層閘控卷積後取平均。AdamW，batch 64，最多 80 epochs，耐心值 10。用 5910 比較學習率 0.001 與 0.0003，選定後再跑另外兩個種子。",
+    "result": "三種子五折平均 MAE 0.2622 ± 0.0021 eV，集成 0.2405 eV。與組成 Transformer 同折同種子比較，15/15 組均較低。",
+    "runtime": "單折單模型訓練與驗證累計為 RTX 5070 Ti 筆電版 1.3–2.0 小時、RTX 3090 1.3–1.9 小時。",
+    "ablation": "固定邊長的配對消融另見 05_cgcnn_distance_ablation。",
+    "entry": "train_mp_gap_fold0.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary.json",
+      "runs/neural-predictions/mp_gap-cgcnn.csv.gz",
+      "prepare_neural_pilot.py"
+    ],
+    "scores": [
+      [
+        "CGCNN",
+        "MAE_eV",
+        0.2622,
+        0.0021
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "05_cgcnn_distance_ablation",
+    "title": "移除原子間距離後的能隙誤差",
+    "model": "CGCNN",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。",
+    "method": "保留近鄰關係和遮罩，所有有效邊固定為 4 Å。沿用完整模型各折的 0.001 學習率，AdamW，batch 64，上限 80 epochs，耐心值 10。",
+    "result": "常數邊長 MAE 0.3478 ± 0.0055 eV，集成 0.3261 eV。只測過一種常數。",
+    "runtime": "N/A（第 0、2、4 折使用 RTX 3090，第 1、3 折使用 RTX 5070 Ti 筆電版）",
+    "ablation": "相較真實距離的 0.2622 eV，固定邊長使 MAE 平均增加 0.086 eV。15/15 組皆變差，配對差 0.070–0.110 eV。",
+    "entry": "ablate_cgcnn_distance.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary-abl-A.json",
+      "runs/neural-results/test-summary-abl-B.json",
+      "runs/neural-results/test-summary.json",
+      "runs/neural-predictions/mp_gap-constant-distance-cgcnn.csv.gz"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "06_training_schedule",
+    "title": "延長訓練與餘弦學習率排程",
+    "model": "Transformer、CGCNN",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。看過主測試分數後追加。",
+    "method": "沿用主實驗各折學習率。固定學習率自第 80 個 epoch 續跑到 200，耐心值 20。餘弦排程從頭跑 150 epochs，耐心值 30。",
+    "result": "延長訓練與餘弦重訓的 MAE 分別為 CGCNN 0.2422 ± 0.0023、0.2352 ± 0.0011 eV，Transformer 0.3393 ± 0.0020、0.3242 ± 0.0039 eV。",
+    "runtime": "N/A（延長訓練用原機器，餘弦重訓全用 RTX 3090）",
+    "ablation": "延長訓練使 CGCNN 降低 0.020 eV，餘弦重訓再降 0.007 eV，但訓練長度、起點與部分硬體也有變化，無法單獨歸因於排程。",
+    "entry": "train_schedule_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "extend_mp_gap.py",
+      "runs/neural-results/test-summary-ext-A.json",
+      "runs/neural-results/test-summary-ext-B.json",
+      "runs/neural-results/test-summary-cosine.json",
+      "runs/neural-predictions/mp_gap-extended-cgcnn.csv.gz",
+      "runs/neural-predictions/mp_gap-extended-transformer.csv.gz",
+      "runs/neural-predictions/mp_gap-cosine-cgcnn.csv.gz",
+      "runs/neural-predictions/mp_gap-cosine-transformer.csv.gz"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "08_polymorph_ranking",
+    "title": "辨識同一化學組成的不同晶型",
+    "model": "Transformer、CGCNN",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。同一外測折、同一化學式內共 95,982 對，排除 11,207 對真值相同者。",
+    "method": "比較每對能隙大小順序。程式入口負責產生逐筆測試預測，原始神經網路排序彙整程式未隨資料保存。",
+    "result": "84,775 對中，CGCNN 正確率 71.7% ± 0.6%，集成 73.4%。能隙差 > 0.5 eV 的 24,067 對提高至 90.3% ± 0.1%。Transformer 全部預測平手。",
+    "runtime": "N/A",
+    "ablation": "N/A",
+    "entry": "evaluate_mp_gap_test.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/polymorph-ranking.json",
+      "runs/neural-predictions/mp_gap-cgcnn.csv.gz",
+      "runs/neural-predictions/mp_gap-transformer.csv.gz"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "09_neural_pilot",
+    "title": "小樣本試跑與中斷接續",
+    "model": "Transformer、CGCNN",
+    "data": "官方第 0 折的 1,843 筆訓練與 205 筆內驗證，種子 5910。",
+    "method": "AdamW，batch 32，學習率 0.001。兩模型各跑 3 epochs，在第 20 步中斷後繼續到 174 步，與連續訓練比對。",
+    "result": "Transformer、CGCNN 末輪內驗證 MAE 各 0.7739、0.7996 eV。兩模型接續後權重都與連續訓練逐值一致。未用外測。",
+    "runtime": "arm64 CPU 資料準備 8.94 秒。三輪純訓練累計 Transformer 0.574 秒、CGCNN 4.630 秒，驗證另計。",
+    "ablation": "N/A",
+    "entry": "train_neural_pilot.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "reports/09-neural-pilot.md",
+      "runs/neural-pilot/transformer-cpu.json",
+      "runs/neural-pilot/cgcnn-cpu.json",
+      "runs/neural-pilot/preparation.json",
+      "colab_mp_gap_pilot.ipynb"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "10_device_comparison",
+    "title": "跨機器、跨裝置重現測試",
+    "model": "Transformer、CGCNN",
+    "data": "MP 能隙第 2 折跨 GPU、第 0 折 CPU 與 GPU 比較。種子 5910、5911、5912。",
+    "method": "相同資料雜湊與選模規格，對照三組同種子預測。第 0 折 CPU 版權重在 GPU 機器統一評分。",
+    "result": "CGCNN 的第 2 折 RTX 5070 Ti 筆電版比 RTX 3090 平均高 0.015 eV，第 0 折 arm64 CPU 比 RTX 3090 高 0.016 eV。折數有限，不能推論固定裝置偏差。",
+    "runtime": "N/A",
+    "ablation": "N/A",
+    "entry": "evaluate_mp_gap_test.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary-fold2-A.json",
+      "runs/neural-results/test-summary-C.json",
+      "runs/neural-results/test-summary.json",
+      "runs/neural-predictions/mp_gap-fold0-cpu-check-cgcnn.csv.gz",
+      "runs/neural-predictions/mp_gap-fold0-cpu-check-transformer.csv.gz",
+      "runs/neural-predictions/mp_gap-fold2-machine-check-cgcnn.csv.gz",
+      "runs/neural-predictions/mp_gap-fold2-machine-check-transformer.csv.gz"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "02_transformer",
+    "title": "以 MP 化學組成判斷金屬性",
+    "model": "Transformer",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。每折保留分層 10% 內驗證，以 ROC-AUC 選模。",
+    "method": "元素、原子分率及其對數，兩層四頭自注意力。AdamW，batch 64，最多 80 epochs，耐心值 10。用 5910 比較學習率 0.001 與 0.0003，選定後再跑另外兩個種子。",
+    "result": "三種子五折平均 ROC-AUC 0.9465 ± 0.0007，集成 0.9515。門檻 0.5 的平均平衡準確率 0.8775。",
+    "runtime": "N/A（第 0、2、4 折使用 RTX 3090，第 1、3 折使用 RTX 5070 Ti 筆電版）",
+    "ablation": "N/A",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary-mp_is_metal-A.json",
+      "runs/neural-results/test-summary-mp_is_metal-B.json",
+      "runs/neural-predictions/mp_is_metal-transformer.csv.gz"
+    ],
+    "scores": [
+      [
+        "Transformer",
+        "ROC_AUC",
+        0.9465,
+        0.0007
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "03_cgcnn",
+    "title": "以晶體圖判斷 MP 金屬性",
+    "model": "CGCNN",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。每折保留分層 10% 內驗證，以 ROC-AUC 選模。",
+    "method": "8 Å 內每原子最多 12 個鄰居，保留週期影像，三層閘控卷積後取平均。AdamW，batch 64，最多 80 epochs，耐心值 10。用 5910 比較學習率 0.001 與 0.0003，選定後再跑另外兩個種子。",
+    "result": "三種子五折平均 ROC-AUC 0.9535 ± 0.0006，集成 0.9594。較 Transformer 平均高 0.0070，15/15 組配對均較高，與前輪樹模型 0.9534 接近。",
+    "runtime": "N/A（第 0、2、4 折使用 RTX 3090，第 1、3 折使用 RTX 5070 Ti 筆電版）",
+    "ablation": "N/A",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/test-summary-mp_is_metal-A.json",
+      "runs/neural-results/test-summary-mp_is_metal-B.json",
+      "runs/neural-predictions/mp_is_metal-cgcnn.csv.gz"
+    ],
+    "scores": [
+      [
+        "CGCNN",
+        "ROC_AUC",
+        0.9535,
+        0.0006
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "04_threshold_tuning",
+    "title": "調整門檻能否減少窄能隙誤判",
+    "model": "Transformer、CGCNN",
+    "data": "106,113 筆 MP 晶體，官方五折，種子 5910、5911、5912。MP 金屬性與能隙使用不同官方切分。",
+    "method": "看過主結果後，依各折內驗證平衡準確率選擇金屬機率或回歸能隙門檻，再評估外測。",
+    "result": "分類器調整後 CGCNN 平衡準確率 0.8939、Transformer 0.8785。換用能隙回歸門檻只達 0.8906、0.8710。",
+    "runtime": "N/A",
+    "ablation": "從 0.5 改成調整後門檻，CGCNN 平衡準確率只提高 0.0003，窄能隙非金屬誤判率從 32.5% 升至 35.2%。Transformer 誤判率從 29.5% 升至 33.6%。",
+    "entry": "tune_metal_threshold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/metal-threshold.json",
+      "runs/neural-results/narrow-gap.json"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "06_narrow_gap_analysis",
+    "title": "比較窄能隙非金屬的誤判率",
+    "model": "Transformer、CGCNN",
+    "data": "官方五折，種子 5910、5911、5912。MP 逐列配對，實驗資料只比對兩任務共有的化學式。",
+    "method": "門檻為金屬機率 > 0.5。按真實能隙切為 (0, 0.5]、(0.5, 3]、> 3 eV，計算各段非金屬誤判率。",
+    "result": "MP 10,486 筆窄能隙樣本中，CGCNN、Transformer 平均誤判率各 32.5%、29.5%，前輪樹模型為 24.1%。實驗資料同段 272 筆中 Transformer 為 12.9%。",
+    "runtime": "N/A",
+    "ablation": "N/A",
+    "entry": "analyze_round3.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/08-neural-plan.md",
+      "reports/10-neural-results.md",
+      "runs/neural-results/narrow-gap.json",
+      "reports/06-four-task-results.md",
+      "runs/neural-predictions/mp_is_metal-cgcnn.csv.gz",
+      "runs/neural-predictions/mp_is_metal-transformer.csv.gz",
+      "runs/neural-predictions/expt_is_metal-transformer.csv.gz"
+    ],
+    "scores": []
+  },
+  {
+    "task": "cross_task",
+    "id": "01_mp_pretraining",
+    "title": "歷史紀錄（已撤下）｜MP 預訓練權重來源",
+    "model": "Transformer",
+    "data": "MP 能隙與金屬性各自官方第 1 折，種子 5910。",
+    "method": "沿用兩任務的組成 Transformer，學習率 0.001，取各自內驗證最佳權重供對應實驗任務初始化。能隙訓練見 train_mp_gap_fold0.py，金屬性見 train_task_fold.py。",
+    "result": "trent 5437bad2 已撤下遷移結果，不列入主表。沿用已訓練模型，未另計獨立預訓練成績。後續微調使用額外 PBE 資料。",
+    "runtime": "N/A（沿用原訓練權重）",
+    "ablation": "N/A",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/10-neural-results.md",
+      "reports/10-neural-results-trent.md",
+      "train_mp_gap_fold0.py",
+      "runs/neural-results/test-summary.json",
+      "runs/neural-results/test-summary-mp_is_metal-A.json"
+    ],
+    "scores": []
+  },
+  {
+    "task": "cross_task",
+    "id": "02_transfer_expt_gap",
+    "title": "歷史紀錄（已撤下）｜MP 能隙遷移到實驗能隙",
+    "model": "Transformer",
+    "data": "4,604 筆化學式，官方五折，種子 5910、5911、5912。",
+    "method": "以 MP 能隙第 1 折權重初始化，與從頭訓練相同的兩組學習率、80 epochs 上限及 10 epochs 早停條件。",
+    "result": "trent 5437bad2 已撤下遷移結果，不列入主表。1126 報告的 MAE 為 0.3530 ± 0.0019 eV。看過主測試成績後追加，2,822 筆化學式與 MP 重疊。",
+    "runtime": "N/A（RTX 5070 Ti 筆電版，無獨立計時）",
+    "ablation": "從頭訓練 MAE 0.4500 eV。未出現在 MP 的 1,782 筆僅從 0.416 降到 0.381 eV。",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/10-neural-results.md",
+      "reports/10-neural-results-trent.md",
+      "runs/neural-results/test-summary-expt_gap-transfer.json",
+      "runs/neural-results/expt-top10-transfer.json"
+    ],
+    "scores": []
+  },
+  {
+    "task": "cross_task",
+    "id": "03_transfer_expt_is_metal",
+    "title": "歷史紀錄（已撤下）｜MP 金屬性遷移到實驗金屬性",
+    "model": "Transformer",
+    "data": "4,921 筆化學式，官方五折，種子 5910、5911、5912。",
+    "method": "以 MP 金屬性第 1 折權重初始化，沿用從頭訓練的分層內驗證、兩組學習率及早停條件。",
+    "result": "trent 5437bad2 已撤下遷移結果，不列入主表。1126 報告的 ROC-AUC 為 0.9630 ± 0.0014。看過主測試成績後追加，3,069 筆化學式與 MP 重疊。",
+    "runtime": "N/A（RTX 5070 Ti 筆電版，無獨立計時）",
+    "ablation": "從頭訓練 AUC 0.9540。未出現在 MP 的 1,852 筆由 0.958 變為 0.957，沒有改善。",
+    "entry": "train_task_fold.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/10-neural-results.md",
+      "reports/10-neural-results-trent.md",
+      "runs/neural-results/test-summary-expt_is_metal-transfer.json",
+      "runs/neural-results/narrow-gap-expt-transfer.json"
+    ],
+    "scores": []
+  }
+]

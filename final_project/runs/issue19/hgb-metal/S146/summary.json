@@ -1,0 +1,72 @@
+{
+  "task": "matbench_mp_is_metal",
+  "folds": [
+    {
+      "fold": "fold_0",
+      "training_rows": 84890,
+      "test_rows": 21223,
+      "metrics": {
+        "rocauc": 0.9555835252037146,
+        "balanced_accuracy": 0.8871518588082123,
+        "f1": 0.8725987573391096,
+        "accuracy": 0.894689723413278
+      }
+    },
+    {
+      "fold": "fold_1",
+      "training_rows": 84890,
+      "test_rows": 21223,
+      "metrics": {
+        "rocauc": 0.9530515859784224,
+        "balanced_accuracy": 0.8832839109198676,
+        "f1": 0.8679997721187261,
+        "accuracy": 0.890825990670499
+      }
+    },
+    {
+      "fold": "fold_2",
+      "training_rows": 84890,
+      "test_rows": 21223,
+      "metrics": {
+        "rocauc": 0.9556643366548703,
+        "balanced_accuracy": 0.8821877035490168,
+        "f1": 0.8666895525803868,
+        "accuracy": 0.8902134476746926
+      }
+    },
+    {
+      "fold": "fold_3",
+      "training_rows": 84891,
+      "test_rows": 21222,
+      "metrics": {
+        "rocauc": 0.9552251654588071,
+        "balanced_accuracy": 0.8857654380638014,
+        "f1": 0.8709512153469574,
+        "accuracy": 0.8931768919046272
+      }
+    },
+    {
+      "fold": "fold_4",
+      "training_rows": 84891,
+      "test_rows": 21222,
+      "metrics": {
+        "rocauc": 0.9546409912494932,
+        "balanced_accuracy": 0.8819186517989241,
+        "f1": 0.8663778360506214,
+        "accuracy": 0.889548581660541
+      }
+    }
+  ],
+  "means": {
+    "rocauc": 0.9548331209090616,
+    "balanced_accuracy": 0.8840615126279644,
+    "f1": 0.8689234266871603,
+    "accuracy": 0.8916909270647274
+  },
+  "stds": {
+    "rocauc": 0.0009610937171444244,
+    "balanced_accuracy": 0.0020572447019293564,
+    "f1": 0.0024471757282834065,
+    "accuracy": 0.001935023265512661
+  }
+}

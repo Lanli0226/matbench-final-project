@@ -1,0 +1,26 @@
+{
+  "fit_s": 4.335111240000003,
+  "gpu": "Tesla T4",
+  "peak_ram_kib": 3697632,
+  "peak_reserved": 11318329344,
+  "peak_vram": 6320908288,
+  "pred_sha256": "554934a19d1a119a9a837d8aab73d17a6272e8187915cb49bb786bf3b0adab46",
+  "predict_s": 727.331187649,
+  "settings": {
+    "config": {
+      "fit_mode": "fit_preprocessors",
+      "n_estimators": 8,
+      "precision": "float16"
+    },
+    "context": 84890,
+    "fold": 0,
+    "freeze_sha256": "c8b85713f1ab55f188ea379ba62aedeae1488f9a139547347aa2f24f4e9268a4",
+    "seed": 5910,
+    "task": "mp_gap",
+    "test_rows": 21223,
+    "train_rows": 84890,
+    "train_sha256": "c1db7ab40fe170497799d93c47ec9c70a06ebc402b4e9a8dea5b0a634ec59101",
+    "view": "C132",
+    "width": 132
+  }
+}

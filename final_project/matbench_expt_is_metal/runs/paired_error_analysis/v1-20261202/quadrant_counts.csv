@@ -1,0 +1,7 @@
+protocol,seed,both correct,RF only correct,TabPFN only correct,both wrong,total
+grouped,5910,4390,74,137,320,4921
+grouped,5911,4401,71,131,318,4921
+grouped,5912,4390,79,136,316,4921
+official,5910,4447,56,101,317,4921
+official,5911,4445,51,101,324,4921
+official,5912,4440,62,110,309,4921

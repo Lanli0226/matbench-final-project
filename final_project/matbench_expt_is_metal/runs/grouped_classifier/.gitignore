@@ -1,0 +1,5 @@
+# Merged per-fold copies are rebuilt from colab-checkpoint-* with merge_checkpoints.py;
+# only the verifier summaries of each verified-* run are tracked.
+verified-*/official/
+verified-*/grouped/
+verified-*/manifest.json

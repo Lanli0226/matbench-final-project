@@ -1,0 +1,21 @@
+{
+ "attempts": 1791,
+ "fit_receipts": 1791,
+ "inputs": {
+  "downloads/matbench/matbench_expt_gap.json.gz": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2",
+  "final_project/matbench_expt_gap/runs/colab-issue10-improvement/result/splits.json": "7f93f9ca20dd9e44e121efd89cccfa4e8505553fb33b2fa2048f16ae1603f5d6"
+ },
+ "n_inner_fits": 1620,
+ "n_outer_fits": 171,
+ "outputs": {
+  "attempts.jsonl": "ee0d9a0464df3ca41294c818b0ba2a6862ba24a1dda0ff1535f2c51fa1303980",
+  "env.json": "07df4995bfd10736f482612f5da1c1f8936f3ca7e92c4337f7c8e558cb835e1a",
+  "fold_metrics.csv": "672cb5d86243b87b1e86c29b2e6d9dfbf2af132a1d147666d2c4a9dd953f22d0",
+  "inner_scores.csv": "e937b390e42b7338af0485fd71baaebd32840bdc08bc737520b80f7fd588b12e",
+  "outer_predictions.csv.gz": "a53b61f9cda1e07b3c5a8b7b48d1954d22728018ccc16b3f8db05b06e1ea9b61",
+  "selection.json": "c2142cc59c023904734f50c798d00f1df04d2c9f35e601ec56a237207014bf0e",
+  "summary.json": "040c0cf5e63bd1ca71c6f3e3c85e5f757987b26ed8b05dddd568c5891feeb1db"
+ },
+ "run": "run",
+ "verified": true
+}

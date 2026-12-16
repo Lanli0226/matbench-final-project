@@ -1,0 +1,7 @@
+/content/metal-grouped/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/tabpfn/classifier.py:999: FutureWarning: auto_scale_n_estimators is deprecated and will be removed in v9. It only affects n_estimators="auto", where False skips feature-coverage scaling; pass an explicit n_estimators instead, which also skips it.
+  self.n_estimators_ = scale_n_estimators_for_feature_coverage(
+[W1129 06:22:36.820457315 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 855638016 bytes (free: 819789824, total: 15637086208).
+/content/metal-grouped/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/tabpfn/classifier.py:999: FutureWarning: auto_scale_n_estimators is deprecated and will be removed in v9. It only affects n_estimators="auto", where False skips feature-coverage scaling; pass an explicit n_estimators instead, which also skips it.
+  self.n_estimators_ = scale_n_estimators_for_feature_coverage(
+/content/metal-grouped/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/tabpfn/classifier.py:999: FutureWarning: auto_scale_n_estimators is deprecated and will be removed in v9. It only affects n_estimators="auto", where False skips feature-coverage scaling; pass an explicit n_estimators instead, which also skips it.
+  self.n_estimators_ = scale_n_estimators_for_feature_coverage(

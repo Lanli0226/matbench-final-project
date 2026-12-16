@@ -1,0 +1,34 @@
+{
+ "cand": "H04",
+ "end": 1796466844.6527104,
+ "family": "HGB",
+ "fit_id": "official-5911-3-inner-1-HGB-H04-pos",
+ "fit_s": 0.6207,
+ "fold": 3,
+ "inner": 1,
+ "kind": "pos",
+ "n_pred": 1228,
+ "n_train": 1157,
+ "pid": 71514,
+ "pred_sha256": "5fbf8a82f007baf6da5c3ec99d192d1d6aa2bb132b64d1b344100066d5e9d781",
+ "predict_s": 0.0125,
+ "protocol": "official",
+ "rows_sha256": "b8b8e8a3b3724d917610a48fe6b2e035b821a0cf1422eecd33cfb0bfc00f050c",
+ "seed": 5911,
+ "stage": "inner",
+ "start": 1796466844.0194547,
+ "threads": [
+  {
+   "api": "openmp",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  }
+ ]
+}

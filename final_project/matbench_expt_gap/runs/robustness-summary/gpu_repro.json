@@ -1,0 +1,40 @@
+{
+ "gpu": "Tesla T4",
+ "mae_tol": 0.0001,
+ "max_abs_pred_diff": 0.0,
+ "passed": true,
+ "row_tol": 0.001,
+ "selection_sha256": "b47662d09454c30049cb3ae350b8bdb56e490ae98840b81ce231c517e1157f42",
+ "units": {
+  "s5913-0": {
+   "outer_mae_abs_diff": 0.0,
+   "repro": "T01",
+   "same": true,
+   "sealed": "T01"
+  },
+  "s5913-1": {
+   "outer_mae_abs_diff": 0.0,
+   "repro": "T04",
+   "same": true,
+   "sealed": "T04"
+  },
+  "s5913-2": {
+   "outer_mae_abs_diff": 0.0,
+   "repro": "T04",
+   "same": true,
+   "sealed": "T04"
+  },
+  "s5913-3": {
+   "outer_mae_abs_diff": 0.0,
+   "repro": "T02",
+   "same": true,
+   "sealed": "T02"
+  },
+  "s5913-4": {
+   "outer_mae_abs_diff": 0.0,
+   "repro": "T04",
+   "same": true,
+   "sealed": "T04"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "cand": "C01",
+ "end": 1796466705.1369605,
+ "family": "CAT",
+ "fit_id": "official-5911-3-inner-1-CAT-C01-reg",
+ "fit_s": 0.7162,
+ "fold": 3,
+ "inner": 1,
+ "kind": "reg",
+ "n_pred": 1228,
+ "n_train": 2455,
+ "pid": 71514,
+ "pred_sha256": "78d0aa80e3f2a6ba968d9b354c573c1e4b3e9ee8f93acabb29bda71387a45bf0",
+ "predict_s": 0.0014,
+ "protocol": "official",
+ "rows_sha256": "b8b8e8a3b3724d917610a48fe6b2e035b821a0cf1422eecd33cfb0bfc00f050c",
+ "seed": 5911,
+ "stage": "inner",
+ "start": 1796466704.41931,
+ "threads": [
+  {
+   "api": "openmp",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  },
+  {
+   "api": "openblas",
+   "n": 1
+  }
+ ]
+}

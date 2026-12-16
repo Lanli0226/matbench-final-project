@@ -1,0 +1,18 @@
+{
+  "rf": {
+    "git_commit": "16f4137cd7510e0a80d975e036049ff9d3eea214",
+    "runner_sha256": "5deb2a8386fa28cb9fe83f91995de9b37e2847fec7de75615c0682e3058a4094"
+  },
+  "catboost": {
+    "git_commit": "16f4137cd7510e0a80d975e036049ff9d3eea214",
+    "runner_sha256": "5deb2a8386fa28cb9fe83f91995de9b37e2847fec7de75615c0682e3058a4094"
+  },
+  "tabicl": {
+    "git_commit": "16f4137cd7510e0a80d975e036049ff9d3eea214",
+    "runner_sha256": "5deb2a8386fa28cb9fe83f91995de9b37e2847fec7de75615c0682e3058a4094"
+  },
+  "tabpfn": {
+    "git_commit": "d9728382703f6b9484c3fca06c36a04481894b8c",
+    "runner_sha256": "01802455035a18fe0dde3b8b1206c32ce0f5150c950913c4d83515d7576608bb"
+  }
+}

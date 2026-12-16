@@ -1,0 +1,35 @@
+{
+ "deltas_checked": [
+  "B-A",
+  "B-S",
+  "B-T",
+  "Bp-B",
+  "T-A",
+  "TB-B",
+  "TB-T",
+  "abl1_swap_rule-B",
+  "abl2_reg_all_rows-B",
+  "abl3_no_classifier-B",
+  "abl4_oracle-B"
+ ],
+ "inner_fits": {
+  "cpu": 540,
+  "gpu": 180,
+  "tb": 360
+ },
+ "outputs": {
+  "gpu_repro.json": "965c7101e713858d9ee876fe013605d078d9460a86684d08baf5375d68a540d7",
+  "outer_predictions.csv.gz": "eb3af72b802ac3daf91d1d51f9871c22dc5f2555ecb2dabbe6dcf0675cff49d5",
+  "summary.json": "a9d23b54b20fb8801c2a5e7b29884c4757d2c7655e80e907498e1d9af36cec67",
+  "unit_metrics.csv": "3f900ec714255788a0c263db822057dd3d60d39a9467b3fbcac69422b2a85a2c"
+ },
+ "primary": "B-S",
+ "primary_ci95": {
+  "hi": 0.012059074413665929,
+  "lo": -0.014453057531780316
+ },
+ "selection_sha256": "b47662d09454c30049cb3ae350b8bdb56e490ae98840b81ce231c517e1157f42",
+ "t_complete": true,
+ "tb_selection_sha256": "1e90839f14ab268c3245106297cbc20ddf5f18597efd7c983616fecbdd52a99a",
+ "verified": true
+}

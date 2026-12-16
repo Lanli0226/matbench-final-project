@@ -1,0 +1,159 @@
+{
+  "mp": {
+    "cgcnn": {
+      "materials": 106113,
+      "rows_without_true_gap": 0,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "bins": {
+        "0 < gap <= 0.5 eV": {
+          "nonmetals": 10486,
+          "predicted_metal": {
+            "5910": 3295,
+            "5911": 3514,
+            "5912": 3411,
+            "ensemble": 3283
+          },
+          "rate_seed_mean": 0.3248776145972408,
+          "rate_seed_sd": 0.010448625651906865,
+          "rate_ensemble": 0.3130841121495327
+        },
+        "0.5 < gap <= 3 eV": {
+          "nonmetals": 32215,
+          "predicted_metal": {
+            "5910": 1370,
+            "5911": 1579,
+            "5912": 1391,
+            "ensemble": 1068
+          },
+          "rate_seed_mean": 0.04490661700036216,
+          "rate_seed_sd": 0.0035723739647005827,
+          "rate_ensemble": 0.033152258264783484
+        },
+        "gap > 3 eV": {
+          "nonmetals": 17261,
+          "predicted_metal": {
+            "5910": 112,
+            "5911": 99,
+            "5912": 96,
+            "ensemble": 59
+          },
+          "rate_seed_mean": 0.005928586601780507,
+          "rate_seed_sd": 0.0004927235124335426,
+          "rate_ensemble": 0.003418110190603094
+        }
+      },
+      "metal_recall_seed_mean": 0.86976808014272,
+      "metal_recall_ensemble": 0.8733938592879894
+    },
+    "transformer": {
+      "materials": 106113,
+      "rows_without_true_gap": 0,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "bins": {
+        "0 < gap <= 0.5 eV": {
+          "nonmetals": 10486,
+          "predicted_metal": {
+            "5910": 3235,
+            "5911": 2920,
+            "5912": 3124,
+            "ensemble": 2995
+          },
+          "rate_seed_mean": 0.29496471485790576,
+          "rate_seed_sd": 0.015236669095893551,
+          "rate_ensemble": 0.2856189204653824
+        },
+        "0.5 < gap <= 3 eV": {
+          "nonmetals": 32215,
+          "predicted_metal": {
+            "5910": 1494,
+            "5911": 1179,
+            "5912": 1489,
+            "ensemble": 1091
+          },
+          "rate_seed_mean": 0.04306482487454085,
+          "rate_seed_sd": 0.005601095104719207,
+          "rate_ensemble": 0.0338662113922086
+        },
+        "gap > 3 eV": {
+          "nonmetals": 17261,
+          "predicted_metal": {
+            "5910": 118,
+            "5911": 88,
+            "5912": 90,
+            "ensemble": 74
+          },
+          "rate_seed_mean": 0.005716161674680881,
+          "rate_seed_sd": 0.0009717278354215961,
+          "rate_ensemble": 0.00428712125601066
+        }
+      },
+      "metal_recall_seed_mean": 0.8313723790744874,
+      "metal_recall_ensemble": 0.8353015102597994
+    }
+  },
+  "expt": {
+    "transformer": {
+      "materials": 4604,
+      "rows_without_true_gap": 317,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "bins": {
+        "0 < gap <= 0.5 eV": {
+          "nonmetals": 272,
+          "predicted_metal": {
+            "5910": 38,
+            "5911": 36,
+            "5912": 31,
+            "ensemble": 30
+          },
+          "rate_seed_mean": 0.1286764705882353,
+          "rate_seed_sd": 0.01325570321861761,
+          "rate_ensemble": 0.11029411764705882
+        },
+        "0.5 < gap <= 3 eV": {
+          "nonmetals": 1449,
+          "predicted_metal": {
+            "5910": 122,
+            "5911": 134,
+            "5912": 138,
+            "ensemble": 120
+          },
+          "rate_seed_mean": 0.09063722107200367,
+          "rate_seed_sd": 0.005746489991624931,
+          "rate_ensemble": 0.08281573498964803
+        },
+        "gap > 3 eV": {
+          "nonmetals": 433,
+          "predicted_metal": {
+            "5910": 62,
+            "5911": 67,
+            "5912": 60,
+            "ensemble": 58
+          },
+          "rate_seed_mean": 0.14549653579676675,
+          "rate_seed_sd": 0.008326908257422619,
+          "rate_ensemble": 0.13394919168591224
+        }
+      },
+      "metal_recall_seed_mean": 0.884625850340136,
+      "metal_recall_ensemble": 0.893061224489796
+    }
+  }
+}

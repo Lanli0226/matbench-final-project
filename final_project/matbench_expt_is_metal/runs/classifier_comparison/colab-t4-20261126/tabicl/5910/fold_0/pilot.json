@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "seconds": 14.309559507000017,
+  "fit_seconds": 3.6085834529999374,
+  "predict_seconds": 10.687161710000055,
+  "torch_peak_vram_bytes": 3853937664,
+  "context_rows": 3936,
+  "query_rows": 985
+}

@@ -1,0 +1,54 @@
+{
+  "task": "matbench_expt_is_metal",
+  "seeds": [
+    5910,
+    5911,
+    5912
+  ],
+  "data_sha256": "8f2a4f9bacdcbc5c2c73615629ee7986f09d39bed40ba7db52b61b2889730887",
+  "split_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d",
+  "reference_sha256": "7e11700d423dce8a842d469fb6e63cb1f27662e7175abfd4551835669774ad00",
+  "runner_sha256": "2c74b6e069508367a657a7a4ed33245851706d68b8f8133c22e9b236612f6358",
+  "protocol_sha256": "36f6d340f9a7a0abde3b12451dce35afbe7949563c5793eb8a026e406c169810",
+  "lock_sha256": "a8156c14d47c2502f558c76c4b77d601a75cb9c0fe42eeca4d4972544ad06628",
+  "samples": 4921,
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "matplotlib": "3.11.2"
+  },
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 500,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 5910,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "seed_policy": "All three preregistered seeds reported; no best-seed selection",
+  "historical_environment": {
+    "scikit-learn": "0.24.1",
+    "numpy": "1.20.1",
+    "matbench": "0.1.0",
+    "automatminer": "v1.0.3.20191111",
+    "rf_random_state": null
+  }
+}

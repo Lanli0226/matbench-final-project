@@ -1,0 +1,14 @@
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+*.html linguist-detectable=false
+final_project/experiments/issue19/** text eol=lf
+final_project/runs/issue19/**/*.json text eol=lf
+final_project/runs/issue19/input-manifest.json -text
+
+# issue 10: hashed inputs/outputs must keep LF bytes on Windows checkout
+final_project/matbench_expt_gap/reports/issue10_protocol*.md -text
+final_project/matbench_expt_gap/runs/myLinux-real-20261205/** -text
+final_project/matbench_expt_gap/reports/robustness_tabpfn_protocol.md -text
+final_project/matbench_expt_gap/runs/robustness-splits/** -text
+final_project/matbench_expt_gap/runs/robustness-sealed/** -text
+final_project/matbench_expt_gap/runs/robustness-summary/** -text

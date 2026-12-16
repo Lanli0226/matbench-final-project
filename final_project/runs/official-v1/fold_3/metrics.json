@@ -1,0 +1,14 @@
+{
+  "fold": "fold_3",
+  "test_rows": 921,
+  "wide": 92,
+  "slots": 93,
+  "hits_A": 63,
+  "hits_B": 61,
+  "difference_B_minus_A": -2,
+  "mae_A_eV": 0.4348858196182278,
+  "precision_A": 0.6774193548387096,
+  "recall_A": 0.6847826086956522,
+  "precision_B": 0.6559139784946236,
+  "recall_B": 0.6630434782608695
+}

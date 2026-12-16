@@ -1,0 +1,58 @@
+{
+  "task": "matbench_mp_gap",
+  "folds": [
+    {
+      "fold": "fold_0",
+      "training_rows": 84890,
+      "test_rows": 21223,
+      "metrics": {
+        "mae": 0.48662048641748745,
+        "rmse": 0.7500291658467849
+      }
+    },
+    {
+      "fold": "fold_1",
+      "training_rows": 84890,
+      "test_rows": 21223,
+      "metrics": {
+        "mae": 0.48451993515689773,
+        "rmse": 0.7484752141736288
+      }
+    },
+    {
+      "fold": "fold_2",
+      "training_rows": 84890,
+      "test_rows": 21223,
+      "metrics": {
+        "mae": 0.4890052809338666,
+        "rmse": 0.7484917163368421
+      }
+    },
+    {
+      "fold": "fold_3",
+      "training_rows": 84891,
+      "test_rows": 21222,
+      "metrics": {
+        "mae": 0.4871768431092972,
+        "rmse": 0.7517888361940135
+      }
+    },
+    {
+      "fold": "fold_4",
+      "training_rows": 84891,
+      "test_rows": 21222,
+      "metrics": {
+        "mae": 0.49158616796551985,
+        "rmse": 0.7649301820988162
+      }
+    }
+  ],
+  "means": {
+    "mae": 0.48778174271661384,
+    "rmse": 0.752743022930017
+  },
+  "stds": {
+    "mae": 0.0023801052719325364,
+    "rmse": 0.006214340520623207
+  }
+}

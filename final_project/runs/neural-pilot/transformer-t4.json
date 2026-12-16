@@ -1,0 +1,39 @@
+{
+  "config": {
+    "input_sha256": "589007a72e6d1c85751bd3420bd056226acb264af6e75a76f0111f0bfab72881",
+    "model": "transformer",
+    "seed": 5910,
+    "batch": 32,
+    "lr": 0.001,
+    "version": 1,
+    "torch": "2.14.1+cu130",
+    "device": "cuda"
+  },
+  "train": 1843,
+  "validation": 205,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_mae_eV": 0.9650758882848228,
+      "train_seconds": 1.341,
+      "validation_seconds": 0.069,
+      "peak_train_allocated_gpu_bytes": 21693952
+    },
+    {
+      "epoch": 2,
+      "validation_mae_eV": 0.8084203440968584,
+      "train_seconds": 0.5,
+      "validation_seconds": 0.012,
+      "peak_train_allocated_gpu_bytes": 21693952
+    },
+    {
+      "epoch": 3,
+      "validation_mae_eV": 0.7652123427972561,
+      "train_seconds": 0.508,
+      "validation_seconds": 0.013,
+      "peak_train_allocated_gpu_bytes": 21693952
+    }
+  ],
+  "hardware": "Tesla T4",
+  "python": "3.13.16"
+}

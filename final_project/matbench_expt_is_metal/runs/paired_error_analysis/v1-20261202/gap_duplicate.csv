@@ -1,0 +1,9 @@
+id,formula,label,n_elements,elements,chemsys,families,gap_status,gap_ev,gap_formula,label_conflict,gap_bin
+mb-expt-is-metal-1174,Cu1.8S1,0,2,Cu-S,Cu-S,3d TM|nonmetal,duplicate,,Cu1.8S1;Cu9S5,False,
+mb-expt-is-metal-1215,Cu9S5,1,2,Cu-S,Cu-S,3d TM|nonmetal,duplicate,,Cu1.8S1;Cu9S5,False,
+mb-expt-is-metal-1528,Ga1.5Cu0.5Se2.5,0,3,Cu-Ga-Se,Cu-Ga-Se,3d TM|nonmetal|post-transition,duplicate,1.76,Ga1.5Cu0.5Se2.5,False,
+mb-expt-is-metal-1577,Ga3CuSe5,0,3,Cu-Ga-Se,Cu-Ga-Se,3d TM|nonmetal|post-transition,duplicate,1.76,Ga1.5Cu0.5Se2.5,False,
+mb-expt-is-metal-1924,In1.5Cu0.5Se2.5,0,3,Cu-In-Se,Cu-In-Se,3d TM|nonmetal|post-transition,duplicate,,In1.5Cu0.5Se2.5;In3CuSe5,False,
+mb-expt-is-metal-1971,In3CuSe5,0,3,Cu-In-Se,Cu-In-Se,3d TM|nonmetal|post-transition,duplicate,,In1.5Cu0.5Se2.5;In3CuSe5,False,
+mb-expt-is-metal-4120,Te0.5Se0.5,0,2,Se-Te,Se-Te,metalloid|nonmetal,duplicate,,Te0.5Se0.5;TeSe,False,
+mb-expt-is-metal-4148,TeSe,0,2,Se-Te,Se-Te,metalloid|nonmetal,duplicate,,Te0.5Se0.5;TeSe,False,

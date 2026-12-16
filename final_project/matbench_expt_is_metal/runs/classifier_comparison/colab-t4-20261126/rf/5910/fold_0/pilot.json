@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "seconds": 9.338817920999986,
+  "fit_seconds": 9.163284077000014,
+  "predict_seconds": 0.16201090999999224,
+  "context_rows": 3936,
+  "query_rows": 985
+}

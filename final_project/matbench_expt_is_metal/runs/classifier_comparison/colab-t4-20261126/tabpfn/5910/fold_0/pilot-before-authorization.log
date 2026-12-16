@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/src/classifier_comparison/run.py", line 252, in <module>
+    worker(args) if args.worker else supervise(args)
+    ^^^^^^^^^^^^
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/src/classifier_comparison/run.py", line 132, in worker
+    model = factory(args.model, args.seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/src/classifier_comparison/run.py", line 106, in factory
+    from tabpfn import TabPFNClassifier
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/tabpfn/__init__.py", line 9, in <module>
+    from tabpfn.base import ModelSpecs
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/tabpfn/base.py", line 48, in <module>
+    from tabpfn.preprocessing.datetimes import DateTransformer
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/tabpfn/preprocessing/datetimes.py", line 27, in <module>
+    from skrub import DatetimeEncoder
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/__init__.py", line 22, in <module>
+    from ._data_ops import (
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_data_ops/__init__.py", line 20, in <module>
+    from ._data_ops import DataOp, X, as_data_op, deferred, eval_mode, var, y
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_data_ops/_data_ops.py", line 52, in <module>
+    from .._reporting._utils import strip_xml_declaration
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_reporting/__init__.py", line 12, in <module>
+    from ._patching import patch_display, unpatch_display
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_reporting/_patching.py", line 3, in <module>
+    from ._table_report import TableReport
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_reporting/_table_report.py", line 18, in <module>
+    from ._summarize import summarize_dataframe
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_reporting/_summarize.py", line 7, in <module>
+    from . import _plotting, _sample_table, _utils
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/skrub/_reporting/_plotting.py", line 12, in <module>
+    from matplotlib import pyplot as plt
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/matplotlib/__init__.py", line 1292, in <module>
+    rcParams['backend'] = os.environ.get('MPLBACKEND')
+    ~~~~~~~~^^^^^^^^^^^
+  File "/content/metal-classifier-comparison/final_project/matbench_expt_is_metal/environments/classifier_comparison/.venv/lib/python3.12/site-packages/matplotlib/__init__.py", line 784, in __setitem__
+    raise ValueError(f"Key {key}: {ve}") from None
+ValueError: Key backend: 'module://matplotlib_inline.backend_inline' is not a valid value for backend; supported values are ['gtk3agg', 'gtk3cairo', 'gtk4agg', 'gtk4cairo', 'macosx', 'nbagg', 'notebook', 'qtagg', 'qtcairo', 'qt5agg', 'qt5cairo', 'tkagg', 'tkcairo', 'webagg', 'wx', 'wxagg', 'wxcairo', 'agg', 'cairo', 'pdf', 'pgf', 'ps', 'svg', 'template']

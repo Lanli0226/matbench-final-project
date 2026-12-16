@@ -1,0 +1,22 @@
+{
+  "dataset": "matbench_expt_is_metal",
+  "base_commit": "2d69448adcdad77c074ffb87619e17ac14366f39",
+  "rows": 4921,
+  "observed_elements": 81,
+  "source_sha256": "8f2a4f9bacdcbc5c2c73615629ee7986f09d39bed40ba7db52b61b2889730887",
+  "source_path": "D:\\Python\\matbench\\downloads\\matbench\\matbench_expt_is_metal.json.gz",
+  "missing": 0,
+  "assertions_passed": true,
+  "structure_composition_checks": [],
+  "repeated_composition_keys": 4,
+  "repeated_composition_excess_rows": 4,
+  "repeated_compositions_with_multiple_target_values": 1,
+  "versions": {
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.12.15"
+}

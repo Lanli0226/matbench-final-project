@@ -1,0 +1,26 @@
+{
+  "dataset": "matbench_mp_gap",
+  "base_commit": "2d69448adcdad77c074ffb87619e17ac14366f39",
+  "rows": 106113,
+  "observed_elements": 84,
+  "source_sha256": "58b65746bd88329986ed66031a2ac1369c7c522f7bc9f9081528e07097c2c057",
+  "source_path": "D:\\Python\\matbench\\downloads\\matbench\\matbench_mp_gap.json.gz",
+  "missing": 0,
+  "assertions_passed": true,
+  "structure_composition_checks": [
+    0,
+    53056,
+    106112
+  ],
+  "repeated_composition_keys": 11788,
+  "repeated_composition_excess_rows": 27949,
+  "repeated_compositions_with_multiple_target_values": 7884,
+  "versions": {
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.12.15"
+}

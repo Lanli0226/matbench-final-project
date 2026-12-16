@@ -1,0 +1,92 @@
+[
+  {
+    "task": "matbench_expt_gap",
+    "id": "09_regularization",
+    "title": "正則化能改善內驗證誤差嗎？",
+    "model": "Transformer",
+    "data": "官方五折的內驗證集，種子 5910、5911、5912。未使用測試標籤。",
+    "method": "dropout 0.1、0.3、0.5 × AdamW 權重衰減 0.01、0.1、1。固定各折學習率，batch 64，最多 80 epoch，耐心 10。每次用四折選參數，再比第五折。",
+    "result": "原設定驗證 MAE 0.438 ± 0.003 eV，留一折挑參數後多 0.003 ± 0.003 eV。未見改善。",
+    "runtime": "RTX 5070 Ti，新增 120 次訓練，沿用 15 次。時長 N/A。",
+    "ablation": "最大正則化把訓練與驗證差距從 0.161 降到 0.054 eV，但驗證 MAE 增至 0.514 eV。",
+    "entry": "regularize_expt_gap.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/12-regularization.md",
+      "runs/neural-results/regularization.json",
+      "train_neural_pilot.py"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_expt_gap",
+    "id": "10_fit_diagnosis",
+    "title": "訓練與內驗證差距",
+    "model": "Transformer / CGCNN",
+    "data": "四任務既有檢查點與內驗證切分，實驗能隙為重點。",
+    "method": "依最佳 epoch 權重重算訓練及驗證指標。",
+    "result": "實驗能隙從頭訓練的 MAE 為 0.276 eV，驗證 MAE 為 0.438 eV。",
+    "runtime": "N/A",
+    "ablation": "N/A",
+    "entry": "diagnose_fit.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "runs/neural-results/fit-diagnosis.json",
+      "reports/12-regularization.md"
+    ],
+    "scores": []
+  },
+  {
+    "task": "matbench_expt_is_metal",
+    "id": "11_nano_tabpfn",
+    "title": "合成表格預訓練的小型測試",
+    "model": "nanoTabPFN",
+    "data": "官方五折，132 欄 Magpie。種子 5910、5911、5912。",
+    "method": "上游 6071eec，三層約 36 萬參數。每個種子預訓練 2,500 步，以內驗證在五種表示間選擇。",
+    "result": "五折都選每五欄一組。測試 AUC 0.9162 ± 0.0024，落後完整輸入 RF 0.9725。已看過外測後追加。",
+    "runtime": "RTX 5070 Ti Laptop GPU，預訓練約 7 分鐘，評估約 1.5 分鐘。",
+    "ablation": "未預訓練 AUC 0.5253，同分組邏輯迴歸 0.8920，完整 132 欄邏輯迴歸 0.9341。",
+    "entry": "nano_tabpfn_expt_metal.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/13-nano-tabpfn.md",
+      "runs/neural-results/nano-tabpfn-expt_is_metal.json",
+      "runs/neural-predictions/expt_is_metal-nano-tabpfn.csv.gz"
+    ],
+    "scores": [
+      [
+        "nanoTabPFN (exploratory)",
+        "ROC_AUC",
+        0.9161901082241649,
+        0.0024224146419270687
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "07_matched_recall",
+    "title": "固定金屬召回率後的窄能隙誤判",
+    "model": "HGB / CGCNN / Transformer",
+    "data": "106,113 筆 MP 結構，含 10,486 筆窄能隙非金屬。",
+    "method": "各種子用測試標籤把金屬召回率對齊樹模型的 82.32%。僅供評分後診斷，不能用來部署門檻。",
+    "result": "窄能隙誤判率為 HGB 24.09%、CGCNN 22.97%、Transformer 27.69%。",
+    "runtime": "N/A",
+    "ablation": "CGCNN 在固定門檻 0.5 的誤判率為 32.49%，召回率為 86.98%。",
+    "entry": "compare_metal_recall.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "runs/neural-results/metal-matched-recall.json",
+      "runs/neural-predictions",
+      "reports/11-project-summary.md"
+    ],
+    "scores": []
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "materials": 106113,
+  "narrow_nonmetals": 10486,
+  "tree": {
+    "metal_recall": 0.8231890966609607,
+    "narrow_error": 0.2408926187297349
+  },
+  "cgcnn": {
+    "metal_recall_at_half": 0.86976808014272,
+    "narrow_error_at_half": 0.3248776145972408,
+    "narrow_error_at_tree_recall": 0.22967130777544661,
+    "narrow_error_at_tree_recall_sd": 0.007855534501152511
+  },
+  "transformer": {
+    "metal_recall_at_half": 0.8313723790744874,
+    "narrow_error_at_half": 0.29496471485790576,
+    "narrow_error_at_tree_recall": 0.27694068281518214,
+    "narrow_error_at_tree_recall_sd": 0.006874901893083549
+  }
+}

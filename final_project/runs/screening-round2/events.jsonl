@@ -1,0 +1,62 @@
+{"time_utc": "2026-11-23T05:13:05.935831+00:00", "event": "started", "python": "3.11.15", "sklearn": "1.9.1", "numpy": "2.4.6", "seeds": [5910, 5911, 5912], "parameters": {"max_iter": 150, "learning_rate": 0.08, "max_leaf_nodes": 31, "min_samples_leaf": 20, "early_stopping": false, "random_state": 5910}, "leaves": [15, 31], "inner_folds": 3, "threads": 1, "groups": 3705, "threshold_eV": 3.0, "shortlist_fraction": 0.1, "gap_sha256": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2", "official_splits_sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d", "features_sha256": "13bb6d1b0c0256e3c1412f89d191d6660522dfd2df03680bbe785b5236216d66", "script_sha256": "e78fd86f988162d739ac01989cfc4da6da33078de163c9902376244037d0ec50"}
+{"time_utc": "2026-11-23T05:13:06.013501+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_0", "seed": 5910}
+{"time_utc": "2026-11-23T05:13:13.826688+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_0", "seed": 5910, "fixed_difference": 4, "tuned_difference": 4}
+{"time_utc": "2026-11-23T05:13:13.826724+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_0", "seed": 5911}
+{"time_utc": "2026-11-23T05:13:21.521675+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_0", "seed": 5911, "fixed_difference": 4, "tuned_difference": 4}
+{"time_utc": "2026-11-23T05:13:21.521715+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_0", "seed": 5912}
+{"time_utc": "2026-11-23T05:13:29.777560+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_0", "seed": 5912, "fixed_difference": 4, "tuned_difference": 4}
+{"time_utc": "2026-11-23T05:13:29.782356+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_1", "seed": 5910}
+{"time_utc": "2026-11-23T05:13:38.340538+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_1", "seed": 5910, "fixed_difference": 9, "tuned_difference": 9}
+{"time_utc": "2026-11-23T05:13:38.340617+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_1", "seed": 5911}
+{"time_utc": "2026-11-23T05:13:46.966425+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_1", "seed": 5911, "fixed_difference": 9, "tuned_difference": 9}
+{"time_utc": "2026-11-23T05:13:46.966533+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_1", "seed": 5912}
+{"time_utc": "2026-11-23T05:13:55.296785+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_1", "seed": 5912, "fixed_difference": 9, "tuned_difference": 9}
+{"time_utc": "2026-11-23T05:13:55.300797+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_2", "seed": 5910}
+{"time_utc": "2026-11-23T05:14:02.392747+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_2", "seed": 5910, "fixed_difference": 9, "tuned_difference": 9}
+{"time_utc": "2026-11-23T05:14:02.392786+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_2", "seed": 5911}
+{"time_utc": "2026-11-23T05:14:09.574789+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_2", "seed": 5911, "fixed_difference": 9, "tuned_difference": 9}
+{"time_utc": "2026-11-23T05:14:09.574820+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_2", "seed": 5912}
+{"time_utc": "2026-11-23T05:14:16.803281+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_2", "seed": 5912, "fixed_difference": 9, "tuned_difference": 9}
+{"time_utc": "2026-11-23T05:14:16.807345+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_3", "seed": 5910}
+{"time_utc": "2026-11-23T05:14:24.866248+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_3", "seed": 5910, "fixed_difference": -2, "tuned_difference": 4}
+{"time_utc": "2026-11-23T05:14:24.866277+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_3", "seed": 5911}
+{"time_utc": "2026-11-23T05:14:32.844266+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_3", "seed": 5911, "fixed_difference": -2, "tuned_difference": 4}
+{"time_utc": "2026-11-23T05:14:32.844302+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_3", "seed": 5912}
+{"time_utc": "2026-11-23T05:14:40.917236+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_3", "seed": 5912, "fixed_difference": -2, "tuned_difference": 4}
+{"time_utc": "2026-11-23T05:14:40.920795+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_4", "seed": 5910}
+{"time_utc": "2026-11-23T05:14:48.672275+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_4", "seed": 5910, "fixed_difference": 4, "tuned_difference": 7}
+{"time_utc": "2026-11-23T05:14:48.672305+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_4", "seed": 5911}
+{"time_utc": "2026-11-23T05:14:56.620269+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_4", "seed": 5911, "fixed_difference": 4, "tuned_difference": 7}
+{"time_utc": "2026-11-23T05:14:56.620306+00:00", "event": "outer_seed_started", "regime": "official", "fold": "fold_4", "seed": 5912}
+{"time_utc": "2026-11-23T05:15:04.268271+00:00", "event": "outer_seed_finished", "regime": "official", "fold": "fold_4", "seed": 5912, "fixed_difference": 4, "tuned_difference": 7}
+{"time_utc": "2026-11-23T05:15:04.274000+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_0", "seed": 5910}
+{"time_utc": "2026-11-23T05:15:12.221251+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_0", "seed": 5910, "fixed_difference": 3, "tuned_difference": 1}
+{"time_utc": "2026-11-23T05:15:12.221294+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_0", "seed": 5911}
+{"time_utc": "2026-11-23T05:15:19.919199+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_0", "seed": 5911, "fixed_difference": 3, "tuned_difference": 1}
+{"time_utc": "2026-11-23T05:15:19.919235+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_0", "seed": 5912}
+{"time_utc": "2026-11-23T05:15:27.449614+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_0", "seed": 5912, "fixed_difference": 3, "tuned_difference": 1}
+{"time_utc": "2026-11-23T05:15:27.455373+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_1", "seed": 5910}
+{"time_utc": "2026-11-23T05:15:34.536170+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_1", "seed": 5910, "fixed_difference": 3, "tuned_difference": 3}
+{"time_utc": "2026-11-23T05:15:34.536202+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_1", "seed": 5911}
+{"time_utc": "2026-11-23T05:15:41.593768+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_1", "seed": 5911, "fixed_difference": 3, "tuned_difference": 3}
+{"time_utc": "2026-11-23T05:15:41.593799+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_1", "seed": 5912}
+{"time_utc": "2026-11-23T05:15:48.645584+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_1", "seed": 5912, "fixed_difference": 3, "tuned_difference": 3}
+{"time_utc": "2026-11-23T05:15:48.651356+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_2", "seed": 5910}
+{"time_utc": "2026-11-23T05:15:55.571523+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_2", "seed": 5910, "fixed_difference": 6, "tuned_difference": 6}
+{"time_utc": "2026-11-23T05:15:55.571561+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_2", "seed": 5911}
+{"time_utc": "2026-11-23T05:16:02.503100+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_2", "seed": 5911, "fixed_difference": 6, "tuned_difference": 6}
+{"time_utc": "2026-11-23T05:16:02.503134+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_2", "seed": 5912}
+{"time_utc": "2026-11-23T05:16:09.493259+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_2", "seed": 5912, "fixed_difference": 6, "tuned_difference": 6}
+{"time_utc": "2026-11-23T05:16:09.498843+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_3", "seed": 5910}
+{"time_utc": "2026-11-23T05:16:17.008571+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_3", "seed": 5910, "fixed_difference": 2, "tuned_difference": 1}
+{"time_utc": "2026-11-23T05:16:17.008603+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_3", "seed": 5911}
+{"time_utc": "2026-11-23T05:16:24.491349+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_3", "seed": 5911, "fixed_difference": 2, "tuned_difference": 1}
+{"time_utc": "2026-11-23T05:16:24.491387+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_3", "seed": 5912}
+{"time_utc": "2026-11-23T05:16:32.067802+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_3", "seed": 5912, "fixed_difference": 2, "tuned_difference": 1}
+{"time_utc": "2026-11-23T05:16:32.073959+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_4", "seed": 5910}
+{"time_utc": "2026-11-23T05:16:39.529943+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_4", "seed": 5910, "fixed_difference": 2, "tuned_difference": 2}
+{"time_utc": "2026-11-23T05:16:39.529978+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_4", "seed": 5911}
+{"time_utc": "2026-11-23T05:16:47.004376+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_4", "seed": 5911, "fixed_difference": 2, "tuned_difference": 2}
+{"time_utc": "2026-11-23T05:16:47.004411+00:00", "event": "outer_seed_started", "regime": "element_system", "fold": "fold_4", "seed": 5912}
+{"time_utc": "2026-11-23T05:16:54.609716+00:00", "event": "outer_seed_finished", "regime": "element_system", "fold": "fold_4", "seed": 5912, "fixed_difference": 2, "tuned_difference": 2}
+{"time_utc": "2026-11-23T05:16:54.612292+00:00", "event": "completed", "fold_seed_runs": 30, "predictions": 55248}

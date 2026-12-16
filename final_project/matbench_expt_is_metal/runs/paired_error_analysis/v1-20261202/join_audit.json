@@ -1,0 +1,21 @@
+{
+  "gap_source": "downloads/matbench/matbench_expt_gap.json.gz",
+  "gap_sha256": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2",
+  "gap_rows": 4604,
+  "gap_unique_keys": 4601,
+  "gap_keys_with_multiple_rows": 3,
+  "is_metal_rows": 4921,
+  "is_metal_duplicate_key_rows": 8,
+  "counts": {
+    "matched": 4597,
+    "unmatched": 316,
+    "duplicate": 8
+  },
+  "unit": "eV",
+  "key": "pymatgen fractional composition, element fractions rounded to 12 places",
+  "pymatgen": "2026.10.24",
+  "label_conflicts": 0,
+  "label_conflicts_metal_with_gap": 0,
+  "label_conflicts_nonmetal_with_zero_gap": 0,
+  "one_to_one_checked": true
+}

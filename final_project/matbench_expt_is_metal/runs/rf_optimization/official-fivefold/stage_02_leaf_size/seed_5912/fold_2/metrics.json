@@ -1,0 +1,52 @@
+{
+  "stage": 2,
+  "name": "leaf_size",
+  "seed": 5912,
+  "fold": "fold_2",
+  "n_train": 3937,
+  "n_test": 984,
+  "features_B": 132,
+  "threshold_A": 0.5,
+  "threshold_B": 0.5,
+  "seconds": 5.56255709999823,
+  "selection": {},
+  "A": {
+    "balanced_accuracy": 0.9085020242914981,
+    "roc_auc": 0.9697554325373874,
+    "accuracy": 0.9085365853658537,
+    "f1": 0.9074074074074074,
+    "confusion_matrix": [
+      [
+        453,
+        41
+      ],
+      [
+        49,
+        441
+      ]
+    ]
+  },
+  "B": {
+    "balanced_accuracy": 0.9095224324547633,
+    "roc_auc": 0.9672808394612906,
+    "accuracy": 0.9095528455284553,
+    "f1": 0.9085303186022611,
+    "confusion_matrix": [
+      [
+        453,
+        41
+      ],
+      [
+        48,
+        442
+      ]
+    ]
+  },
+  "delta_B_minus_A": {
+    "balanced_accuracy": 0.0010204081632652073,
+    "roc_auc": -0.002474593076096765,
+    "accuracy": 0.00101626016260159,
+    "f1": 0.0011229111948536374
+  },
+  "predictions_sha256": "13f2d45472661527c43edb43d1ba66c3287a844a63a54222c507bf289d107950"
+}

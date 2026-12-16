@@ -1,0 +1,140 @@
+[
+  {
+    "task": "matbench_mp_gap",
+    "id": "07_tabpfn_structure",
+    "title": "結構描述子對 能隙回歸 的影響",
+    "model": "TabPFN v3.5",
+    "data": "106,113 筆 MP 結構，官方五折，種子 5910、5911、5912。",
+    "method": "以完整訓練折作 context，8 個 estimator、自動混合精度。強制 fp16 產生常數的失敗執行另存。官方切分已使用過，屬探索性比較。",
+    "result": "MAE 0.2371 ± 0.0020 → 0.1983 ± 0.0015 eV。",
+    "runtime": "Kaggle 雙 T4，單任務一張。種子 5910 五折 fit + predict 的 C132、S146 分別為 75.8、77.1 分鐘。",
+    "ablation": "加入 6 項晶胞統計與 8 項近鄰特徵，ΔMAE −0.0388 ± 0.0024 eV。",
+    "entry": "experiments/issue19/train.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "experiments/issue19/README.md",
+      "experiments/issue19/DECISIONS.md",
+      "reports/11-mp-tabpfn.md",
+      "runs/issue19/input-manifest.json",
+      "runs/issue19/seeds.json",
+      "runs/issue19/official-v4",
+      "runs/issue19/seed-5911",
+      "runs/issue19/seed-5912",
+      "runs/issue19/failed-fp16-v2",
+      "runs/issue19/pilot-v5",
+      "runs/issue19/pilot-v7"
+    ],
+    "scores": [
+      [
+        "TabPFN C132",
+        "MAE_eV",
+        0.2371,
+        0.002
+      ],
+      [
+        "TabPFN S146",
+        "MAE_eV",
+        0.1983,
+        0.0015
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "05_tabpfn_structure",
+    "title": "結構描述子對 金屬分類 的影響",
+    "model": "TabPFN v3.5",
+    "data": "106,113 筆 MP 結構，官方五折，種子 5910、5911、5912。",
+    "method": "以完整訓練折作 context，8 個 estimator、自動混合精度。強制 fp16 產生常數的失敗執行另存。官方切分已使用過，屬探索性比較。",
+    "result": "AUC 0.9692 ± 0.0001 → 0.9763 ± 0.0003。",
+    "runtime": "Kaggle 雙 T4，單任務一張。種子 5910 五折 fit + predict 的 C132、S146 分別為 73.7、75.2 分鐘。",
+    "ablation": "加入 6 項晶胞統計與 8 項近鄰特徵，ΔAUC +0.0071 ± 0.0003。",
+    "entry": "experiments/issue19/train.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "experiments/issue19/README.md",
+      "experiments/issue19/DECISIONS.md",
+      "reports/11-mp-tabpfn.md",
+      "runs/issue19/input-manifest.json",
+      "runs/issue19/seeds.json",
+      "runs/issue19/official-v4",
+      "runs/issue19/seed-5911",
+      "runs/issue19/seed-5912",
+      "runs/issue19/failed-fp16-v2",
+      "runs/issue19/pilot-v5",
+      "runs/issue19/pilot-v7"
+    ],
+    "scores": [
+      [
+        "TabPFN C132",
+        "ROC_AUC",
+        0.9692,
+        0.0001
+      ],
+      [
+        "TabPFN S146",
+        "ROC_AUC",
+        0.9763,
+        0.0003
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_is_metal",
+    "id": "08_hgb_structure",
+    "title": "樹模型的結構特徵對照",
+    "model": "HGB",
+    "data": "MP 金屬性官方五折，同一筆材料的 C132 與 S146。",
+    "method": "使用首輪固定訓練設定，各表示五折，與 TabPFN 共用輸入。",
+    "result": "ROC AUC 0.94937 → 0.95483。",
+    "runtime": "CPU 雙執行緒，五折事件起訖時間 C132 114.31 秒、S146 89.45 秒。",
+    "ablation": "加入結構特徵後 AUC 增加 0.00546。",
+    "entry": "experiments/issue19/baseline.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/11-mp-tabpfn.md",
+      "runs/issue19/hgb-metal",
+      "train_property.py"
+    ],
+    "scores": [
+      [
+        "HGB C132",
+        "ROC_AUC",
+        0.9493726069914047,
+        null
+      ],
+      [
+        "HGB S146",
+        "ROC_AUC",
+        0.9548331209090616,
+        null
+      ]
+    ]
+  },
+  {
+    "task": "matbench_mp_gap",
+    "id": "11_tabpfn_polymorph",
+    "title": "同成分晶型的排序能力",
+    "model": "TabPFN v3.5",
+    "data": "同一官方測試折、同一最簡化學式共 95,982 對。",
+    "method": "扣除 11,207 對真值平手，預測平手算錯。以三種子的原始預測評估。",
+    "result": "84,775 對有效比較，S146 排對 79.78%。此分析在評分後追加。",
+    "runtime": "N/A",
+    "ablation": "C132 只排對 0.033%，同組成輸入幾乎都打平。",
+    "entry": "experiments/issue19/polymorph.py",
+    "args": [
+      "--help"
+    ],
+    "evidence": [
+      "reports/11-mp-tabpfn.md",
+      "runs/issue19/polymorph-ranking.json"
+    ],
+    "scores": []
+  }
+]

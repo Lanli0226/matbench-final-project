@@ -1,0 +1,594 @@
+{
+  "mp_gap_main_cgcnn": {
+    "model": "cgcnn",
+    "metric": "mae_eV",
+    "runs": [
+      {
+        "run": "work/neural-training/mp-gap-fold1-cuda",
+        "seed": 5910,
+        "train": 0.21211397482429833,
+        "validation": 0.2641654570286527,
+        "best_epoch": 79,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold1-cuda",
+        "seed": 5911,
+        "train": 0.21933439374216326,
+        "validation": 0.25902511806202266,
+        "best_epoch": 77,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold1-cuda",
+        "seed": 5912,
+        "train": 0.20895207424476822,
+        "validation": 0.2579749798463629,
+        "best_epoch": 80,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold3-cuda",
+        "seed": 5910,
+        "train": 0.20646855984655954,
+        "validation": 0.25416695984604215,
+        "best_epoch": 79,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold3-cuda",
+        "seed": 5911,
+        "train": 0.2134791061299128,
+        "validation": 0.25725900870766977,
+        "best_epoch": 79,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold3-cuda",
+        "seed": 5912,
+        "train": 0.2169964309577813,
+        "validation": 0.2603032788393128,
+        "best_epoch": 78,
+        "epochs": 80
+      }
+    ],
+    "train_mean": 0.21289075662424725,
+    "validation_mean": 0.25881580038834384
+  },
+  "mp_gap_extended_cgcnn": {
+    "model": "cgcnn",
+    "metric": "mae_eV",
+    "runs": [
+      {
+        "run": "work/neural-training-ext/mp-gap-fold1-cuda-ext200",
+        "seed": 5910,
+        "train": 0.16790294614439286,
+        "validation": 0.2352574471807201,
+        "best_epoch": 192,
+        "epochs": 200
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold1-cuda-ext200",
+        "seed": 5911,
+        "train": 0.2050772241083957,
+        "validation": 0.25252348932314284,
+        "best_epoch": 81,
+        "epochs": 101
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold1-cuda-ext200",
+        "seed": 5912,
+        "train": 0.17645995371650208,
+        "validation": 0.23996120535219573,
+        "best_epoch": 137,
+        "epochs": 157
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold3-cuda-ext200",
+        "seed": 5910,
+        "train": 0.17655256767713254,
+        "validation": 0.23047241175821945,
+        "best_epoch": 146,
+        "epochs": 166
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold3-cuda-ext200",
+        "seed": 5911,
+        "train": 0.17895069716587142,
+        "validation": 0.2333282210310329,
+        "best_epoch": 151,
+        "epochs": 171
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold3-cuda-ext200",
+        "seed": 5912,
+        "train": 0.19115079055211429,
+        "validation": 0.23605752619211326,
+        "best_epoch": 108,
+        "epochs": 128
+      }
+    ],
+    "train_mean": 0.1826823632274015,
+    "validation_mean": 0.23793338347290402
+  },
+  "mp_gap_main_transformer": {
+    "model": "transformer",
+    "metric": "mae_eV",
+    "runs": [
+      {
+        "run": "work/neural-training/mp-gap-fold1-cuda",
+        "seed": 5910,
+        "train": 0.3173371005018295,
+        "validation": 0.3624593344765957,
+        "best_epoch": 75,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold1-cuda",
+        "seed": 5911,
+        "train": 0.3260650240469451,
+        "validation": 0.3631498188726841,
+        "best_epoch": 73,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold1-cuda",
+        "seed": 5912,
+        "train": 0.31435261325708813,
+        "validation": 0.34862760903852835,
+        "best_epoch": 78,
+        "epochs": 80
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold3-cuda",
+        "seed": 5910,
+        "train": 0.31328285210381285,
+        "validation": 0.34713903839271476,
+        "best_epoch": 58,
+        "epochs": 68
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold3-cuda",
+        "seed": 5911,
+        "train": 0.31398881568482145,
+        "validation": 0.3520297072265065,
+        "best_epoch": 64,
+        "epochs": 74
+      },
+      {
+        "run": "work/neural-training/mp-gap-fold3-cuda",
+        "seed": 5912,
+        "train": 0.3355253726719823,
+        "validation": 0.3659202870989629,
+        "best_epoch": 40,
+        "epochs": 50
+      }
+    ],
+    "train_mean": 0.32009196304441323,
+    "validation_mean": 0.35655429918433207
+  },
+  "mp_gap_extended_transformer": {
+    "model": "transformer",
+    "metric": "mae_eV",
+    "runs": [
+      {
+        "run": "work/neural-training-ext/mp-gap-fold1-cuda-ext200",
+        "seed": 5910,
+        "train": 0.31273292647970463,
+        "validation": 0.3534444157280746,
+        "best_epoch": 87,
+        "epochs": 107
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold1-cuda-ext200",
+        "seed": 5911,
+        "train": 0.3034135276526571,
+        "validation": 0.34906526566821244,
+        "best_epoch": 116,
+        "epochs": 136
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold1-cuda-ext200",
+        "seed": 5912,
+        "train": 0.30279934761075206,
+        "validation": 0.340129061175195,
+        "best_epoch": 105,
+        "epochs": 125
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold3-cuda-ext200",
+        "seed": 5910,
+        "train": 0.26601027946387595,
+        "validation": 0.31613740079676333,
+        "best_epoch": 153,
+        "epochs": 173
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold3-cuda-ext200",
+        "seed": 5911,
+        "train": 0.27838443581279976,
+        "validation": 0.3279057799520338,
+        "best_epoch": 130,
+        "epochs": 150
+      },
+      {
+        "run": "work/neural-training-ext/mp-gap-fold3-cuda-ext200",
+        "seed": 5912,
+        "train": 0.2808342865448387,
+        "validation": 0.3263326995217997,
+        "best_epoch": 124,
+        "epochs": 144
+      }
+    ],
+    "train_mean": 0.2906958005941047,
+    "validation_mean": 0.3355024371403465
+  },
+  "mp_is_metal_main_cgcnn": {
+    "model": "cgcnn",
+    "metric": "roc_auc",
+    "runs": [
+      {
+        "run": "work/neural-training-mp_is_metal/fold1-cuda",
+        "seed": 5910,
+        "train": 0.9782873358177449,
+        "validation": 0.953712890666785,
+        "best_epoch": 57,
+        "epochs": 67
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold1-cuda",
+        "seed": 5911,
+        "train": 0.9717540845406145,
+        "validation": 0.9525459346742856,
+        "best_epoch": 43,
+        "epochs": 53
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold1-cuda",
+        "seed": 5912,
+        "train": 0.9695409956780948,
+        "validation": 0.9515735560196736,
+        "best_epoch": 36,
+        "epochs": 46
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold3-cuda",
+        "seed": 5910,
+        "train": 0.973136348788654,
+        "validation": 0.9532401924864924,
+        "best_epoch": 32,
+        "epochs": 42
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold3-cuda",
+        "seed": 5911,
+        "train": 0.9753477057266788,
+        "validation": 0.9548288173835517,
+        "best_epoch": 34,
+        "epochs": 44
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold3-cuda",
+        "seed": 5912,
+        "train": 0.9762178565568008,
+        "validation": 0.9551187923718684,
+        "best_epoch": 40,
+        "epochs": 50
+      }
+    ],
+    "train_mean": 0.9740473878514314,
+    "validation_mean": 0.9535033639337761
+  },
+  "mp_is_metal_main_transformer": {
+    "model": "transformer",
+    "metric": "roc_auc",
+    "runs": [
+      {
+        "run": "work/neural-training-mp_is_metal/fold1-cuda",
+        "seed": 5910,
+        "train": 0.9723409058885691,
+        "validation": 0.9475661208735647,
+        "best_epoch": 65,
+        "epochs": 75
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold1-cuda",
+        "seed": 5911,
+        "train": 0.967262242655103,
+        "validation": 0.9460040266840212,
+        "best_epoch": 31,
+        "epochs": 41
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold1-cuda",
+        "seed": 5912,
+        "train": 0.9673850981024432,
+        "validation": 0.9462466133128493,
+        "best_epoch": 37,
+        "epochs": 47
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold3-cuda",
+        "seed": 5910,
+        "train": 0.9701008818608238,
+        "validation": 0.9456902587314111,
+        "best_epoch": 51,
+        "epochs": 61
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold3-cuda",
+        "seed": 5911,
+        "train": 0.9629983872517107,
+        "validation": 0.9446057737254662,
+        "best_epoch": 27,
+        "epochs": 37
+      },
+      {
+        "run": "work/neural-training-mp_is_metal/fold3-cuda",
+        "seed": 5912,
+        "train": 0.9720011267848776,
+        "validation": 0.9484178412572937,
+        "best_epoch": 57,
+        "epochs": 67
+      }
+    ],
+    "train_mean": 0.9686814404239211,
+    "validation_mean": 0.9464217724307676
+  },
+  "expt_gap_scratch": {
+    "model": "transformer",
+    "metric": "mae_eV",
+    "runs": [
+      {
+        "run": "work/neural-training-expt_gap/fold0-cuda",
+        "seed": 5910,
+        "train": 0.243982882622807,
+        "validation": 0.41147358031049974,
+        "best_epoch": 26,
+        "epochs": 36
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold0-cuda",
+        "seed": 5911,
+        "train": 0.2735746644457547,
+        "validation": 0.4445195646810176,
+        "best_epoch": 21,
+        "epochs": 31
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold0-cuda",
+        "seed": 5912,
+        "train": 0.2709730369649832,
+        "validation": 0.39598378317990923,
+        "best_epoch": 22,
+        "epochs": 32
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold1-cuda",
+        "seed": 5910,
+        "train": 0.3012491101000006,
+        "validation": 0.46128777739639854,
+        "best_epoch": 31,
+        "epochs": 41
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold1-cuda",
+        "seed": 5911,
+        "train": 0.3667884079641654,
+        "validation": 0.45160864022002634,
+        "best_epoch": 17,
+        "epochs": 27
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold1-cuda",
+        "seed": 5912,
+        "train": 0.24164853382273366,
+        "validation": 0.44236829181310283,
+        "best_epoch": 52,
+        "epochs": 62
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold2-cuda",
+        "seed": 5910,
+        "train": 0.2395171228769265,
+        "validation": 0.41413404115129937,
+        "best_epoch": 47,
+        "epochs": 57
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold2-cuda",
+        "seed": 5911,
+        "train": 0.2629519250203434,
+        "validation": 0.4218628781880467,
+        "best_epoch": 37,
+        "epochs": 47
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold2-cuda",
+        "seed": 5912,
+        "train": 0.22773607489897424,
+        "validation": 0.40808750141846134,
+        "best_epoch": 51,
+        "epochs": 61
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold3-cuda",
+        "seed": 5910,
+        "train": 0.2609563735895439,
+        "validation": 0.5088117023510985,
+        "best_epoch": 25,
+        "epochs": 35
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold3-cuda",
+        "seed": 5911,
+        "train": 0.21792091986116113,
+        "validation": 0.47180315513961363,
+        "best_epoch": 34,
+        "epochs": 44
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold3-cuda",
+        "seed": 5912,
+        "train": 0.3206479059926846,
+        "validation": 0.4976274215573379,
+        "best_epoch": 13,
+        "epochs": 23
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold4-cuda",
+        "seed": 5910,
+        "train": 0.29752455045824494,
+        "validation": 0.39444964402292154,
+        "best_epoch": 22,
+        "epochs": 32
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold4-cuda",
+        "seed": 5911,
+        "train": 0.3129793370156626,
+        "validation": 0.41445083061086774,
+        "best_epoch": 14,
+        "epochs": 24
+      },
+      {
+        "run": "work/neural-training-expt_gap/fold4-cuda",
+        "seed": 5912,
+        "train": 0.30651277507996666,
+        "validation": 0.42841849660849185,
+        "best_epoch": 15,
+        "epochs": 25
+      }
+    ],
+    "train_mean": 0.27633090804759686,
+    "validation_mean": 0.4377924872432729
+  },
+  "expt_is_metal_scratch": {
+    "model": "transformer",
+    "metric": "roc_auc",
+    "runs": [
+      {
+        "run": "work/neural-training-expt_is_metal/fold0-cuda",
+        "seed": 5910,
+        "train": 0.9875879673204114,
+        "validation": 0.954596990311276,
+        "best_epoch": 9,
+        "epochs": 19
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold0-cuda",
+        "seed": 5911,
+        "train": 0.9877269805560019,
+        "validation": 0.949546485260771,
+        "best_epoch": 9,
+        "epochs": 19
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold0-cuda",
+        "seed": 5912,
+        "train": 0.9943141673617328,
+        "validation": 0.9554730983302412,
+        "best_epoch": 12,
+        "epochs": 22
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold1-cuda",
+        "seed": 5910,
+        "train": 0.9989572413142235,
+        "validation": 0.9718248474593653,
+        "best_epoch": 27,
+        "epochs": 37
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold1-cuda",
+        "seed": 5911,
+        "train": 0.9970942726546936,
+        "validation": 0.9690560426601036,
+        "best_epoch": 15,
+        "epochs": 25
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold1-cuda",
+        "seed": 5912,
+        "train": 0.9992186882251963,
+        "validation": 0.9676972773419474,
+        "best_epoch": 28,
+        "epochs": 38
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold2-cuda",
+        "seed": 5910,
+        "train": 0.9896431951108152,
+        "validation": 0.960723991180844,
+        "best_epoch": 20,
+        "epochs": 30
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold2-cuda",
+        "seed": 5911,
+        "train": 0.9927652538330668,
+        "validation": 0.9465210480438907,
+        "best_epoch": 21,
+        "epochs": 31
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold2-cuda",
+        "seed": 5912,
+        "train": 0.9891075477810172,
+        "validation": 0.9587755729887709,
+        "best_epoch": 17,
+        "epochs": 27
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold3-cuda",
+        "seed": 5910,
+        "train": 0.9954497078171352,
+        "validation": 0.949315489924627,
+        "best_epoch": 31,
+        "epochs": 41
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold3-cuda",
+        "seed": 5911,
+        "train": 0.9958275304872605,
+        "validation": 0.9589293954776188,
+        "best_epoch": 31,
+        "epochs": 41
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold3-cuda",
+        "seed": 5912,
+        "train": 0.9908973431892442,
+        "validation": 0.9532892375531969,
+        "best_epoch": 20,
+        "epochs": 30
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold4-cuda",
+        "seed": 5910,
+        "train": 0.9967776668222594,
+        "validation": 0.9559811311080346,
+        "best_epoch": 15,
+        "epochs": 25
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold4-cuda",
+        "seed": 5911,
+        "train": 0.9956206048223564,
+        "validation": 0.9626467722914424,
+        "best_epoch": 13,
+        "epochs": 23
+      },
+      {
+        "run": "work/neural-training-expt_is_metal/fold4-cuda",
+        "seed": 5912,
+        "train": 0.9879209932942056,
+        "validation": 0.9631595139209352,
+        "best_epoch": 8,
+        "epochs": 18
+      }
+    ],
+    "train_mean": 0.9932606107059746,
+    "validation_mean": 0.9585024595902042
+  }
+}

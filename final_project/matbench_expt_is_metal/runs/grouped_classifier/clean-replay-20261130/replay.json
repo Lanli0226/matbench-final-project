@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Clean-environment smoke replay of the issue #3 verifier and one trainer outer fold",
+  "environment": {
+    "launcher": "uv 0.13.5, uv run --isolated --no-project --python 3.12",
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26300-SP0 (local CPU, not the Colab hardware)",
+    "packages": {"numpy": "2.5.4", "pandas": "2.3.3", "scikit-learn": "1.9.1", "matplotlib": "3.11.2",
+                 "scipy": "1.18.1", "joblib": "1.6.0", "threadpoolctl": "3.8.0"},
+    "threads": "OMP/OPENBLAS/MKL_NUM_THREADS=2, MPLBACKEND=Agg"
+  },
+  "source_sha256": {
+    "src/grouped_classifier/verify.py": "5bf1549cb610c16cb9c3ad0fd6d56e9148838cfbcbef962dc6db7835c8183677",
+    "src/grouped_classifier/train.py": "ea81a52f0e5339a95aba9537413b0f2f39804ae7287a1d62c8321bc3232f592b",
+    "src/grouped_classifier/spec.py": "217bb992e88247885f6de2389a5398f3bc18df813a34a080cdfdb0e9ee9668c9",
+    "src/classifier_comparison/run.py": "2f6558854b7f646c2b849977ca3df4e5df63ce3841f52ca24d0ebee054c7c890"
+  },
+  "verifier": {
+    "command": "verify.py --output <copy of verified-180 merged from colab-checkpoint-01..17>",
+    "output": "Verified 180/180 outer results and 12/12 complete model/protocol rows",
+    "byte_identical_to_committed": ["table1.csv", "paired_summary.csv", "verified_folds.csv", "paired_folds.csv"]
+  },
+  "trainer_fold": {
+    "command": "train.py --worker --protocol grouped --model rf --seed 5910 --fold 0",
+    "rows": 985,
+    "ids_identical": true,
+    "max_abs_probability_difference": 0.0,
+    "metrics_identical": {"ba": 0.9076288166758743, "auc": 0.9601305276350832, "brier": 0.07553090539537506},
+    "inner_ba_identical": [0.9048054925217989, 0.9070032789018583, 0.9076066971704129],
+    "note": "predictions.csv.gz file SHA256 differs (9b1c47aa... committed vs 12cf3e11... replay) only in gzip container bytes; decompressed rows are identical."
+  },
+  "not_replayed": [
+    "The other 179 outer folds were not retrained; they are covered by the verifier recomputing every metric from saved per-row predictions.",
+    "CatBoost, TabICL and TabPFN were not retrained locally (TabICL/TabPFN need CUDA and the TabPFN licence token).",
+    "The Colab notebooks were not re-executed end to end in a fresh runtime."
+  ]
+}
